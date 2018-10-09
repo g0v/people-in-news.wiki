@@ -1,7 +1,6 @@
 ## 余天
 
 - [雲林縣 | 指傳媒 Fingermedia](http://www.fingermedia.tw/?cat=938)
-- [嘉義縣 | 指傳媒 Fingermedia](http://www.fingermedia.tw/?cat=342)
 
 ## 史強
 
@@ -41,7 +40,6 @@
 - [魔鬼在统治着我们的世界(12)：政治篇(上) | 大纪元](http://www.epochtimes.com/gb/18/5/31/n10444576.htm)
 - [新手想买机械表 几项观念先厘清 | 手表 | 机芯 | 大纪元](http://www.epochtimes.com/gb/16/10/6/n8371224.htm)
 - [自立生活旅遊網](http://www.idn.com.tw/currect/content.php?catdid=3&artid=20140627sarlin001)
-- [自立生活旅遊網](http://www.idn-news.com/currect/content.php?catdid=3&artid=20140627sarlin001)
 
 ## 王春
 
@@ -103,7 +101,6 @@
 ## 吳宗憲
 
 - [電視 | 指傳媒 Fingermedia](http://www.fingermedia.tw/?cat=52117)
-- [53電視金鐘 | 指傳媒 Fingermedia](http://www.fingermedia.tw/?tag=53%e9%9b%bb%e8%a6%96%e9%87%91%e9%90%98)
 
 ## 吳志揚
 
@@ -126,10 +123,8 @@
 
 ## 徐國勇
 
-- [自立晚報 - 我國開放澳洲使用自動通關](http://www.idn.com.tw/news/news_content.php?catid=4&catsid=5&catdid=1&artid=20181006li001)
 - [自立晚報 - 2018國境管理國際研討會盛大舉行](http://www.idn.com.tw/news/news_content.php?catid=4&catsid=2&catdid=0&artid=20181004li004)
 - [自立生活旅遊網](http://www.idn.com.tw/currect/content.php?catdid=1&artid=20181006li001)
-- [自立生活旅遊網](http://www.idn-news.com/currect/content.php?catdid=1&artid=20181006li001)
 
 ## 應曉薇
 
@@ -144,16 +139,16 @@
 - [自立晚報 - 新北攜手勵馨基金會 鼓勵女孩逐夢](http://www.idn.com.tw/news/news_content.php?catid=5&catsid=7&catdid=0&artid=20181009joanne018)
 - [自立晚報 - 新北市輔具超音速 再進化2.0版](http://www.idn.com.tw/news/news_content.php?catid=5&catsid=7&catdid=0&artid=20181009joanne004)
 - [自立晚報 - 百年民安、璀璨新生 校舍整建動土](http://www.idn.com.tw/news/news_content.php?catid=5&catsid=7&catdid=0&artid=20181009joanne014)
-- [自立晚報 - 觀塘案環評過關 朱:籲中央尊重專業](http://www.idn.com.tw/news/news_content.php?catid=5&catsid=7&catdid=0&artid=20181009joanne021)
 - [自立晚報 - 綠指朱用行政資源輔選  新北市反駁](http://www.idn.com.tw/news/news_content.php?catid=1&catsid=5&catdid=0&artid=20160114abcd012)
+- [自立晚報 - 觀塘案環評過關 朱:籲中央尊重專業](http://www.idn.com.tw/news/news_content.php?catid=5&catsid=7&catdid=0&artid=20181009joanne021)
 - [自立晚報 - 台灣家庭政策國際研討會 朱:兩性平權](http://www.idn.com.tw/news/news_content.php?catid=5&catsid=7&catdid=0&artid=20181008joanne006)
 - [自立晚報 - 朱立倫感謝國軍 犧牲奉獻才有臺海和平](http://www.idn.com.tw/news/news_content.php?catid=5&catsid=7&catdid=0&artid=20181009joanne023)
 - [黑貓中隊特映會　新北：讓更多人知道黑貓中隊英勇史實 | 台灣好新聞 TaiwanHot.net](https://www.taiwanhot.net/?p=640265)
 
 ## 李和平
 
-- [综述：新疆近两年对法轮功学员的迫害(上) | 大纪元](http://www.epochtimes.com/gb/18/10/8/n10769900.htm#)
 - [王全璋自言没遭硬暴力 李文足更忧中共残害 | 大纪元](http://www.epochtimes.com/gb/18/7/23/n10582583.htm)
+- [综述：新疆近两年对法轮功学员的迫害(上) | 大纪元](http://www.epochtimes.com/gb/18/10/8/n10769900.htm#)
 - [一周大事解读：孙政才被免职 李鸿忠顶风作案 | 习近平 | 王三运 | 江泽民 | 大纪元](http://www.epochtimes.com/gb/17/7/19/n9440421.htm)
 
 ## 李國禎
@@ -261,9 +256,7 @@
 - [自立晚報 - 南投慈善宮幸福旺旺來健行活動](http://www.idn.com.tw/news/news_content.php?catid=5&catsid=4&catdid=0&artid=20180925shin001)
 - [自立晚報 - 南投縣新住民環保福安泡腳樂活動](http://www.idn.com.tw/news/news_content.php?catid=5&catsid=4&catdid=0&artid=20181005shin002)
 - [自立晚報 - 日月潭與寧夏沙湖締結 開啟合作契機](http://www.idn.com.tw/news/news_content.php?catid=2&catsid=5&catdid=0&artid=20151106ah001)
-- [自立晚報 - 2018中臺灣農業博覽會南投週29日登場](http://www.idn.com.tw/news/news_content.php?catid=4&catsid=5&catdid=1&artid=20180926shin004)
 - [自立生活旅遊網](http://www.idn.com.tw/currect/content.php?catdid=1&artid=20180926shin004)
-- [自立生活旅遊網](http://www.idn-news.com/currect/content.php?catdid=1&artid=20180926shin004)
 
 ## 林聰賢
 
@@ -276,8 +269,8 @@
 - [新聞 - 自由新聞報新聞網](http://www.freedomnews.com.tw/modules/tadnews/index.php?ncsn=7)
 - [自立晚報 - 雜學校開幕暨教育新創短講評選](http://www.idn.com.tw/news/news_content.php?catid=5&catsid=2&catdid=0&artid=20181004joanne016)
 - [自立晚報 - 周末來影音街 響樂市集逛好康](http://www.idn.com.tw/news/news_content.php?catid=5&catsid=2&catdid=0&artid=20181006joanne008)
-- [自立晚報 - 臺北文青新去處 與柯P一起捕捉](http://www.idn.com.tw/news/news_content.php?catid=5&catsid=2&catdid=0&artid=20180930joanne012)
 - [自立晚報 - 士林區名山里守望相助隊榮獲特優](http://www.idn.com.tw/news/news_content.php?catid=5&catsid=2&catdid=0&artid=20181002hsieh001)
+- [自立晚報 - 臺北文青新去處 與柯P一起捕捉](http://www.idn.com.tw/news/news_content.php?catid=5&catsid=2&catdid=0&artid=20180930joanne012)
 - [自立晚報 - 汽車博覽會 抽日本、香港來回機票](http://www.idn.com.tw/news/news_content.php?catid=5&catsid=2&catdid=0&artid=20181006joanne012)
 - [自立晚報 - 台北國際咖啡節  尋找屬於你的黑](http://www.idn.com.tw/news/news_content.php?catid=5&catsid=2&catdid=0&artid=20180929joanne011)
 - [自立晚報 - 北市府北區捷運通道 新創品牌快閃店](http://www.idn.com.tw/news/news_content.php?catid=5&catsid=2&catdid=0&artid=20181005joanne009)
@@ -298,9 +291,7 @@
 
 ## 潘孟安
 
-- [七月, 2018 | 原傳媒](http://www.aborigine.tw/?m=201807)
 - [「屏東紅藜故事館」揭牌啟用 | 原傳媒](http://www.aborigine.tw/?p=552752)
-- [屏東縣2018原住民族收穫節登場 | 原傳媒](http://www.aborigine.tw/?p=554512)
 - [活動 | 原傳媒](http://www.aborigine.tw/?cat=51)
 
 ## 王定宇
@@ -407,16 +398,12 @@
 
 - [自立晚報 - 桃園稻米達人冠軍賽誓師](http://www.idn.com.tw/news/news_content.php?catid=5&catsid=1&catdid=0&artid=20180918sean008)
 - [運動 | 指傳媒 Fingermedia](http://www.fingermedia.tw/?cat=45)
-- [文教 | 指傳媒 Fingermedia](http://www.fingermedia.tw/?cat=18860)
 - [產經 | 指傳媒 Fingermedia](http://www.fingermedia.tw/?cat=66)
 - [教育 | 指傳媒 Fingermedia](http://www.fingermedia.tw/?tag=%e6%95%99%e8%82%b2)
 - [自立晚報 - 桃園文昌公園地下停車場開工](http://www.idn.com.tw/news/news_content.php?catid=5&catsid=3&catdid=0&artid=20180928sean009)
-- [鄭文燦 | 指傳媒 Fingermedia](http://www.fingermedia.tw/?tag=%e9%84%ad%e6%96%87%e7%87%a6)
-- [桃園市 | 指傳媒 Fingermedia](http://www.fingermedia.tw/?cat=1087)
 - [自立晚報 - 桃園國際風箏節10/13登場](http://www.idn.com.tw/news/news_content.php?catid=5&catsid=3&catdid=0&artid=20181002sean010)
 - [自立晚報 - 統領廣場開幕 站前商圈新指標](http://www.idn.com.tw/news/news_content.php?catid=5&catsid=3&catdid=0&artid=20181003sean006)
 - [在地觀察 | 指傳媒 Fingermedia](http://www.fingermedia.tw/?tag=%e5%9c%a8%e5%9c%b0%e8%a7%80%e5%af%9f)
-- [求職求才 | 指傳媒 Fingermedia](http://www.fingermedia.tw/?tag=%e6%b1%82%e8%81%b7%e6%b1%82%e6%89%8d)
 - [自立晚報 - 竹科龍潭基地東向聯外道拓寬開工](http://www.idn.com.tw/news/news_content.php?catid=5&catsid=3&catdid=0&artid=20181008sean007)
 - [自立晚報 - 桃園地景藝術節 台日交流瘋踩街](http://www.idn.com.tw/news/news_content.php?catid=5&catsid=3&catdid=0&artid=20180923sean007)
 - [自立晚報 - 桃園優質紅茶評鑑比賽 提升品牌化](http://www.idn.com.tw/news/news_content.php?catid=5&catsid=3&catdid=0&artid=20180928sean008)
@@ -426,9 +413,7 @@
 - [自立晚報 - 9項治水工程改善桃園八德和龜山淹水](http://www.idn.com.tw/news/news_content.php?catid=5&catsid=3&catdid=0&artid=20181003sean008)
 - [自立晚報 - 桃園市府與水利會簽署MOU共辦社宅](http://www.idn.com.tw/news/news_content.php?catid=5&catsid=1&catdid=0&artid=20181009sean009)
 - [自立晚報 - 桃市府成立休閒農業科 推動休閒農業](http://www.idn.com.tw/news/news_content.php?catid=5&catsid=3&catdid=0&artid=20180926sean013)
-- [甜點飲品伴手禮 | 指傳媒 Fingermedia](http://www.fingermedia.tw/?tag=%e7%94%9c%e9%bb%9e%e9%a3%b2%e5%93%81%e4%bc%b4%e6%89%8b%e7%a6%ae)
 - [自立晚報 - 桃園石門水庫熱氣球嘉年華 愛心鳥升空](http://www.idn.com.tw/news/news_content.php?catid=5&catsid=1&catdid=0&artid=20180624sean004)
-- [自立晚報 - 台大種福電任務達陣 69天募909萬](http://www.idn.com.tw/news/news_content.php?catid=4&catsid=1&catdid=0&artid=20181009sean008#)
 - [自立晚報 - 世外桃源公益基金會 中秋捐贈月餅送暖](http://www.idn.com.tw/news/news_content.php?catid=5&catsid=3&catdid=0&artid=20180921sean009)
 - [自立晚報 - 桃園蓮花季 蓮花園休閒農業區盛大登場](http://www.idn.com.tw/news/news_content.php?catid=5&catsid=1&catdid=0&artid=20180702sean010)
 - [自立晚報 - 桃園八德延平路打通至和平路第二期開工](http://www.idn.com.tw/news/news_content.php?catid=5&catsid=1&catdid=0&artid=20180927sean005)
@@ -506,14 +491,11 @@
 - [自立晚報 - 正視現實  陸委會「兩岸關係回顧研討會」](http://www.idn.com.tw/news/news_content.php?catid=1&catsid=1&catdid=0&artid=20150513abcd009)
 - [自立晚報 - 執法者心靈改造是司法革新的眉角    ─許文彬](http://www.idn.com.tw/news/news_content.php?catid=1&catsid=3&catdid=0&artid=20130902abcd021)
 - [自立晚報 - 馬應反省bumbler之批判    認真拼有感經濟](http://www.idn.com.tw/news/news_content.php?catid=1&catsid=3&catdid=0&artid=20121126andy001)
-- [臺灣時報](http://www.twtimes.com.tw/?page=news&nid=744971#)
 - [臺灣時報](http://www.twtimes.com.tw/?page=news&nid=744971)
 
 ## 魏嘉賢
 
-- [花蓮市原住民族日　「一起原歌起舞」登場 | 原傳媒](http://www.aborigine.tw/?p=554500)
 - [花蓮 | 原傳媒](http://www.aborigine.tw/?cat=30)
-- [地區 | 原傳媒](http://www.aborigine.tw/?cat=10)
 
 ## 魏明谷
 
@@ -524,12 +506,10 @@
 - [自立晚報 - 四連霸   南市立委黃偉哲自行宣布當選](http://www.idn.com.tw/news/news_content.php?catid=1&catsid=5&catdid=0&artid=20160116abcd001)
 - [自立晚報 - 震災演練        黃偉哲籲重視民間救援隊](http://www.idn.com.tw/news/news_content.php?catid=5&catsid=5&catdid=0&artid=20171022abcd008)
 - [自立晚報 - 黃偉哲做公益      擬推動「農特產加工專區」](http://www.idn.com.tw/news/news_content.php?catid=5&catsid=5&catdid=0&artid=20180620abcd007)
-- [臺灣時報](http://www.twtimes.com.tw/?page=news&nid=744985#)
 - [臺灣時報](http://www.twtimes.com.tw/?page=news&nid=744985)
 
 ## 黃健庭
 
-- [自立生活旅遊網](http://www.idn-news.com/currect/content.php?catdid=7&artid=20170701abcd008)
 - [自立生活旅遊網](http://www.idn.com.tw/currect/content.php?catdid=7&artid=20170701abcd008)
 
 ## 黃國昌
@@ -568,7 +548,6 @@
 ## 夷將．拔路兒
 
 - [族群介紹 | 原傳媒](http://www.aborigine.tw/?cat=44)
-- [原民會全國廣設7所族語學習中心 | 原傳媒](http://www.aborigine.tw/?p=554410)
 - [原民傳統領域通過 首波出爐 | | 聯合新聞網 | 原傳媒](http://www.aborigine.tw/?p=554400)
 
 ## 林明順,莊嚴
@@ -690,8 +669,6 @@
 
 ## 曾銘宗,賴清德
 
-- [自立晚報 - �](http://www.idn-news.com/index.php)
-- [自立晚報 - �](http://www.idn.com.tw/index.php)
 - [自立晚報 - �](http://www.idn.com.tw/)
 
 ## 朱立倫,林奕華
@@ -716,7 +693,6 @@
 ## 李應元,鄭文燦
 
 - [環保局 | 指傳媒 Fingermedia](http://www.fingermedia.tw/?tag=%e7%92%b0%e4%bf%9d%e5%b1%80)
-- [沈志修 | 指傳媒 Fingermedia](http://www.fingermedia.tw/?tag=%e6%b2%88%e5%bf%97%e4%bf%ae)
 
 ## 李文英,柯文哲
 
@@ -817,7 +793,6 @@
 ## 柯文哲,黃文玲
 
 - [新北市 | 指傳媒 Fingermedia](http://www.fingermedia.tw/?cat=297)
-- [海峽論壇 | 指傳媒 Fingermedia](http://www.fingermedia.tw/?cat=33031)
 - [柯P爸媽認乾女兒 黃文玲要翻轉彰化虧雞福來爹當嘉賓 -- 前衛即時新聞 AGTV NEWS](http://www.liku.com.tw/list.php?id=6827)
 
 ## 楊麗環,鄭寶清
@@ -859,7 +834,6 @@
 - [郭育仁：中美戰略關係調整使台灣對美國變得非常重要 - 法廣](http://trad.cn.rfi.fr/%E6%B8%AF%E6%BE%B3%E5%8F%B0/20180925-%E9%83%AD%E8%82%B2%E4%BB%81%E4%B8%AD%E7%BE%8E%E6%88%B0%E7%95%A5%E9%97%9C%E4%BF%82%E8%AA%BF%E6%95%B4%E4%BD%BF%E5%8F%B0%E7%81%A3%E5%B0%8D%E7%BE%8E%E5%9C%8B%E8%AE%8A%E5%BE%97%E9%9D%9E%E5%B8%B8%E9%87%8D%E8%A6%81)
 - [自立晚報 - 蔡語錄    以往拒絕對話    現在想到「要團結」](http://www.idn.com.tw/news/news_content.php?catid=1&catsid=6&catdid=0&artid=20160103abcd001)
 - [臺灣時報](http://www.twtimes.com.tw/?page=news&nid=744992)
-- [臺灣時報](http://www.twtimes.com.tw/?page=news&nid=744992#)
 
 ## 蔣絜安,鄭文燦
 
@@ -901,7 +875,6 @@
 
 - [邱素芬 | 指傳媒 Fingermedia](http://www.fingermedia.tw/?tag=%e9%82%b1%e7%b4%a0%e8%8a%ac)
 - [桃園市長 | 指傳媒 Fingermedia](http://www.fingermedia.tw/?tag=%e6%a1%83%e5%9c%92%e5%b8%82%e9%95%b7)
-- [桃園市議員 | 指傳媒 Fingermedia](http://www.fingermedia.tw/?tag=%e6%a1%83%e5%9c%92%e5%b8%82%e8%ad%b0%e5%93%a1)
 
 ## 邱莉莉,黃偉哲
 
@@ -918,10 +891,6 @@
 ## 鄭文燦,陳美梅
 
 - [公益 | 指傳媒 Fingermedia](http://www.fingermedia.tw/?cat=18859)
-- [社會局 | 指傳媒 Fingermedia](http://www.fingermedia.tw/?tag=%e7%a4%be%e6%9c%83%e5%b1%80)
-- [陳美梅 | 指傳媒 Fingermedia](http://www.fingermedia.tw/?tag=%e9%99%b3%e7%be%8e%e6%a2%85)
-- [市議員 | 指傳媒 Fingermedia](http://www.fingermedia.tw/?tag=%e5%b8%82%e8%ad%b0%e5%93%a1)
-- [桃園市政府 | 指傳媒 Fingermedia](http://www.fingermedia.tw/?tag=%e6%a1%83%e5%9c%92%e5%b8%82%e6%94%bf%e5%ba%9c)
 
 ## 陳其邁,韓國瑜
 
@@ -1141,7 +1110,6 @@
 
 ## Kolas Yotaka
 
-- [【漢人沙文】宅神嗆民進黨可以 何必牽扯到原住民 | 原傳媒](http://www.aborigine.tw/?p=554467)
 - [原點 | 原傳媒](http://www.aborigine.tw/?cat=2231)
 
 ## 余政憲,李勝,蔡英文,連立堅
@@ -1174,12 +1142,10 @@
 
 ## 侯友宜,蔡英文,蘇貞昌,賴清德
 
-- [臺灣時報](http://www.twtimes.com.tw/?page=news&nid=744972#)
 - [臺灣時報](http://www.twtimes.com.tw/?page=news&nid=744972)
 
 ## 侯友宜,蘇貞昌,賴清德,鄭文燦
 
-- [臺灣時報](http://www.twtimes.com.tw/?page=news&nid=744986#)
 - [臺灣時報](http://www.twtimes.com.tw/?page=news&nid=744986)
 
 ## 劉世芳,周春米,陳宜民,黃昭順
@@ -1257,7 +1223,6 @@
 ## 李登輝,蔡英文,陳水扁,馬英九
 
 - [自立晚報 - 蔡國慶文告      有幾人重視](http://www.idn.com.tw/news/news_content.php?catid=1&catsid=2&catdid=0&artid=20181009abcd012)
-- [臺灣時報](http://www.twtimes.com.tw/?page=news&nid=744964#)
 - [臺灣時報](http://www.twtimes.com.tw/?page=news&nid=744964)
 
 ## 杜素吟,賴清德,黃偉哲,黃昭順
@@ -1291,9 +1256,6 @@
 ## 蔡英文,蘇嘉全,陳歐珀,陳金德
 
 - [頭條 | 指傳媒 Fingermedia](http://www.fingermedia.tw/?cat=64)
-- [張金源 | 指傳媒 Fingermedia](http://www.fingermedia.tw/?author=1101)
-- [宜蘭縣 | 指傳媒 Fingermedia](http://www.fingermedia.tw/?cat=1434)
-- [國慶晚會 | 指傳媒 Fingermedia](http://www.fingermedia.tw/?cat=61897)
 - [2018國慶晚會在宜蘭　蔡英文：沒有任何挑戰是大家無法克服 | 台灣好新聞 TaiwanHot.net](https://www.taiwanhot.net/?p=640254)
 
 ## 侯友宜,李翁月娥,蔡明堂,黃桂蘭
@@ -1339,7 +1301,6 @@
 ## 宋楚瑜,李錦泉,林國成,柯文哲,邱于珊
 
 - [台南市 | 指傳媒 Fingermedia](http://www.fingermedia.tw/?cat=246)
-- [台北市 | 指傳媒 Fingermedia](http://www.fingermedia.tw/?cat=281)
 
 ## 張國洲,林琮翰,洪玫璉,饒慶鈴,黃健庭
 
@@ -1387,7 +1348,6 @@
 
 ## 朱元宏,林佳龍,洪金福,陳瑩,馬耀‧谷木
 
-- [原住民族日 中市府升起原住民族旗幟 | 原傳媒](http://www.aborigine.tw/?p=552684)
 - [台中 | 原傳媒](http://www.aborigine.tw/?cat=32)
 
 ## 康裕成,朱立倫,管碧玲,蔡英文,連戰,馬英九
@@ -1522,7 +1482,6 @@
 ## 林幼,楊秋興,蘇明輝,蘇煥智,許文龍,許添財,賴清德,郭添財,馬英九,黃郁文
 
 - [慶祝中華民國100年舉辦「管絃樂與千人大合唱」-活動| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=7&id=23131)
-- [慶祝中華民國100年舉辦「管絃樂與千人大合唱」-活動| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=7&id=23086)
 
 ## 劉耀仁,周威佑,姚文智,李應元,李明哲,柯文哲,謝長廷,賴清德,顏聖冠,馬英九
 
