@@ -1,104 +1,76 @@
-## 劉宏文
+## 吳志揚
 
-- [「圖利與便民」梅山鄉公所辦理反賄選宣導-政治| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=1&id=126616)
-- [梅山鄉公所辦理「圖利與便民」專案廉政宣導-政治| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=1&id=119671)
-- [梅山鄉公所辦理「107年春安工作期間安全維護會報」-政治| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=1&id=123432)
-- [嘉義縣政府「廉政固本、服務到嘉」專案 梅山鄉公所廉政宣導-政治| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=1&id=117665)
+- [99年度特優村里守望相助隊今天接受吳縣長頒獎表揚-村里| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=11&id=24109)
 
-## 張國洲
+## 曾榮鑑
 
-- [市民時報新聞 馬蘭部落更生會館 台東市公所展現行動力](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=27716)
+- [市民時報新聞 桃園市政府關於監察院調查報告之說明](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=27648)
 
 ## 朱立倫
 
-- [市民時報新聞 金山區豐漁市民活動中心11月底完工 朱立倫鼓勵里民物盡其用](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=28684)
-- [市民時報新聞 安坑輕軌列車外觀票選開跑 朱立倫勉勵安坑線共同努力110年完工](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=28529)
+- [市民時報新聞 金山區公所網站改版 七大專區分類有夠讚](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=27626)
+- [市民時報新聞 泰山國小創校二甲子 朱立倫感謝歷屆校友貢獻](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=27566)
+- [市民時報新聞 新北市簽署ALGOA合作備忘錄 接軌國際共推有機農業](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=27478)
 - [市民時報](http://citytimes.tw/)
 
-## 李文華
+## 林佳龍
 
-- [牙醫學院獲贈《高階教學仿真模擬設備》提升學生臨床教學品質-健康| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=8&id=130181)
+- [市民時報新聞 林佳龍出席「世界設計組織網絡會議」 向國際分享台中經驗](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=27461)
 
-## 林國成
+## 林博文
 
-- [市民時報新聞 台北市議員林國成接獲民眾投訴停車場入口處設有嘟嘟房的疑似違法「攬客停車告示牌」](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=28533)
+- [千歲爺奶玩很大　華山小火車征服阿里山-生活| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=5&id=130216)
 
-## 林智堅
+## 柯文哲
 
-- [竹市伊索動物園最終日　紅毛猩猩又累到「睡眼惺忪」-生活| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=5&id=102984)
+- [市民時報新聞 柯文哲出席台北清真寺建寺58週年寺慶](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=27573)
+- [市民時報新聞 柯文哲關心產地農民生計 鼓勵北市府員工團購洋蔥](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=27542)
 
-## 潘懷宗
+## 盧修一
 
-- [合成維他命與天然的無異 - 炎夏保健康-健康| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=8&id=50533)
-
-## 王欣儀
-
-- [市民時報新聞 台北市議員王欣儀關心打火兄弟誰來疼？](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=28759)
-- [市民時報新聞 台北市議員王欣儀關切台北做月子要多付營業稅近萬元？](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=28760)
-
-## 秦慧珠
-
-- [市民時報新聞 北市府停車場進場、繳費方式落伍，秦慧珠要求再進化](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=28572)
-- [市民時報新聞 台北市觀光導覽地圖牌設置不用心、欠維護，遊客又氣又傻眼  秦慧珠議員要求儘速改善](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=27642)
+- [市民時報新聞 盧修一博士20 週年紀念特展新書發表會](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=27693)
 
 ## 蔡英文
 
-- [市民時報新聞 蔡英文總統參訪睿能創意（Gogoro）公司](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=28573)
-- [市民時報新聞 蔡英文總統接見107年度全國模範勞工及眷屬](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=27669)
-- [市民時報新聞 蔡英文總統出席「財團法人國防安全研究院」揭牌典禮](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=27668)
-- [市民時報新聞 蔡英文總統認錯了　Gogoro電池可供家用五六天](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=28681)
-- [市民時報新聞 蔡英文總統出席「2018年台北國際智慧機械暨智慧製造展」開幕式](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=28683)
+- [Nobel Peace Prize winner Satyarthi to meet with President Tsai | Politics | FOCUS TAIWAN - CNA ENGLISH NEWS](http://focustaiwan.tw/news/aipl/201810100014.aspx)
+- [市民時報新聞 蔡英文總統參訪亞洲航空公司](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=27538)
+- [市民時報新聞 蔡英文總統參訪「石安牧場沼氣發電」](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=27587)
 
-## 蘇震清
+## 蘇貞昌
 
-- [檳榔交易不夠透明　蘇震清要求公平會進行了解-政治| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=1&id=130189)
+- [市民時報新聞 蘇貞昌對於桃園大火造成消防弟兄傷亡向家屬表達哀悼之意](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=27624)
 
 ## 邱建富
 
-- [彰化市公所發聲明 禁止菲律賓租借場地-政治| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=1&id=69731)
+- [彰化市老人年金發放，長輩歡天喜地-生活| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=5&id=59469)
 
-## 陳尤雪
+## 鄭文燦
 
-- [台北地球日  千人排字大行動-政治| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=1&id=442)
+- [市民時報新聞 鄭文燦以最沉痛的哀悼及歉意，全力處理後續工作](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=27613)
+- [市民時報新聞 桃園大火7死5消防員殉職 消防局長胡英達請辭獲准](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=27627)
 
-## 黃敏惠
+## 魏明谷
 
-- [增進醫病關係 8899微笑恆久！-健康| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=8&id=58)
+- [市民時報新聞 中台灣區域治理平台四縣市觀光產業跨域合作交流會](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=27462)
 
-## 柯文哲,陳建銘
+## 劉文雄,郭俊銘
 
-- [市民時報新聞 柯文哲環保政策做假的，對用量大的咖啡杯卻束手無策](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=28731)
+- [市民時報新聞 工研院與台灣自來水公司建構台灣水產業鏈 攜手搶攻東南亞水處理新藍海市場](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=27483)
 
-## 江義雄,許正雄
+## 蔡英文,蘇嘉全
 
-- [市民時報新聞 中國大陸江西鷹潭市常委賀喜燦一行訪新北市新聞記者公會](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=28517)
+- [市民時報新聞 法國參議院主席李察參議員一行訪華](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=27612)
 
-## 蔡英文,賴清德
+## 林智堅,莊嚴,鄭宏輝
 
-- [市民時報新聞 中研院南部院區動土　蔡英文總統盼提供南台灣源源不絕研發能量](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=28761)
+- [市民時報新聞 鄭成功復台357週年紀念祭典  沈慧虹前往東寧宮緬懷致意](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=27614)
 
-## 蔡英文,鄭文燦
+## 吳敦義,蔡英文,馬英九
 
-- [市民時報新聞 蔡英文總統參訪研華公司](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=28575)
+- [無綫新聞 - 兩岸 - 台灣雙十慶典蔡英文發表講話 批大陸對台文攻武嚇 - tvb.com](http://news.tvb.com/greaterchina/5bbdd903e603831b772310b7)
 
-## 賴清德,魏明谷
+## 洪宗熠,陳素月,黃秀芳
 
-- [市民時報新聞 彰化縣議會第18屆第7次定期會 魏明谷施政報告](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=27657)
-
-## 朱立倫,鄭戴麗香
-
-- [市民時報新聞 八里五福宮捐贈大批的物資給新北市實物銀行](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=27649)
-
-## 張肇良,徐玉樹,閻中傑
-
-- [龍中封路掀封潮　居民爭搶既成巷道納私產-政治| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=1&id=128097)
-
-## 林佳龍,王俊傑,蔡英文
-
-- [市民時報新聞 蔡英文總統訪視「共好社會住宅」](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=28528)
-
-## 潘孟安,蔡英文,賴清德
-
-- [市民時報新聞 行政院長賴清德出席元晶太陽能科技股份有限公司太陽能模組屏東廠啟用典禮](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=27665)
+- [市民時報新聞 針對國民黨批評政府高價採購離岸風電，立委陳素月、洪宗熠、黃秀芳召開記者會澄清](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=27546)
 
 
