@@ -1,58 +1,50 @@
-## 吳宗憲
+## 李敖
 
-- [市民時報新聞 黃金之湯遠近馳名，吸引媒體節目拍攝取景](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25626)
+- [市民時報新聞 知名作家李敖病逝 享壽83歲](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25507)
+
+## 劉建國
+
+- [市民時報新聞 百姓要喝好水、政府別睡著了!](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25417)
+
+## 徐榛蔚
+
+- [市民時報新聞 傅崐萁與立委徐榛蔚拜會交通部觀光局長和民航局長](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25485)
 
 ## 朱立倫
 
 - [市民時報](http://citytimes.tw/)
 
+## 林智堅
+
+- [市民時報新聞 新竹市府幸福街角廣場4月底登場](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25466)
+
 ## 柯文哲
 
-- [市民時報新聞 台北YouBike「敬老啟程、幸福轉乘」及突破1億人次！](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25545)
+- [市民時報新聞 迎戰颱風豪雨 北市水利處水災防汛演練備戰](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25421)
+- [市民時報新聞 金剛猩猩「寶寶」遠赴荷蘭，柯文哲前往歡送](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25515)
 
-## 羅致政
+## 李昆澤,賴瑞隆
 
-- [市民時報新聞 立委羅致政稱讚陳明通主委回鍋陸委會，可說是適才適所](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25567)
+- [市民時報新聞 落實加碼新南向政策，提升大高雄地區觀光誘因](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25463)
 
-## 蔡英文
+## 蔡英文,賴清德
 
-- [市民時報新聞 蔡英文總統出席「台北市美國商會2018謝年飯」](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25613)
+- [市民時報新聞 賴清德期勉生醫產業發展成為下一個兆元產業](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25427)
 
-## 賴清德
+## 陳文彬,魏明谷
 
-- [市民時報新聞 因應近期國際兩岸局勢 總統蔡英文召開國安首長會議](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25610)
+- [市民時報新聞 金鐘影帝莊凱勛擔任「2018彰化獨立電影節」影展大使](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25465)
 
-## 鄭文燦
+## 吳敦義,張志銘,林明溱,蔡宜助,許淑華
 
-- [市民時報新聞 鄭文燦出席桃園市府捷運局揭牌儀式](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25538)
-- [市民時報新聞 光啟高中TTQS授證暨堆高機培訓及檢定場啟用典禮](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25556)
+- [市民時報新聞 南投同鄉會會員大會 吳敦義稱許縣政成績](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25522)
 
-## 吳敦義,馬英九
+## 張廖萬堅,林佳龍,蔡英文,賴清德,黃國書
 
-- [市民時報新聞 吳敦義：深澳電廠反對多，政府應制定更好能源政策](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25537)
+- [市民時報新聞 陳建仁副總統出席「磐石會第20、21屆會長交接典禮」](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25471)
 
-## 林政則,馬英九
+## 呂水田,徐其萬,游吾和,許清順,郭麗華,鄭文燦
 
-- [桃園縣德林詩學研究會黃周戊先生榮膺103年臺灣省績優詩社表揚-社會| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=2&id=88579)
-
-## 蔡英文,邱泰源
-
-- [市民時報新聞 醫療整合、聰明就醫　陳建仁副總統盼民眾能享有更優質的醫療照護](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25592)
-
-## 蔡英文,高建智
-
-- [市民時報新聞 蔡英文總統主持「新任國家安全會議秘書長等政務人員及駐外大使宣誓典禮」](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25530)
-
-## 林明裕,王惠美,魏明谷
-
-- [市民時報新聞 林明裕出席彰化縣各界慶祝107年青年節表揚大會](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25548)
-
-## 賴岸璋,陳永興,魏明谷,黃瑞明
-
-- [市民時報新聞 上緯及海鼎風電聯合參與彰化縣就業博覽會 釋出近百職缺](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25627)
-
-## 劉景滄,劉錦昌,蕭如意,蕭淑芬,鄭汝芬,魏明谷
-
-- [市民時報新聞 全國首座教育氣象站 落腳彰化高鐵特定區](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25532)
+- [市民時報新聞 鄭文燦出席桃園市政府海岸管理處成立揭牌儀式](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25428)
 
 
