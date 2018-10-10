@@ -1,125 +1,90 @@
-## 王明
+## 曾俊
 
-- [市民時報新聞 拒毒健康新世代、愛與關懷作伙來活動](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=32594)
-
-## 侯友宜
-
-- [市民時報新聞 大群館違規 侯友宜：將與文化大學解約](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=32698)
-
-## 張宏林
-
-- [市民時報新聞 公督盟4百萬餐會目標  只「愁」募到2百萬](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=32565)
+- [Taiwanese advances to table tennis medal round at Youth Olympics | Entertainment & Sports | FOCUS TAIWAN - CNA ENGLISH NEWS](http://focustaiwan.tw/news/aeas/201810100005.aspx)
 
 ## 朱立倫
 
-- [市民時報新聞 新北商家「媒」開眼笑節能設備媒合會登場 現場下單6折起](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=32788)
+- [市民時報新聞 朱立倫陪伴弱勢及長者欣賞演唱會](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=32287)
+- [市民時報新聞 朱立倫主持災害防救會報 指示加強防汛整備工作](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=32213)
+- [市民時報新聞 時報金犢獎舉行頒獎典禮 朱立倫勉勵學子發揮創意](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=32286)
+
+## 林明溱
+
+- [寶成集團蔡其瑞先生捐贈救護車嘉惠國姓分隊-社會| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=2&id=128196)
 
 ## 柯文哲
 
-- [市民時報新聞 柯文哲出席台北數位產業園區開幕記者會](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=32550)
-- [市民時報新聞 柯文哲出席2018台北親水節開幕活動](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=32601)
-
-## 涂醒哲
-
-- [市民時報新聞 嘉有一老如有一寶 長者活力秀熱鬧滾滾](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=32640)
-
-## 潘孟安
-
-- [國慶花車遊行 屏東絢櫻揚帆 – 台灣明鏡新聞網](http://www.webnews.tw/2018/10/%e5%9c%8b%e6%85%b6%e8%8a%b1%e8%bb%8a%e9%81%8a%e8%a1%8c-%e5%b1%8f%e6%9d%b1%e7%b5%a2%e6%ab%bb%e6%8f%9a%e5%b8%86/)
+- [市民時報新聞 柯文哲出席北車演習 險遭遇紅拖鞋襲擊](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=32520)
 
 ## 蔡英文
 
-- [市民時報新聞 蔡英文總統授勳梅健華處長表彰其提升台美關係傑出貢獻](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=32711)
-- [市民時報](http://citytimes.tw/)
-
-## 蔣根煌
-
-- [市民時報新聞 大學指考新北試場周邊部分道路紅黃線及人行道開放停車](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=32545)
+- [市民時報新聞 蔡英文總統鼓勵小朋友繼續發揮想像力](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=32490)
+- [市民時報新聞 蔡英文總統接受「法新社」（AFP）專訪](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=32385)
+- [市民時報新聞 蔡英文總統接見華府智庫布魯金斯研究院訪團](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=32211)
+- [市民時報新聞 蔡英文總統在民國１００年時早已放棄１８％](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=32396)
+- [市民時報新聞 蔡英文總統為年改道歉 渡也：會破產的是總統](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=32245)
+- [市民時報新聞 蔡英文總統接見美國新墨西哥州州長馬婷妮訪問團](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=32398)
+- [市民時報新聞 蔡英文總統呼籲結合國際志同道合國家　對抗反民主力量](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=32342)
+- [市民時報新聞 陳建仁副總統盼美國越柬寮僑胞為新南向政策貢獻關鍵的力量](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=32277)
 
 ## 賴清德
 
-- [市民時報新聞 個人資料保護專案辦公室正式揭牌](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=32759)
+- [市民時報新聞 行政院會通過「勞動事件法」草案](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=32200)
+
+## 邱太三
+
+- [市民時報新聞 法務部長邱太三冷漠不回應，業者表示邱部長若不處理死刑就下台](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=31272)
 
 ## 鄭文燦
 
-- [市民時報新聞 鄭文燦出席拉拉山水蜜桃行銷記者會](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=32582)
-- [推航空城 鄭文燦：大園將脫胎換骨 – 台灣明鏡新聞網](http://www.webnews.tw/2018/10/%e6%8e%a8%e8%88%aa%e7%a9%ba%e5%9f%8e-%e9%84%ad%e6%96%87%e7%87%a6%ef%bc%9a%e5%a4%a7%e5%9c%92%e5%b0%87%e8%84%ab%e8%83%8e%e6%8f%9b%e9%aa%a8/)
-- [市民時報新聞 永安消防分隊遷建工程上樑儀式 鄭文燦應邀出席](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=32700)
+- [市民時報新聞 鄭文燦出席2018桃園蓮花季發表記者會](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=32222)
+- [市民時報新聞 鄭文燦出席桃園蓮花季蓮花餐輔導方案成果發表會](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=31274)
+- [市民時報新聞 桃園平鎮農會產銷策略聯盟講習暨客家料理品嚐大會](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=32257)
 
-## 顧立雄
+## 黃國昌
 
-- [市民時報新聞 陳建仁副總統出席2018台灣服務業大評鑑頒獎典禮](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=32715)
+- [市民時報新聞 國發會回應黃國昌委員記者會](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=31311)
 
-## 魏明谷
+## 黃世杰,黃秋
 
-- [市民時報新聞 因應豪雨特報 魏明谷到員林市勘察水情狀況](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=32674)
+- [市民時報新聞 美麗華大直影城內鬥事件，今凌晨暫停營業１個月](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=32197)
 
-## 林佳龍,陳盛
+## 侯友宜,林俊憲
 
-- [市民時報新聞 香港叮叮車及機身機艙彩繪花博圖案 創意行銷台中觀光](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=32586)
+- [市民時報新聞 文大宿舍案立委林俊憲、台北市議員王威中:應推宿舍版公宅](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=32208)
 
-## 張忠謀,蔡英文
+## 林聰賢,蔡英文
 
-- [市民時報新聞 授證工研院院士蔡英文總統勉為台灣尋找下一階段轉型動力](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=32783)
-
-## 林佳龍,賴順仁
-
-- [台中敬老愛心卡 可能加碼 – 台灣明鏡新聞網](http://www.webnews.tw/2018/10/%e5%8f%b0%e4%b8%ad%e6%95%ac%e8%80%81%e6%84%9b%e5%bf%83%e5%8d%a1-%e5%8f%af%e8%83%bd%e5%8a%a0%e7%a2%bc/)
-
-## 林智堅,賴清德
-
-- [市民時報新聞 賴清德呼籲各界合作塑造優質品牌 提升台灣觀光產業](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=32723)
+- [市民時報新聞 蔡英文總統訪視高雄市旗山地區香蕉產業](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=32279)
+- [市民時報新聞 蔡英文總統訪視高雄市美濃地區野蓮產業](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=32278)
 
 ## 許崑源,韓國瑜
 
-- [高雄市 | 台灣民眾電子報](http://www.allnews.tw/?cat=29)
+- [10 | 十月 | 2018 | 台灣民眾電子報](http://www.allnews.tw/?m=20181010)
+- [10 | 十月 | 2018 | 台灣民眾電子報](http://www.allnews.tw/?m=20181010&variant=zh-hant)
 
-## 郝龍斌,馬英九
+## 張志銘,李智,陳一郎
 
-- [瓷之美(王俠軍老師的創作)--八方新氣-生活| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=5&id=130209)
+- [市民時報新聞 基隆關舉行107年第1次業者聯合座談會並表揚績優從業人員](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=31277)
 
-## 王家貞,王瑄,蔡英文
+## 蔡英文,陳水扁,馬英九
 
-- [市民時報新聞 蔡英文總統主持2018總統教育獎頒獎典禮](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=32820)
+- [無綫新聞 - 兩岸 - 台灣舉行雙十慶典 蔡英文發表講話提及兩岸關係 - tvb.com](http://news.tvb.com/greaterchina/5bbd6ff6e60383bf5a2310af)
 
-## 張忠謀,蔡英文,陳水扁
+## 劉櫂豪,張國洲,饒慶鈴,黃健庭
 
-- [無綫新聞 - 兩岸 - 蔡英文：派張忠謀赴亞太經合組織會議為「台灣共識」 - tvb.com](http://news.tvb.com/greaterchina/5bb44da2e60383145fe78884)
+- [市民時報新聞 台東縣府國慶升旗 黃健庭期台東更好 陳樹菊捐積蓄保單逾千萬助偏鄉醫療](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=39654)
 
-## 林佳龍,林右昌,蔡英文
+## 林佳龍,楊典忠,賴佳微,賴順仁,鄭功進,鄭麗君
 
-- [市民時報新聞 蔡英文總統出席2018年全國大露營開幕典禮](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=32644)
+- [市民時報新聞 台中文創園區轉型  文資園區](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=32461)
 
-## 林佳龍,蔡其昌,蔡英文
+## 何欣純,余宛如,吳思瑤,張廖萬堅,李宏文,李麗芬,江永昌,葉宜津,蘇巧慧,邱志偉,鍾佳濱,陳曼麗
 
-- [市民時報新聞 蔡英文總統參訪光復新村、國際非政府組織(INGO)](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=32634)
+- [市民時報新聞 幼托困境打通 政策美意成功公聽會](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=31327)
 
-## 林靜儀,蔡培慧,蔡英文
+## 劉曾玉春,吳春芳,呂淑真,周玉琴,張肇良,徐其萬,曾玉春,李柏坊,李雲強,林俐玲,林志強,林政賢,林正峰,楊朝偉,楊進福,王浩,舒翠玲,范綱祥,萬美玲,蘇志強,許清順,謝彰文,邱佳亮,邱素芬,郭麗華,陳治文,陳美梅,陳麗莉,魯明哲,黃婉如,黃景熙
 
-- [市民時報新聞 蔡英文總統南下前往南投視察 草屯植物公園](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=32600)
-
-## 柯志恩,蔣萬安,郝龍斌
-
-- [市民時報新聞 前教育部長吳茂昆遭監察院彈劾](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=32714)
-
-## 賴清德,邱建富,魏明谷
-
-- [彰化驛光雕藝術饗宴 記住驛站之美 – 台灣明鏡新聞網](http://www.webnews.tw/2018/10/%e5%bd%b0%e5%8c%96%e9%a9%9b%e5%85%89%e9%9b%95%e8%97%9d%e8%a1%93%e9%a5%97%e5%ae%b4-%e8%a8%98%e4%bd%8f%e9%a9%9b%e7%ab%99%e4%b9%8b%e7%be%8e/)
-
-## 林佳龍,江啟臣,蔡成圭,蘇慶雲
-
-- [市民時報新聞 林佳龍出席東華國中北棟校舍改建動土典禮](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=32542)
-
-## 張天欽,李新,蔡英文,陳宗彥,黃煌雄
-
-- [市民時報新聞 蔡英文總統主持新任行政院政務人員及駐外大使宣誓典禮](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=32861)
-
-## 張東正,張耀中,王惠美,邱建富,魏明谷
-
-- [市民時報新聞 魏明谷出席全國郵展在彰化隆重開幕 暨「台灣獼猴郵資票」發行典禮](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=32826)
-
-## 何敏誠,林佳龍,江肇國,王俊傑,邱素貞,鄭功進,黃國書
-
-- [市民時報新聞 台中車站廣場完工啟用](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=32708)
+- [市民時報新聞 桃園市議會第一屆第七會期質詢率暨議事透明度觀察報告](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=32425)
 
 
