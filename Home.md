@@ -1,62 +1,51 @@
-## 莊嚴
+## 陳盛
 
-- [市民時報新聞 孫中山逝世93周年 中華公所緬懷](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25359)
+- [市民時報新聞 花博石虎彩繪叮叮車香港上路 向國際行銷台中花博](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25209)
 
-## 張花冠
+## 吳敦義
 
-- [張縣長接見IBAF世界少棒錦標賽鄒族國手-社會| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=2&id=30221)
+- [市民時報新聞 國民黨主席吳敦義對執政黨政府近日政策看法](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25197)
 
 ## 朱立倫
 
+- [市民時報新聞 捷運三鶯線列車外觀票選活動開跑！](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25336)
+- [市民時報新聞 新北與阿里巴巴國際交易市場合作 協助企業搶攻全球商機](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25193)
 - [市民時報](http://citytimes.tw/)
+
+## 林佳龍
+
+- [市民時報新聞 康寧友達攜手合作建置太陽能板，響應綠能發電](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25194)
 
 ## 柯文哲
 
-- [市民時報新聞 公共運輸定期票13日起開放預購 歡迎持悠遊卡至捷運車站購買](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25337)
-
-## 羅致政
-
-- [市民時報新聞 立委羅致政前往板橋頂新公園植樹活動](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25326)
-- [市民時報新聞 公部門達成共識軍改軍人月退樓地板38990元](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25285)
-
-## 蔡英文
-
-- [市民時報新聞 陳建仁副總統出席「2018台灣資安大會」](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25388)
+- [市民時報新聞 柯文哲出席南港小彎基地公宅開工儀式](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25239)
 
 ## 鄭文燦
 
-- [市民時報新聞 桃園市府衛生局全國首創採用藥品優良運銷規範（GDP），將疫苗專業配送至全市253家合約醫療院所](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25398)
+- [市民時報新聞 鄭文燦出席桃園彩色海芋季開幕典禮](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25269)
 
-## 饒慶鈴
+## 陳文彬
 
-- [市民時報新聞 台東縣長濱鄉農會慶祝農民節活動](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25280)
+- [市民時報新聞 彰化縣暫定古蹟「太岳之胤」古厝認養](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25210)
 
-## 周秀真,魏明谷
+## 黃偉哲
 
-- [市民時報新聞 2018植樹在和美 魏明谷捲袖在重金屬汙染整治後土地種下愛](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25300)
+- [市民時報新聞 民進黨台南市長初選民調 黃偉哲勝出](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25232)
 
-## 徐國勇,賴清德
+## 黃秀芳
 
-- [市民時報新聞 賴清德院長座車係為租用之舊款車](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25375)
+- [市民時報新聞 立委黃秀芳主持酒類食安品質誰保障？記者會](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25198)
 
-## 柯文哲,蘇煥智
+## 吳敦義,郝龍斌
 
-- [市民時報新聞 蘇煥智接受Yahoo TV 「阿苗帶風向」主持人苗博雅直播專訪](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25389)
+- [市民時報新聞 吳敦義主席至繆德生上校靈堂捻香致意](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25234)
 
-## 呂秀蓮,蔡明憲,蔡英文
+## 卓榮泰,宋楚瑜,徐國勇,賴清德
 
-- [市民時報新聞 陳建仁副總統出席「台灣聯合國協進會第8屆第1次會員大會」](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25278)
+- [市民時報新聞 陳建仁副總統：傳統產業與中小企業是台灣經濟發展重要支柱](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25208)
 
-## 李進勇,蔡英文,賴清德
+## 劉景滄,劉錦昌,洪宗熠,蕭如意,蕭淑芬,詹木根,陳素月,魏明谷
 
-- [市民時報新聞 賴清德前往雲林參訪果菜生產合作社](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25271)
-
-## 朱立倫,李登輝,柯文哲,蘇煥智,陳定南
-
-- [市民時報新聞 蘇煥智接受Yahoo TV 「阿苗帶風向」主持人苗博雅直播專訪２](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25390)
-
-## 蘇家明,邱素芬,鄭文燦,陳美梅,黃婉如
-
-- [市民時報新聞 鄭文燦出席桃園區國際路一段401巷道路改善工程開工典禮](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25397)
+- [市民時報新聞 第一屆社頭織襪產業園-廠商嘉年華會暨台灣手套博物館揭幕儀式](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25267)
 
 
