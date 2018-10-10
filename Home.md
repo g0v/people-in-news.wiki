@@ -1,106 +1,78 @@
-## 吳宏謀
-
-- [市民時報新聞 第64屆航海節高雄區慶祝大會 桌球、羽球會前聯誼賽名單出爐](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=30533)
-
-## 呂秀蓮
-
-- [市民時報新聞 前副總統呂秀蓮表示民進黨已經與我沒有關係了](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=30552)
-
 ## 朱立倫
 
-- [市民時報新聞 行銷三鶯樹地區地方特色 朱立倫化身總鋪師烹飪在地特色美食](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=30637)
-- [市民時報新聞 新北106年度自行研究頒獎 朱立倫鼓勵獲獎同仁持續創新精進](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=30390)
+- [市民時報新聞 金山磺溪橋復建完工通車](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=29257)
+- [市民時報新聞 全台唯一創客界滑車大賽 朱立倫鼓勵孩子們創作中學習](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=29312)
 - [市民時報](http://citytimes.tw/)
+- [市民時報新聞 美國紐約電影學院首度來台朱立倫：歡迎更多媒體及影視產業加入新北市大家庭](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=29138)
 
-## 林佳龍
+## 林進忠
 
-- [市民時報新聞 台中市長林佳龍視察船艇救援演練](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=30660)
-- [市民時報新聞 林佳龍出席台中市高中暨國中小畢業生市長獎頒獎典禮](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=30623)
-
-## 林聰賢
-
-- [市民時報新聞 秘書長陳菊參觀 總統府大開放-特色農產市集](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=30655)
+- [市民時報新聞 國立嘉義大學視覺藝術系系友邀請展，文化局4樓展覽室展出](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=29204)
 
 ## 柯文哲
 
-- [市民時報新聞 柯文哲視察萬安41號演習](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=30696)
-- [市民時報新聞 柯文哲主持內湖區里長市政座談會](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=30459)
-- [市民時報新聞 柯文哲出席淡蘭國家級綠道啟動記者會](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=30609)
+- [市民時報新聞 錫口碼頭舉辦「拒做『毒』行俠，安居一起來」犯罪預防宣導活動](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=29065)
 
-## 田智宣
+## 胡志強
 
-- [市民時報新聞 健康保肺  遠離肺癌](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=30518)
+- [臺中市100年度國際身心障礙者日與表揚大會暨臺中市不動產聯盟『閃亮地政‧讓愛發光』-活動| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=7&id=36384)
 
 ## 蔡英文
 
-- [市民時報新聞 蔡英文總統與海地總統摩依士簽署聯合公報](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=30397)
-- [市民時報新聞 蔡英文總統接見中美洲統合體秘書長席瑞索一行](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=30442)
-- [市民時報新聞 蔡英文總統主持「軍禮歡迎海地總統摩依士伉儷」一行](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=30368)
-- [市民時報新聞 蔡英文總統期許工程師繼續發揮智慧經驗　打造更好的台灣](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=30585)
-- [市民時報新聞 陳建仁副總統接見財團法人台灣兒童暨家庭扶助基金會全國扶幼主委研討暨聯誼活動與會代表](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=30685)
+- [市民時報新聞 陳菊秘書長接見「泰國中華會館回國訪問團」](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=29116)
+- [市民時報新聞 陳建仁副總統盼藉國外經驗推動台灣婚姻平權](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=29262)
+- [市民時報新聞 蔡英文總統在「世界醫師會」大會發表錄影談話](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=29115)
+- [市民時報新聞 參觀「新一代設計展」 蔡英文總統肯定年輕世代的設計實力](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=29381)
+- [市民時報新聞 蔡英文總統期盼諾魯持續支持台灣國際參與　為中華民國仗義發聲](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=29069)
+- [市民時報新聞 蔡英文總統接見「國際獅子會300-E2區行政服務團隊暨分會會長」](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=29261)
 
-## 蘇嘉全
+## 賴清德
 
-- [市民時報新聞 外交部歡迎捷克參議院衛生及社會政策委員會主席柯里巴率團訪華](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=30379)
+- [市民時報新聞 行政院會通過 刑事訴訟法第311條修正草案](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=29213)
+- [台南市新市區「白蓮霧節」熱鬧登場 遠東科大扮重要幕後推手-校園| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=6&id=106106)
 
-## 鄭麗君
+## 鄭文燦
 
-- [市民時報新聞 永恆的建築詩人王大閎安詳辭世](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=30423)
+- [市民時報新聞 鄭文燦出席107年綠色消費樂購月](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=29348)
 
-## 魯明哲
+## 陳金德
 
-- [119節捐義消救助物品-社會| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=2&id=24819)
+- [市民時報新聞 宜蘭縣政府所屬學校藝文績優團隊表揚典禮](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=29132)
 
-## 呂秀蓮,姚文智
+## 黃敏惠
 
-- [市民時報新聞 民進黨徵召姚文智 呂秀蓮晚間發表退黨聲明](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=30486)
+- [創意諸羅城科學168受好評-活動| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=7&id=67)
 
-## 張博雅,蔡英文
+## 張宏陸,蔣根煌,蘇貞昌
 
-- [市民時報新聞 蔡英文總統國宴款待海地總統摩依士暨互贈勳章](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=30396)
+- [市民時報新聞 立委張宏陸關心生活污水直接排入新北市十八份坑溪與啞口坑溪，嚴重影響兩條溪的水質](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=29158)
 
-## 鄭文燦,黃適卓
+## 林佳龍,王立任,顏莉敏
 
-- [市民時報新聞 桃園捷運‧京成電鐵締結友好關係合作意向書簽署](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=30508)
+- [市民時報新聞 台中中港特定區計畫道路完工](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=29189)
 
-## 何文海,劉士州,林佳龍
+## 林俊福,管碧玲,蔡英文
 
-- [市民時報新聞 南屯端午木屐節6月18日登場](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=30529)
+- [市民時報新聞 蔡英文總統接見「第25屆全國十大傑出愛心媽媽慈暉獎」得獎人](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=29109)
 
-## 余文欽,李麗華,黃秀珠
+## 林水木,賴岸璋,邱建富,魏明谷
 
-- [「志得其樂.藝起呈現-102年度志工研習作品成果發表展」-活動| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=7&id=77187)
+- [市民時報新聞 彰化市農會百週年慶系列活動將於6月1日至3日登場](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=29108)
 
-## 吳志揚,李國璋,林智堅
+## 張博雅,潘孟安,蔡英文,蘇嘉全,蘇貞昌,賴清德
 
-- [市民時報新聞 新竹市立棒球場經費增加案 教育處說明](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=30539)
+- [市民時報新聞 蔡英文總統出席屏東縣同鄉會總會第一屆第二次會員代表大會](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=29287)
 
-## 徐定禎,林明裕,魏明谷
+## 林士堅,王惠美,粘禮淞,謝典霖,魏明谷,黃振彥
 
-- [市民時報新聞 頭份市長徐定禎參觀彰化成功高中學習免費綠能午餐政策推動及落實食安管理經驗](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=30550)
+- [市民時報新聞 魏明谷出席彰化鹿港龍王祭-龍舟開光點睛儀式](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=29301)
 
-## 李清聖,蘇震清,邱炬峰
+## 林富寶,林芳如,蔡其昌,蘇嘉全,邱議瑩,陳其邁
 
-- [市民時報新聞 民進黨長治鄉長提名人巫國彰 凌晨心肌梗塞過世](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=30656)
+- [市民時報新聞 節令限定美味 高雄鳳荔季立法院舉辦行銷記者會](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=29103)
 
-## 顧立雄,黃偉哲,黃國昌
+## 姚嘉文,林麗蟬,洪宗熠,蔡英文,邱太三,鄭麗君,陳素月,魏明谷,黃秀芳
 
-- [市民時報新聞 黃國昌質疑黃偉哲辦公室涉及關說特定廠商使用工研院字樣案 澄清說明](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=30542)
-
-## 林明裕,葉菊蘭,賴清德,陳盛,魏明谷
-
-- [市民時報新聞 台日友好交流 2018年第11屆台日觀光高峰論壇](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=30614)
-
-## 卓榮泰,蔡英文,賴清德,鄭麗君,黃煌雄
-
-- [市民時報新聞 蔡英文總統主持「促進轉型正義委員會布達暨揭牌典禮」](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=30525)
-
-## 俄鄧‧殷,俄鄧‧殷艾,劉世芳,康裕成,李昆澤,陳其邁
-
-- [高雄市議員邱俊憲競選總部進駐茶會選戰倒數設戰堡議長帶頭拚政績 | 台灣民眾電子報](http://www.allnews.tw/?p=37460)
-
-## 林幼,楊秋興,蘇明輝,蘇煥智,許文龍,許添財,賴清德,郭添財,馬英九,黃郁文
-
-- [慶祝中華民國100年舉辦「管絃樂與千人大合唱」-活動| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=7&id=23086)
+- [市民時報新聞 吾鄉風光-2018總統府音樂會詮釋新舊交融古縣城彰化](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=29354)
 
 
