@@ -1,62 +1,71 @@
-## 徐榛蔚
+## 李中
 
-- [市民時報新聞 僑委會綜訪團美加西行前獻藝花蓮鄉親](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=27217)
+- [市民時報新聞 基隆關持續加強出口查緝](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=27066)
+
+## 徐中雄
+
+- [徐副市長見證國際扶輪3460地區行動專車捐贈儀式-生活| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=5&id=71419)
 
 ## 朱立倫
 
-- [市民時報新聞 全國首座公路及捷運 三孔隧道貫通](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=27159)
-- [市民時報新聞 安坑輕軌持續朝110年底完工目標邁進](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=27160)
-- [市民時報新聞 三重綜合運動場重新啟用 新北再添國家級跑道](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=27137)
+- [市民時報新聞 朱立倫出席金山地區市地重劃開發工程今動工典禮](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=27088)
 - [市民時報](http://citytimes.tw/)
+
+## 李登輝
+
+- [市民時報新聞 僑務委員陳龍飛返鄉送愛 助學上百萬](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=27072)
+
+## 林佳龍
+
+- [市民時報新聞 台中與昌原馬山球場簽署友好城市及台中宣言](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=27099)
+- [市民時報新聞 林佳龍力推釜山台中直航 韓國會議員允諾全力促成](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=27121)
+
+## 林右昌
+
+- [市民時報新聞 盛世公主郵輪基隆港首航 林右昌期許帶動郵輪產業發展](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=27008)
 
 ## 柯文哲
 
-- [市民時報新聞 柯文哲出席食安西遊記園遊會](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=27214)
-- [市民時報新聞 士林官邸玫瑰盛放 柯文哲也聞香而來](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=27171)
-
-## 涂醒哲
-
-- [市民時報新聞 北排綠園道的工程 河道加深加寬、解決淹水](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=27240)
+- [市民時報新聞 內科2.0第一棒  大港墘公園完工](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=27096)
 
 ## 蔡英文
 
-- [Tsai, foreign dignitaries eat xiaolongbao at National Day reception | Politics | FOCUS TAIWAN - CNA ENGLISH NEWS](http://focustaiwan.tw/news/aipl/201810100022.aspx)
-- [市民時報新聞 蔡英文總統出訪友邦「史瓦濟蘭」贈禮說明記者會](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=27136)
-- [市民時報新聞 蔡英文總統接見華府智庫「美國企業研究院」民主及安全訪問團](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=27244)
+- [Nobel peace laureate to speak at Taiwan forum this week | Politics | FOCUS TAIWAN - CNA ENGLISH NEWS](http://focustaiwan.tw/news/aipl/201810100024.aspx)
+- [無綫新聞 - 兩岸 - 國台辦批蔡英文講話充斥分裂謬論 展現對抗思維 - tvb.com](http://news.tvb.com/greaterchina/5bbe09cee60383185b2310b3)
 
-## 蘇嘉全
+## 鄭文燦
 
-- [市民時報新聞 107年國慶籌備會成立 今年焰火在花蓮 晚會在宜蘭](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=27241)
+- [市民時報新聞 桃園市政府發布桃園大眾捷運公司人事案](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=27054)
+- [市民時報新聞 鄭文燦頒發桃園市府106年度績優研考人員](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=27078)
+- [市民時報新聞 鄭文燦出席國道二號橋下空間兒童冒險公園啟用典禮](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=27019)
+- [市民時報新聞 針對民間公司舉行的「樂托邦國際音樂節」噪音問題之說明](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=27005)
 
-## 賴清德
+## 張耀華,陳明利
 
-- [市民時報新聞 行政院會通過國民參與刑事審判法草案](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=27130)
-- [市民時報新聞 教育部長潘文忠請辭 賴清德極力慰留](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=27185)
-- [市民時報新聞 行政院會通過農民健康保險條例部分條文修正草案](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=27131)
+- [中美英文音樂慈善夏令營活動-活動| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=7&id=25)
 
-## 徐國勇,賴清德
+## 徐耀昌,林佳龍
 
-- [市民時報新聞 行政院宣布吳茂昆出任教育部長一職](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=27243)
-- [市民時報新聞 行政院：政府「維持現狀」之兩岸政策立場一致](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=27242)
+- [市民時報新聞 跨域守護石虎棲地 台中苗栗簽合作保育備忘錄](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=26897)
 
-## 林佳龍,洪宗熠
+## 蔡英文,蕭美琴
 
-- [市民時報新聞 召委洪宗熠率領立法院內政委員會考察台中綠川](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=27246)
+- [市民時報新聞 蔡英文總統從花蓮濱海到縱谷行旅](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=26856)
 
-## 蔡英文,賴清德
+## 林右昌,蔡英文,蔡適應
 
-- [市民時報新聞 行政院長賴清德率媒體走訪花蓮](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=27200)
+- [市民時報新聞 蔡英文總統出席台灣港務公司「基隆港軍用碼頭及威海營區遷建工程」動工典禮](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=26896)
 
-## 陳文彬,魏明谷
+## 蔡英文,賴清德,鄭文燦
 
-- [市民時報新聞 彰化十乘十  獨立短片首映 呈現最美彰化味](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=27163)
+- [市民時報新聞 賴清德院長來了！台三線客庄展新意](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=26965)
 
-## 林佳龍,林右昌,江肇國
+## 呂秀蓮,林聰賢,蔡英文,鄭文燦
 
-- [市民時報新聞 台中綠柳川治理有成 基隆市長林右昌盼市內河川整治與台中一樣美麗](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=27182)
+- [市民時報新聞 蔡英文總統出席「2018桃園農業博覽會」](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=26922)
 
-## 張宏林,李應元,蔡英文,陳曼麗,高成炎
+## 林沐惠,王如經,翁聰賢,陳明文,陳美惠,黃麗貞
 
-- [市民時報新聞 蔡英文總統與「2018全國NGOs環境會議」環保團體代表茶敘](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=27221)
+- [第四屆全國銀髮族高爾槌球.賓果投擲大賽-活動| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=7&id=51)
 
 
