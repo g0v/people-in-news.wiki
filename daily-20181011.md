@@ -1066,6 +1066,7 @@
 - [自立晚報 - 新北市眷村文化節 朱立倫出任務](http://www.idn.com.tw/news/news_content.php?catid=5&catsid=7&catdid=0&artid=20181010hsieh002)
 - [自立晚報 - 新北環保局歡慶30歲生日 萬人接力做掃帚](http://www.idn.com.tw/news/news_content.php?catid=5&catsid=7&catdid=0&artid=20181011joanne011)
 - [自立晚報 - 觀塘案環評過關 朱:籲中央尊重專業](http://www.idn.com.tw/news/news_content.php?catid=5&catsid=7&catdid=0&artid=20181009joanne021)
+- [新北聲動、時尚，客傳雪梨，2018新北客家青年澳洲交流團，海外傳承客家文化 | PeoPo 公民新聞](https://www.peopo.org/news/380815)
 
 ## 朱立倫,李慶元,柯文哲
 
@@ -1324,6 +1325,10 @@
 
 - [桃園市政府 | 指傳媒 Fingermedia](http://www.fingermedia.tw/?tag=%e6%a1%83%e5%9c%92%e5%b8%82%e6%94%bf%e5%ba%9c)
 
+## 林明溱
+
+- [【天冷了、、 伸手幫他們好嗎】？縣長林明溱帶頭安置街友 | PeoPo 公民新聞](https://www.peopo.org/news/380317)
+
 ## 林明溱,林玉芬
 
 - [自立生活旅遊網](http://www.idn-news.com/currect/content.php?catdid=1&artid=20181010shin001)
@@ -1412,6 +1417,10 @@
 ## 林聰賢,花村祥,蘇嘉全,賴清德,陳昭南
 
 - [讀者投書》 總評《農田水利法草案》之重大爭議 | 政治 | 新頭殼 Newtalk](https://newtalk.tw/news/view/2018-10-11/151136)
+
+## 林錦城,陳清龍
+
+- [劉雅婷把握機會 亞帕運鐵餅破全國鍍銅 | 運動 | 中央社 CNA](http://www.cna.com.tw/news/aspt/201810110390.aspx)
 
 ## 柯建銘,柯文哲,蔡英文,黃國昌
 
@@ -1562,6 +1571,10 @@
 ## 江義雄,翁重鈞,蔡文旭,黃敏惠
 
 - [「嘉義‧故宮零距離」特展熱鬧揭幕　-活動| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=7&id=21281)
+
+## 洪佳君,蘇巧慧,陳世榮,高敏慧,黃志雄
+
+- [轉動善念，新北有愛，地球平安，大悲行腳為地方祈福，靈鷲人散播愛與和平 | PeoPo 公民新聞](https://www.peopo.org/news/380397)
 
 ## 洪健益,郝龍斌
 
@@ -1722,6 +1735,7 @@
 - [「這位」候選人的競選服務處布置超詭異！網友驚：像靈堂 | 奇人異事 | NOWnews 今日新聞](https://www.nownews.com/news/20181011/3008394/)
 - [年青人要就業要高薪  打倒派系黑金拼經濟  捍衛國旗等於捍衛和平](http://gotv.ctitv.com.tw/2018/10/976023.htm)
 - [【塔位也能偷】出趟國母親骨灰被失蹤　市立納骨塔200塔位遭盜賣 - 鏡週刊](https://www.mirrormedia.mg/story/20180702soc010/)
+- [祈願地球平安，為日本風災及印尼強震祈福，靈鷲山百八觀音開光，帶領民眾認識觀音菩薩 | PeoPo 公民新聞](https://www.peopo.org/news/379717)
 
 ## 莊嚴,邱建富
 
@@ -1896,6 +1910,7 @@
 - [國慶演說僅341字 藍批蔡政府拚經濟喊假的 | 台灣民眾電子報](http://www.allnews.tw/?p=37650)
 - [中時社論：蔡總統「台灣共好」的盲點系列二》請蔡政府婉拒美在台海軍演 - 中時電子報](https://opinion.chinatimes.com/20181011003375-262101)
 - [股民、外資打臉 蔡政府國慶行情變國衰行情 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011004444-260407)
+- [談新南向 總統：台灣幫助亞洲 亞洲幫助台灣 | 政治 | 重點新聞 | 中央社 CNA](http://www.cna.com.tw/news/firstnews/201810110153.aspx)
 
 ## 蔡英文,蕭美琴
 
