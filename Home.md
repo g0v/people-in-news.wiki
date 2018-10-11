@@ -6,10 +6,18 @@
 
 - [市民時報新聞 知名作家李敖病逝 享壽83歲](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25507)
 
+## 李智
+
+- [關於我們 | 上報 Up Media](https://www.upmedia.mg/about.php)
+
 ## 林生
 
 - [全臺主題樂園網 - 全臺樂園地圖](http://www.themepark.net.tw:80/Park)
 - [金曲獎第29屆得獎名單陳奕迅徐佳瑩封歌王歌后 -- 前衛即時新聞 AGTV NEWS](http://www.liku.com.tw/list.php?id=6780)
+
+## 羅斌
+
+- [建構偶戲學術基礎 國際專家交流 - 中時電子報](https://www.chinatimes.com/realtimenews/20181010001454-260405)
 
 ## 莊嚴
 
@@ -128,6 +136,10 @@
 - [市民時報新聞 陳建仁副總統：與全球貿易夥伴合作　奠定台灣全球採購中心地位](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25633)
 - [在你頭頂撒野音樂祭19日台南市南瀛綠都心演出 -- 前衛即時新聞 AGTV NEWS](http://www.liku.com.tw/list.php?id=6620)
 
+## 李進勇
+
+- [虎尾MT 日處理百噸廢棄物 - 中時電子報](https://www.chinatimes.com/newspapers/20181011000658-260107)
+
 ## 林佳龍
 
 - [美環保署副助理署長訪台 玉山論壇發表演講](https://news.rti.org.tw/news/view/id/427878)
@@ -171,11 +183,13 @@
 - [搜尋 施家恩 的結果，第1頁 | 台灣英文新聞](https://www.taiwannews.com.tw/ch/search?keyword=%E6%96%BD%E5%AE%B6%E6%81%A9&page=1)
 - [市民時報新聞 柯文哲出席南港小彎基地公宅開工儀式](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25239)
 - [大巨蛋易主求解套 柯「須合法安全」 - 中時電子報](https://www.chinatimes.com/newspapers/20181011000580-260114)
+- [柯p嗡嗡包網拍價飆4980 網友揭內情 - 中時電子報](https://www.chinatimes.com/realtimenews/20181010002382-260405)
 - [市民時報新聞 迎戰颱風豪雨 北市水利處水災防汛演練備戰](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25421)
 - [市民時報新聞 金剛猩猩「寶寶」遠赴荷蘭，柯文哲前往歡送](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25515)
 - [市民時報新聞 台北市「週五綠色運輸日」由台北推廣至全國](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25054)
 - [金恒煒](http://wenichin.blogspot.com/)
 - [興隆公宅住戶嗆北市府開芭樂票 柯P：還要時間整合 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011001769-260405)
+- [北市府升旗典禮「柯友」出席踴躍 柯P：會出現就是會出現 - 中時電子報](https://www.chinatimes.com/realtimenews/20181010000961-260407)
 - [市民時報新聞 台北YouBike「敬老啟程、幸福轉乘」及突破1億人次！](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25545)
 - [市民時報新聞 公共運輸定期票13日起開放預購 歡迎持悠遊卡至捷運車站購買](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25337)
 - [自由廣場》《金恒煒專欄》問題比「騙子」嚴重多了 - 自由電子報 自由評論網](http://talk.ltn.com.tw/article/paper/1236835)
@@ -229,6 +243,10 @@
 
 - [東京奧運正名公投 蔡明憲:有助台入聯 - 華視新聞網](https://news.cts.com.tw/cts/politics/201809/201809111936777.html)
 
+## 蔡育輝
+
+- [鹽水消防隊廳舍落成 道路待整修 - 中時電子報](https://www.chinatimes.com/newspapers/20181010000613-260107)
+
 ## 蔡英文
 
 - [Taiwan's cross-strait strategy steady-handed: former U.S. official | Politics | FOCUS TAIWAN - CNA ENGLISH NEWS](http://focustaiwan.tw/news/aipl/201810100025.aspx)
@@ -261,7 +279,9 @@
 - [市民時報新聞 AIoT時代來臨　蔡英文總統：台灣絕不落後](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25779)
 - [市民時報新聞 蔡英文總統出席「台北市美國商會2018謝年飯」](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25613)
 - [ETtoday專題報導-全部-第1頁 | ETtoday新聞雲](https://www.ettoday.net/feature/index)
+- [蔡英文國慶演說「四個不會」  游梓翔：只剩三空 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011000015-260407)
 - [出席「玉山論壇」蔡英文：台灣協助亞洲 亞洲協助台灣 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011002211-260407)
+- [看蔡英文國慶演說 黃智賢心寒：中華民國如「漢獻帝」 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011001479-260407)
 - [市民時報新聞 蔡英文總統花蓮行前往富興村鳳梨公園　親自採收品嚐鳳梨](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=26801)
 - [總統蔡英文出席中華民國107國慶大會-1583758 | 三立新聞網](https://www.setn.com/Photos.aspx?ProjectID=5490)
 - [市民時報新聞 參訪林田山林業文化園區　蔡英文總統肯定林業文化保存完善](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=26816)
@@ -327,6 +347,7 @@
 - [賴清德：促轉會不因個別事件 改變公正角色 - 火線話題](https://news.rti.org.tw/hotLine/view/id/304)
 - [極端氣候下的大地工程╱還水於地 還地於海 - 新聞專題](https://news.rti.org.tw/subject/view/id/1909)
 - [極端氣候下的大地工程╱江河怒吼 千堤難防 - 新聞專題](https://news.rti.org.tw/subject/view/id/1906)
+- [外交部政院報告：美中關係劇烈變化前所未見 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011002471-260407)
 - [市民時報新聞 清明連假 賴清德請交通部督導疏運單位強化整備](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=26724)
 - [市民時報新聞 因應近期國際兩岸局勢 總統蔡英文召開國安首長會議](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25610)
 - [觀塘翻案 潘忠政：不放棄搶救藻礁 11月3日上凱道 - 中時電子報](https://www.chinatimes.com/realtimenews/20181009003320-260405)
@@ -359,10 +380,15 @@
 ## 陳其邁
 
 - [〈韓流來襲3〉韓國瑜震動高雄　陳菊陳其邁暫泯恩仇【壹特報】](https://www.nextmag.com.tw/realtimenews/news/449196)
+- [高雄》陳其邁稱自己醫師出身 要讓偏鄉跟市區醫療資源一樣 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011001499-260407)
 
 ## 陳文彬
 
 - [市民時報新聞 彰化縣暫定古蹟「太岳之胤」古厝認養](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25210)
+
+## 陳明志
+
+- [滿頭鮮血逛大街 他因為這個原因自殘... - 中時電子報](https://www.chinatimes.com/realtimenews/20181011002462-260402)
 
 ## 陳瑞昌
 
@@ -379,6 +405,9 @@
 ## 韓國瑜
 
 - [汪志雄觀點：高雄市狂打省籍牌，民進黨為何如此不堪？-風傳媒](https://www.storm.mg/article/533427)
+- [高雄》韓流發威 網友自發借休旅車送北漂返鄉投票 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011001339-260407)
+- [影》高市街頭千面國旗飛揚 民眾高呼：韓國瑜凍蒜！ - 中時電子報](https://www.chinatimes.com/realtimenews/20181011001321-260407)
+- [網友自製競選影片爆抄襲　韓國瑜：別在技術性問題做文章 -- 上報 / 焦點](https://www.upmedia.mg/news_info.php?SerialNo=49716)
 
 ## 顧立雄
 
@@ -502,6 +531,10 @@
 - [車城國小重建 潘孟安回母校動土 – 台灣明鏡新聞網](http://www.webnews.tw/2018/10/%e8%bb%8a%e5%9f%8e%e5%9c%8b%e5%b0%8f%e9%87%8d%e5%bb%ba-%e6%bd%98%e5%ad%9f%e5%ae%89%e5%9b%9e%e6%af%8d%e6%a0%a1%e5%8b%95%e5%9c%9f/)
 - [車城國小重建 潘孟安回母校動土 | 台灣民眾電子報](http://www.allnews.tw/?p=37501)
 
+## 張麗善,謝淑亞
+
+- [雲林》張麗善腳傷 缺席勞工後援會成立 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011001676-260407)
+
 ## 徐國勇,賴清德
 
 - [市民時報新聞 賴清德院長座車係為租用之舊款車](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25375)
@@ -609,6 +642,8 @@
 - [台股開盤重挫 賴揆指示穩定金融市場](https://news.rti.org.tw/news/view/id/427883)
 - [顧爾德專欄：民進黨該懂得珍惜「詹順貴們」-風傳媒](https://www.storm.mg/article/534982)
 - [市民時報新聞 賴清德期勉生醫產業發展成為下一個兆元產業](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25427)
+- [賴揆指示施俊吉召集財金部會 穩定金融市場 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011002362-260407)
+- [【股民大失血】台股盤中跌逾600點　500多家跌停 -- 上報 / 焦點](https://www.upmedia.mg/news_info.php?SerialNo=49721)
 - [總統府同意林全請辭 蔡英文介紹新閣揆賴清德 -- 前衛即時新聞 AGTV NEWS](http://www.liku.com.tw/list.php?id=6637)
 
 ## 蔡英文,邱建富
@@ -631,10 +666,15 @@
 ## 蔡英文,韓國瑜
 
 - [新聞透視－抹黑韓國瑜 民進黨是否照辦 - 中時電子報](https://www.chinatimes.com/newspapers/20181007000613-260106)
+- [【幫我回家】自製影片挺韓國瑜　「北漂青年」心酸引熱議 -- 上報 / 焦點](https://www.upmedia.mg/news_info.php?SerialNo=49618)
 
 ## 蔡英文,高建智
 
 - [市民時報新聞 蔡英文總統主持「新任國家安全會議秘書長等政務人員及駐外大使宣誓典禮」](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25530)
+
+## 蘇貞昌,陳其邁
+
+- [擔心選民認不清 民進黨許乃文掛聯合看板 - 中時電子報](https://www.chinatimes.com/realtimenews/20181010002410-260407)
 
 ## 謝典霖,魏明谷
 
@@ -654,6 +694,10 @@
 - [館長聲稱被臉書停權7天 怒嗆：陳其邁可以來啊](http://gotv.ctitv.com.tw/2018/10/975822.htm)
 - [黨產會保庇？高雄雙雄到底誰該斷奶 | 台灣民眾電子報](http://www.allnews.tw/?p=37514&variant=zh-hant)
 - [政治斷奶、北漂影片延燒 韓國瑜：快成阿里巴巴與40大盜](http://gotv.ctitv.com.tw/2018/10/975940.htm)
+- [高雄》北漂影片延燒 韓國瑜：放馬過來！ - 中時電子報](https://www.chinatimes.com/realtimenews/20181011002158-260407)
+- [館長聲稱被臉書停權7天  怒嗆：陳其邁可以來啊 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011000017-260407)
+- [高雄》綠營輪番修理 韓國瑜：快成阿里巴巴與40大盜 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011002073-260407)
+- [高雄》陳其邁婉謝館長邀約 「要比政策牛肉不是比肌肉」 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011002400-260407)
 - [逼哭北漂族！　韓國瑜競選廣告爆抄襲爭議 | 即時新聞 | 新聞 | 壹電視 NextTV](http://www.nexttv.com.tw/news/realtime/politics/12168827/%E9%80%BC%E5%93%AD%E5%8C%97%E6%BC%82%E6%97%8F%EF%BC%81%E3%80%80%E9%9F%93%E5%9C%8B%E7%91%9C%E7%AB%B6%E9%81%B8%E5%BB%A3%E5%91%8A%E7%88%86%E6%8A%84%E8%A5%B2%E7%88%AD%E8%AD%B0)
 - [韓國瑜推「幫我回家」短片　18萬點閱逼哭網友 | 即時新聞 | 新聞 | 壹電視 NextTV](http://www.nexttv.com.tw/news/realtime/politics/12168531/%E9%9F%93%E5%9C%8B%E7%91%9C%E6%8E%A8%E3%80%8C%E5%B9%AB%E6%88%91%E5%9B%9E%E5%AE%B6%E3%80%8D%E7%9F%AD%E7%89%87%E3%80%8018%E8%90%AC%E9%BB%9E%E9%96%B1%E9%80%BC%E5%93%AD%E7%B6%B2%E5%8F%8B)
 
@@ -664,6 +708,10 @@
 ## 顧立雄,黃國昌
 
 - [黃有容 - 中國時報 - 中時電子報](https://www.chinatimes.com/reporter/2093)
+
+## 高思博,黃偉哲
+
+- [台南市國慶升旗 英挺女憲兵首度擔綱升旗手 - 中時電子報](https://www.chinatimes.com/realtimenews/20181010001553-260407)
 
 ## 仉桂美,高金素梅
 
@@ -682,6 +730,10 @@
 - [日報 - 中時電子報](https://www.chinatimes.com/newspapers/)
 - [10月11日三大報頭條 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011000940-260405)
 - [ETtoday政治新聞 | ETtoday新聞雲](https://www.ettoday.net/news/focus/%E6%94%BF%E6%B2%BB/)
+
+## 侯友宜,陳其邁,韓國瑜
+
+- [最低工資法先審後核 許銘春：上級機關應受拘束 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011002311-260407)
 
 ## 卓榮泰,蔡英文,蘇嘉全
 
@@ -711,6 +763,14 @@
 ## 姚嘉文,林明德,邱建富
 
 - [彰化文藝季陣容堅強 文學家14日登場發揚磺溪精神 -- 前衛即時新聞 AGTV NEWS](http://www.liku.com.tw/list.php?id=5820)
+
+## 姚文智,柯文哲,秦慧珠
+
+- [曾收到請帖「但拜託不要來」　柯文哲：不只被一黨封殺 -- 上報 / 焦點](https://www.upmedia.mg/news_info.php?SerialNo=49722)
+
+## 姚立明,陳其邁,韓國瑜
+
+- [陳其邁組10綠委總幹事團 韓國瑜求：快點「政治斷奶」 - 中時電子報](https://www.chinatimes.com/realtimenews/20181010000019-260407)
 
 ## 康裕成,管碧玲,陳信瑜
 
@@ -764,6 +824,10 @@
 
 - [全國首創購買LED照明服務 亮10年、不花市庫半毛錢 - 熱門新訊 - 自由電子報](http://market.ltn.com.tw/article/4785)
 
+## 管碧玲,陳其邁,韓國瑜
+
+- [國慶夜藍綠拚場拚人氣 旗鼓相當 - 中時電子報](https://www.chinatimes.com/newspapers/20181011000574-260118)
+
 ## 蔣萬安,賴清德,鄭文燦
 
 - [天然氣供電評估何時出爐 賴揆：越快越好 - 火線話題](https://news.rti.org.tw/hotLine/view/id/309)
@@ -772,13 +836,25 @@
 
 - [2018藝氣風發臺灣共好－卡司公布記者會│Live線上直播│三立新聞網 SETN.COM](https://live.setn.com/Live/1377)
 
+## 鄭麗文,陳其邁,韓國瑜
+
+- [高雄》七大因素恐讓民進黨慘敗！在地高雄人：韓國瑜會當選  - 中時電子報](https://www.chinatimes.com/realtimenews/20181007000985-260407)
+
 ## 陳其邁,陳美雅,韓國瑜
 
 - [「北漂青年」不到1萬人 ？　高雄網友打臉許立明：假新聞 | 台灣好新聞 TaiwanHot.net](https://www.taiwanhot.net/?p=638370)
 
+## Kolas Yotaka
+
+- [台股跌破萬點 政院：國安基金備戰 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011002091-260407)
+
 ## 蔡英文,賴清德,高金素梅
 
 - [風評：許宗力把初心給了民進黨，把遺憾留給中華民國-風傳媒](https://www.storm.mg/article/533975)
+
+## 侯友宜,周錫瑋,朱立倫,莊嚴
+
+- [新北國慶升旗 萬人齊唱國歌 - 中時電子報](https://www.chinatimes.com/realtimenews/20181010001240-260405)
 
 ## 夷將．拔路兒,蔡英文,蕭美琴
 
@@ -796,6 +872,10 @@
 ## 侯友宜,蔡英文,蘇貞昌,賴清德
 
 - [【鏡觀】觀塘之役　戰火未熄 - 鏡週刊](https://www.mirrormedia.mg/story/20181009inf001/)
+
+## 劉世芳,管碧玲,陳其邁,韓國瑜
+
+- [陳揶瑜應斷國民黨奶水 別穿黑內衣 - 中時電子報](https://www.chinatimes.com/newspapers/20181011000572-260118)
 
 ## 卓榮泰,宋楚瑜,徐國勇,賴清德
 
@@ -844,6 +924,7 @@
 ## 李登輝,蔡英文,陳水扁,馬英九
 
 - [【鏡觀】為減稅煞車喝采 - 鏡週刊](https://www.mirrormedia.mg/story/20180925inf002/)
+- [陳水扁批蔡英文國慶演說「四個不會」　「不是等死是什麼？」　 -- 上報 / 焦點](https://www.upmedia.mg/news_info.php?SerialNo=49713)
 
 ## 林明裕,蔡英文,邱建富,魏明谷
 
@@ -872,6 +953,10 @@
 ## Kolas Yotaka,顧立雄
 
 - [台股大跌 Kolas Yotaka：有信心重上萬點 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011002217-260407)
+
+## 李智,洪雪文,蔡英文,郭琇琮,陳勤
+
+- [社評：台灣人其實不關心轉型正義 -- 上報 / 評論](https://www.upmedia.mg/news_info.php?SerialNo=49633)
 
 ## 丁守中,吳佩芸,童仲彥,蔡英文,馬英九
 
@@ -930,6 +1015,10 @@
 
 - [市民時報新聞 鄭文燦出席桃園區國際路一段401巷道路改善工程開工典禮](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25397)
 
+## Kolas Yotaka,谷辣斯．尤達卡
+
+- [谷辣斯濫用法扶？　包正豪轟她：最糟糕的原住民政客 -- 上報 / 焦點](https://www.upmedia.mg/news_info.php?SerialNo=49456)
+
 ## 張廖萬堅,林佳龍,蔡英文,賴清德,黃國書
 
 - [市民時報新聞 陳建仁副總統出席「磐石會第20、21屆會長交接典禮」](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25471)
@@ -981,6 +1070,14 @@
 ## 蔡英文,蘇嘉全,邱太三,陳水扁,陳致中,馬英九
 
 - [綠色執政，保證國慶不給來？ 看扁絕地大反擊… | 互動看政經 | 多媒體看時事 | 時事話題](https://theme.udn.com/theme/story/6773/3415103)
+
+## Kolas Yotaka,侯友宜,陳其邁,韓國瑜
+
+- [台股大跌  政院：有信心重上萬點 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011002071-260407)
+
+## Kolas Yotaka,谷辣斯．尤達卡,賴清德
+
+- [【律師槓發言人】谷辣斯用法扶告法扶律師　第一次告人：因無同居之實 -- 上報 / 焦點](https://www.upmedia.mg/news_info.php?SerialNo=49448)
 
 ## Kolas Yotaka,谷辣斯．尤達卡,顧立雄
 
