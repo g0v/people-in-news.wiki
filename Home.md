@@ -8,6 +8,7 @@
 
 ## 林生
 
+- [全臺主題樂園網 - 全臺樂園地圖](http://www.themepark.net.tw:80/Park)
 - [金曲獎第29屆得獎名單陳奕迅徐佳瑩封歌王歌后 -- 前衛即時新聞 AGTV NEWS](http://www.liku.com.tw/list.php?id=6780)
 
 ## 莊嚴
@@ -226,6 +227,7 @@
 - [拚經濟最大阻礙…　就是蔡政府 - 中時電子報](https://www.chinatimes.com/newspapers/20181011000550-260118)
 - [搜尋 道指 的結果，第1頁 | 台灣英文新聞](https://www.taiwannews.com.tw/ch/search?keyword=%E9%81%93%E6%8C%87&page=1)
 - [市民時報新聞 蔡英文總統聘任田弘茂先生為總統府資政](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25796)
+- [雙十演說 總統:台灣求穩"4不會" - 華視新聞網](https://news.cts.com.tw/cts/politics/201810/201810111939485.html)
 - [關西機場事件滿月 日媒揭中國造假新聞企圖動搖台灣內部](https://news.rti.org.tw/news/view/id/427172)
 - [市民時報新聞  蔡英文總統母親張金鳳辭世 享壽93歲](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25113)
 - [市民時報新聞 蔡英文總統出席「國際大屠殺紀念日」活動](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=24967)
@@ -248,6 +250,7 @@
 - [第八屆金漫獎頒獎典禮 蔡英文:台灣漫畫產業的重視 -- 前衛即時新聞 AGTV NEWS](http://www.liku.com.tw/list.php?id=6648)
 - [Search result for TAEF, page 1 | Taiwan News](https://www.taiwannews.com.tw/en/search?keyword=TAEF&page=1)
 - [國慶向北京喊話　小英：負責任大國，不該是衝突來源 | 台灣好新聞 TaiwanHot.net](https://www.taiwanhot.net/?p=640325)
+- [公視新聞網](https://news.pts.org.tw/article/409287)
 - [2018台灣共好 慶祝中華民國107年國慶 | Radio Taiwan International](http://dtenday.rti.org.tw/2018/)
 - [Search result for Teng Pei-ju, page... | Taiwan News](https://www.taiwannews.com.tw/en/search?keyword=Teng%20Pei-ju&page=1)
 - [Search result for New Southbound Po... | Taiwan News](https://www.taiwannews.com.tw/en/search?keyword=New%20Southbound%20Policy&page=1)
