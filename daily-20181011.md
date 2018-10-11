@@ -82,6 +82,7 @@
 
 - [市民時報新聞 新竹市府幸福街角廣場4月底登場](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25466)
 - [市民時報新聞 頭前溪河濱公園新設棒球場 新竹左岸運動休憩功能再提升](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25140)
+- [天天吃好料》新竹艷麗Pondok  南洋異國美食娘惹糕 - 生活 - 自由時報電子報](http://news.ltn.com.tw/news/life/breakingnews/2572312)
 
 ## 柯文哲
 
@@ -130,6 +131,7 @@
 - [市民時報新聞 陳建仁副總統出席「2018台灣資安大會」](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25388)
 - [市民時報新聞 AIoT時代來臨　蔡英文總統：台灣絕不落後](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25779)
 - [市民時報新聞 蔡英文總統出席「台北市美國商會2018謝年飯」](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25613)
+- [ETtoday專題報導-全部-第1頁 | ETtoday新聞雲](https://www.ettoday.net/feature/index)
 - [市民時報新聞 蔡英文總統花蓮行前往富興村鳳梨公園　親自採收品嚐鳳梨](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=26801)
 - [總統蔡英文出席中華民國107國慶大會-1583758 | 三立新聞網](https://www.setn.com/Photos.aspx?ProjectID=5490)
 - [市民時報新聞 參訪林田山林業文化園區　蔡英文總統肯定林業文化保存完善](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=26816)
@@ -283,6 +285,10 @@
 ## 柯文哲,陳景峻
 
 - [市民時報新聞 柯文哲市長出席台北燈節開幕儀式](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=24953)
+
+## 盧嘉辰,馬英九
+
+- [影／總統府地底藏屍骨！命理師到5樓驚「樑上全是鬼」　前參謀證實：是冤魂 | ETtoday新奇 | ETtoday新聞雲](https://www.ettoday.net/news/20181010/1277922.htm?ercamp=hot_news)
 
 ## 蔡英文,蕭美琴
 
