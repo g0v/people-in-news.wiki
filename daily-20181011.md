@@ -1,3 +1,7 @@
+## 吳清
+
+- [闊別35年後重溫舊誼　新埔校友見證母校巨大進步-生活| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=5&id=130224)
+
 ## 張玲
 
 - [別怕醫師不開心 專家建議病人做好功課開口問 | 生活新聞 | 生活 | 聯合新聞網](https://udn.com/news/story/7266/3415543?from=udn-relatednews_ch2)
@@ -14,6 +18,11 @@
 
 - [全臺主題樂園網 - 全臺樂園地圖](http://www.themepark.net.tw:80/Park)
 - [金曲獎第29屆得獎名單陳奕迅徐佳瑩封歌王歌后 -- 前衛即時新聞 AGTV NEWS](http://www.liku.com.tw/list.php?id=6780)
+- [自立生活旅遊網](http://www.idn-news.com/currect/content.php?catdid=7&artid=20170223sean007)
+
+## 王明
+
+- [自立生活旅遊網](http://www.idn-news.com/currect/content.php?catdid=3&artid=20140627sarlin001)
 
 ## 羅斌
 
@@ -26,6 +35,7 @@
 - [她的競選服務處布置超詭異 網嚇：進去要先鞠躬 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011000010-260405)
 - [她的競選服務處布置超詭異　網嚇：進去要先鞠躬 - 必PO TV](http://bepo.ctitv.com.tw/2018/10/463254/)
 - [▇  逸氣風發 程逸仁 ▇ 陶藝家之五 | PeoPo 公民新聞](https://www.peopo.org/news/380093)
+- [「這位」候選人的競選服務處布置超詭異！網友驚：像靈堂 | 奇人異事 | NOWnews 今日新聞](https://www.nownews.com/news/20181011/3008394/)
 - [兩廳院售票](https://www.artsticket.com.tw/CKSCC2005/Product/Product00/ProductsDetailsPage.aspx?ProductID=hsobWfDDQ3RdB8Z4NqQtHw)
 
 ## 陳生
@@ -100,11 +110,13 @@
 
 - [張縣長接見IBAF世界少棒錦標賽鄒族國手-社會| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=2&id=30221)
 - [嘉義》吳芳銘離職專心選縣長 張花冠祝他「心想事成」 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011002024-260407)
+- [吳芳銘下李明岳上　嘉義縣副縣長佈達 | 九合一選戰 | NOWnews 今日新聞](https://www.nownews.com/news/20181011/3009042/)
 - [我的E政府](https://www.gov.tw/Default.aspx)
 
 ## 徐國勇
 
 - [即日起持澳洲護照來台  只要「嗶一下」就出關 | 台灣英文新聞](https://www.taiwannews.com.tw/ch/news/3544550)
+- [自立生活旅遊網](http://www.idn-news.com/currect/content.php?catdid=1&artid=20181006li001)
 
 ## 徐榛蔚
 
@@ -126,6 +138,7 @@
 - [市民時報新聞 新北與阿里巴巴國際交易市場合作 協助企業搶攻全球商機](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25193)
 - [市民時報新聞 新北送愛到花蓮 朱立倫籲民眾踴躍前往觀光，具體行動支持災後重建](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25155)
 - [市民時報](http://citytimes.tw/)
+- [臺灣時報](http://www.twtimes.com.tw/?page=news&nid=745198)
 
 ## 李國禎
 
@@ -143,11 +156,13 @@
 ## 李進勇
 
 - [虎尾MT 日處理百噸廢棄物 - 中時電子報](https://www.chinatimes.com/newspapers/20181011000658-260107)
+- [影／全國首座MT順利運轉　機械處理讓垃圾分類更有效 | 地方 | NOWnews 今日新聞](https://www.nownews.com/news/20181011/3008755/)
 
 ## 林佳龍
 
 - [美環保署副助理署長訪台 玉山論壇發表演講](https://news.rti.org.tw/news/view/id/427878)
 - [市民時報新聞 康寧友達攜手合作建置太陽能板，響應綠能發電](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25194)
+- [日本蔦屋書店進駐七期　林佳龍：台中文化新地標 | 中彰投 | NOWnews 今日新聞](https://www.nownews.com/news/20180426/2743155/)
 - [陪老人甩寂寞 打開神秘盒子… 把90歲嬤變大明星 | 互動享生活 | 多媒體看時事 | 時事話題](https://theme.udn.com/theme/story/6774/3375150)
 
 ## 林信義
@@ -167,6 +182,10 @@
 - [市民時報新聞 新竹市府幸福街角廣場4月底登場](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25466)
 - [市民時報新聞 頭前溪河濱公園新設棒球場 新竹左岸運動休憩功能再提升](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25140)
 - [天天吃好料》新竹艷麗Pondok  南洋異國美食娘惹糕 - 生活 - 自由時報電子報](http://news.ltn.com.tw/news/life/breakingnews/2572312)
+
+## 林玉芬
+
+- [自立生活旅遊網](http://www.idn-news.com/currect/content.php?catdid=1&artid=20180926shin004)
 
 ## 林瑞霞
 
@@ -292,6 +311,9 @@
 - [市民時報新聞 接見聖文森副總理　蔡英文總統盼強化台聖兩國各項交流合作](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=26699)
 - [市民時報新聞 蔡英文總統接見「美國聯邦眾議院外交委員會主席羅伊斯訪問團」](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25767)
 - [蔡拋四個不會 籲北京勿成衝突來源！國台辦批配合西方反華勢力 - 中時電子報](https://www.chinatimes.com/newspapers/20181011000540-260118)
+- [臺灣時報](http://www.twtimes.com.tw/?page=news&nid=745164)
+- [臺灣時報](http://www.twtimes.com.tw/?page=news&nid=745163)
+- [臺灣時報](http://www.twtimes.com.tw/?page=news&nid=745160)
 - [沈秀華／小英就職典禮，看見男性強勢者的邏輯 - 報導者 The Reporter](https://www.twreporter.org/a/opinion-president-inauguration)
 - [市民時報新聞 蔡英文總統接見國際獅子會300A2區及355A區(韓國釜山市)代表](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=24979)
 - [總統國慶演說　聚焦外交國家改革！ | 即時新聞 | 新聞 | 壹電視 NextTV](http://www.nexttv.com.tw/news/realtime/politics/12168599/%E7%B8%BD%E7%B5%B1%E5%9C%8B%E6%85%B6%E6%BC%94%E8%AA%AA%E3%80%80%E8%81%9A%E7%84%A6%E5%A4%96%E4%BA%A4%E5%9C%8B%E5%AE%B6%E6%94%B9%E9%9D%A9%EF%BC%81)
@@ -318,6 +340,7 @@
 - [Taiwan President calls for cooperation with S... | Taiwan News](https://www.taiwannews.com.tw/en/news/3549816)
 - [China should give Taiwan more international s... | Taiwan News](https://www.taiwannews.com.tw/en/news/3549218)
 - [President Tsai lauded  Taiwan as a beacon of democracy | The China Post](https://chinapost.nownews.com/20181010-437363)
+- [自立晚報 - �](http://www.idn.com.tw/)
 - [President Tsai, ex-South African leader discuss transitional justice | The China Post](https://chinapost.nownews.com/20181011-437616)
 - [Taiwan News Online － Breaking News, Politics, Environment, Immigrants, Travel, and Health](https://www.taiwannews.com.tw/)
 
@@ -333,6 +356,7 @@
 
 ## 蘇貞昌
 
+- [臺灣時報](http://www.twtimes.com.tw/?page=news&nid=745179)
 - [呂孫福競選總部成立　蘇貞昌站台力挺　 | 即時新聞 | 新聞 | 壹電視 NextTV](http://www.nexttv.com.tw/news/realtime/politics/12168831/%E5%91%82%E5%AD%AB%E7%A6%8F%E7%AB%B6%E9%81%B8%E7%B8%BD%E9%83%A8%E6%88%90%E7%AB%8B%E3%80%80%E8%98%87%E8%B2%9E%E6%98%8C%E7%AB%99%E5%8F%B0%E5%8A%9B%E6%8C%BA)
 
 ## 許信良
@@ -432,6 +456,8 @@
 ## 馬英九
 
 - [市民時報新聞 前總統馬英九前往花蓮促進花蓮觀光發展](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25115)
+- [臺灣時報](http://www.twtimes.com.tw/?page=news&nid=744971)
+- [臺灣時報](http://www.twtimes.com.tw/?page=news&nid=745165)
 
 ## 高思博
 
@@ -448,6 +474,10 @@
 - [來一場君子之爭　黃偉哲與林義豐互訪交流政見　 | 台灣好新聞 TaiwanHot.net](https://www.taiwanhot.net/?p=640446)
 - [黃偉哲與林義豐互訪交流政見　共同建構君子競爭　推動優質市長選舉-政治| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=1&id=130219)
 - [黃偉哲.林義豐互訪交流 期許君子之爭　共騎T-bike玩遊戲 黃.林談笑毫無隔閡 - 台視新聞](https://www.ttv.com.tw/news/view/10710100022700N/568)
+
+## 黃健庭
+
+- [自立生活旅遊網](http://www.idn-news.com/currect/content.php?catdid=7&artid=20170701abcd008)
 
 ## 黃文玲
 
@@ -497,6 +527,7 @@
 
 - [旺旺中時 新北市長最新民調！侯友宜贏蘇貞昌16.6％ - 中時電子報](https://www.chinatimes.com/newspapers/20181011000536-260102)
 - [新北》民調領先16.6％  侯友宜憂民眾以為「穩贏」就不投票 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011002339-260407)
+- [臺灣時報](http://www.twtimes.com.tw/?page=news&nid=745180)
 - [菊姐被點名選北市？侯友宜：菊姐看起來很忙 | 北北基 | NOWnews 今日新聞](https://www.nownews.com/news/20180518/2756881/)
 
 ## 吳志揚,蔡英文
@@ -595,6 +626,10 @@
 
 - [桃園縣德林詩學研究會黃周戊先生榮膺103年臺灣省績優詩社表揚-社會| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=2&id=88579)
 
+## 林明溱,林玉芬
+
+- [自立生活旅遊網](http://www.idn-news.com/currect/content.php?catdid=1&artid=20181010shin001)
+
 ## 林昶佐,柯文哲
 
 - [沃草國會無雙 | 沃草國會無雙](https://musou.tw/)
@@ -643,6 +678,10 @@
 
 - [影／總統府地底藏屍骨！命理師到5樓驚「樑上全是鬼」　前參謀證實：是冤魂 | ETtoday新奇 | ETtoday新聞雲](https://www.ettoday.net/news/20181010/1277922.htm?ercamp=hot_news)
 
+## 蔡其昌,賴清德
+
+- [海洋研究院設台中港區　蔡其昌：讓海線均衡發展 | 中彰投 | NOWnews 今日新聞](https://www.nownews.com/news/20181004/2997914/)
+
 ## 蔡英文,蕭美琴
 
 - [市民時報新聞 蔡英文總統與媒體共進早餐　推薦花蓮好山好水](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=26800)
@@ -689,6 +728,10 @@
 - [新聞透視－抹黑韓國瑜 民進黨是否照辦 - 中時電子報](https://www.chinatimes.com/newspapers/20181007000613-260106)
 - [【幫我回家】自製影片挺韓國瑜　「北漂青年」心酸引熱議 -- 上報 / 焦點](https://www.upmedia.mg/news_info.php?SerialNo=49618)
 
+## 蔡英文,馬英九
+
+- [臺灣時報](http://www.twtimes.com.tw/?page=news&nid=744992)
+
 ## 蔡英文,高建智
 
 - [市民時報新聞 蔡英文總統主持「新任國家安全會議秘書長等政務人員及駐外大使宣誓典禮」](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25530)
@@ -708,6 +751,10 @@
 ## 鄭文燦,鄭運鵬
 
 - [放言Fount Media ｜ 觀塘第三接收站修正案，前環保署副署長詹順貴主導完成，請辭聲明「滿意開發面積縮減」！立委鄭運鵬：比國民黨執政還要更好！](https://www.fountmedia.io/article/1282)
+
+## 鄭文燦,陳學聖
+
+- [機捷票價降10元　陳學聖：應一次到位 | 地方 | NOWnews 今日新聞](https://www.nownews.com/news/20180717/2789015/)
 
 ## 陳其邁,韓國瑜
 
@@ -745,6 +792,10 @@
 ## 何博文,張宏陸,羅致政
 
 - [市民時報新聞 市民時報社長詹清林成立週年談話](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25161)
+
+## 侯友宜,劉哲彰,朱立倫
+
+- [臺灣時報](http://www.twtimes.com.tw/?page=news&nid=745178)
 
 ## 侯友宜,蔡英文,蘇貞昌
 
@@ -902,6 +953,10 @@
 - [市民時報新聞 蔡英文總統：花蓮值得我們細細品味　請大家發展多樣化的花蓮旅遊行程](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=26775)
 - [市民時報新聞 蔡英文總統花蓮拚觀光，訪玉里行動郵車寄明信片　也親身體驗製作啤酒](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=26781)
 
+## 姚福瑞,張花冠,林川,陳啟明
+
+- [嘉縣模範父親表揚　洋溢溫馨幸福 | 地方 | NOWnews 今日新聞](https://www.nownews.com/news/20170805/2596739/)
+
 ## 徐榛蔚,游淑貞,鄭乾龍,黃馨
 
 - [吉安鄉長4搶1 花蓮縣競爭最激烈 - 中時電子報](https://www.chinatimes.com/newspapers/20181010000551-260107)
@@ -922,6 +977,10 @@
 
 - [市民時報新聞 陳建仁副總統：傳統產業與中小企業是台灣經濟發展重要支柱](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25208)
 
+## 吳敦義,李登輝,馬英九,黃煌雄
+
+- [臺灣時報](http://www.twtimes.com.tw/?page=news&nid=745166)
+
 ## 吳敦義,蔡英文,郁慕明,黃國昌
 
 - [「國慶日」 - 相關新聞 - 自由時報電子報](http://news.ltn.com.tw/topic/%E5%9C%8B%E6%85%B6%E6%97%A5)
@@ -929,6 +988,10 @@
 ## 周春米,潘孟安,莊瑞雄,蔡英文
 
 - [市民時報新聞 蔡英文總統前往屏東枋山鄉楓港德隆宮發放福袋](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=24933)
+
+## 姚立明,柯文哲,陳其邁,韓國瑜
+
+- [韓國瑜支持者沒有年輕人？網路數據打臉姚立明 | 政治 | NOWnews 今日新聞](https://www.nownews.com/news/20181011/3008280/)
 
 ## 宋楚瑜,李明哲,蔡英文,馬英九
 
@@ -1035,6 +1098,14 @@
 ## 姚文智,柯文哲,蔡英文,蘇貞昌,陳建銘
 
 - [放言Fount Media ｜ 小野老師辭職是他個人的堅持 柯文哲拿來借題發揮真的很low](https://www.fountmedia.io/article/1126)
+
+## 張天欽,蔡英文,賴清德,高思博,黃偉哲
+
+- [李孟諺向黃偉哲報告市政？毛嘉慶：儼然成為地下市長 | 九合一選戰 | NOWnews 今日新聞](https://www.nownews.com/news/20181011/3008885/)
+
+## 張花冠,林沐惠,林秀琴,翁章梁,陳怡岳
+
+- [張花冠終准辭　吳芳銘：感恩、再造嘉縣新局 | 九合一選戰 | NOWnews 今日新聞](https://www.nownews.com/news/20181009/3005228/)
 
 ## 徐永明,王定宇,蔡英文,陳水扁,馬英九
 
@@ -1206,6 +1277,10 @@
 ## 呂學樟,李錫錕,林志成,林政則,林智堅,璩美鳳,蔡仁堅,蔡錕鈺,許明財,謝文進,鄭正宗
 
 - [放言Fount Media ｜ 虛張的聲勢](https://www.fountmedia.io/article/1279)
+
+## 卓伯源,吳敦義,張錦昆,曹明正,林滄敏,游振雄,王惠美,葉麗娟,蕭景田,謝典霖,馬英九,黃正盛
+
+- [臺灣時報](http://www.twtimes.com.tw/?page=news&nid=745199)
 
 ## 丁守中,侯友宜,姚文智,林佳龍,柯文哲,盧秀燕,蘇貞昌,鄭文燦,陳其邁,陳學聖,韓國瑜,高思博,黃偉哲
 
