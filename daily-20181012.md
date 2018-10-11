@@ -115,6 +115,7 @@
 
 - [雲林縣 | 指傳媒 Fingermedia](http://www.fingermedia.tw/?cat=938)
 - [歌手拍MV下足本 6位數服裝任泡水](https://www.msn.com/zh-tw/entertainment/news/%e6%ad%8c%e6%89%8b%e6%8b%8dmv%e4%b8%8b%e8%b6%b3%e6%9c%ac-6%e4%bd%8d%e6%95%b8%e6%9c%8d%e8%a3%9d%e4%bb%bb%e6%b3%a1%e6%b0%b4/ar-BBOeYZy)
+- [「那對夫妻」Kim瞞妻窩女人堆縮緊緊](https://www.msn.com/zh-tw/entertainment/news/%e3%80%8c%e9%82%a3%e5%b0%8d%e5%a4%ab%e5%a6%bb%e3%80%8dkim%e7%9e%9e%e5%a6%bb%e7%aa%a9%e5%a5%b3%e4%ba%ba%e5%a0%86%e7%b8%ae%e7%b7%8a%e7%b7%8a/ar-BBOfL2Q)
 
 ## 侯友宜
 
@@ -404,6 +405,7 @@
 ## 張學舜
 
 - [台北101接待俄踩線團 外賓大讚美食美景 | 產經 | 中央社 CNA](http://www.cna.com.tw/news/afe/201810110410.aspx)
+- [台北101接待俄踩線團 外賓大讚美食美景 | 產經 | 中央社 CNA](http://www.cna.com.tw/news/afe/201810110410.aspx)
 
 ## 張忠謀
 
@@ -481,6 +483,7 @@
 ## 李應元
 
 - [國際環境夥伴計畫 台領航亞太地區汞監測技術 | 生活 | 中央社 CNA](http://www.cna.com.tw/news/ahel/201810110411.aspx)
+- [國際環境夥伴計畫 台領航亞太地區汞監測技術](https://news.rti.org.tw/news/view/id/427977)
 
 ## 李應元,林佳龍
 
@@ -506,6 +509,7 @@
 ## 李敖
 
 - [新潮文庫為台灣打開面向世界的窗！創辦人張清吉為了文化奮鬥一生-風傳媒](https://www.storm.mg/lifestyle/536416)
+- [udn 讀書吧 ∣ 電子書、雜誌、報紙、小說立即看](http://reading.udn.com/v2/bookMain.do)
 - [udn 讀書吧 ∣ 電子書、雜誌、報紙、小說立即看](http://reading.udn.com/v2/bookMain.do)
 - [udn 讀書吧 ∣ 電子書、雜誌、報紙、小說立即看](http://reading.udn.com/v2/bookMain.do)
 
@@ -561,6 +565,10 @@
 ## 林志聰,林慶鎮
 
 - [豐德電廠擴建新廠  地方意見正反兩極 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011004546-260405)
+
+## 林文堂
+
+- [提前登基 林文堂拿下年度獎金王](https://www.msn.com/zh-tw/sports/sports-index/%e6%8f%90%e5%89%8d%e7%99%bb%e5%9f%ba-%e6%9e%97%e6%96%87%e5%a0%82%e6%8b%bf%e4%b8%8b%e5%b9%b4%e5%ba%a6%e7%8d%8e%e9%87%91%e7%8e%8b/ar-BBOfNvj)
 
 ## 林明溱
 
@@ -666,6 +674,10 @@
 ## 柯文哲,賴怡均
 
 - [器捐案讓柯粉力挺「柯P同路人」　賴怡均：因抹黑讓民眾反感 -- 上報 / 調查](https://www.upmedia.mg/news_info.php?SerialNo=49464)
+
+## 柯文哲,賴清德
+
+- [再打兩岸一家親　賴批柯：「台灣被迫接受一中」 | 即時新聞 | 新聞 | 壹電視 NextTV](http://www.nexttv.com.tw/news/realtime/politics/12168362/%E5%86%8D%E6%89%93%E5%85%A9%E5%B2%B8%E4%B8%80%E5%AE%B6%E8%A6%AA%E3%80%80%E8%B3%B4%E6%89%B9%E6%9F%AF%EF%BC%9A%E3%80%8C%E5%8F%B0%E7%81%A3%E8%A2%AB%E8%BF%AB%E6%8E%A5%E5%8F%97%E4%B8%80%E4%B8%AD%E3%80%8D)
 
 ## 柯文哲,陳宜民,韓國瑜
 
@@ -857,6 +869,9 @@
 - [國宴宴請聖露西亞總理查士納 總統盼擴大合作](https://news.rti.org.tw/news/view/id/427653)
 - [聖露西亞總理查士納：面臨壓力 仍堅持台露邦誼](https://news.rti.org.tw/news/view/id/427651)
 - [總統國慶談話 學者：以民主戰略地位抗中](https://news.rti.org.tw/news/view/id/427916)
+- [出席玉山論壇 總統：台灣能幫亞洲 亞洲能幫台灣](https://news.rti.org.tw/news/view/id/427896)
+- [追求區域進步 總統：與理念相近國齊努力](https://news.rti.org.tw/news/view/id/427890)
+- [總統國慶演說　聚焦外交國家改革！ | 即時新聞 | 新聞 | 壹電視 NextTV](http://www.nexttv.com.tw/news/realtime/politics/12168599/%E7%B8%BD%E7%B5%B1%E5%9C%8B%E6%85%B6%E6%BC%94%E8%AA%AA%E3%80%80%E8%81%9A%E7%84%A6%E5%A4%96%E4%BA%A4%E5%9C%8B%E5%AE%B6%E6%94%B9%E9%9D%A9%EF%BC%81)
 
 ## 蔡英文,蘇嘉全
 
@@ -937,6 +952,7 @@
 
 - [台大校長遴選有問題 賴清德：教育部依法有權監督 - 政治 - 自由時報電子報](http://news.ltn.com.tw/news/politics/breakingnews/2510688)
 - [Taiwan to increase hours of English taught in... | Taiwan News](https://www.taiwannews.com.tw/en/news/3550168)
+- [Taiwan Premier encourages public to get flu v... | Taiwan News](https://www.taiwannews.com.tw/en/news/3550008)
 
 ## 賴清德,陳美玲
 
@@ -987,6 +1003,7 @@
 - [創造萬個工作機會就以身相許？韓國瑜出席高雄姊妹之友會人氣熱-風傳媒](https://www.storm.mg/article/537180)
 - [焦點 | 台灣民眾電子報](http://www.allnews.tw/?cat=826)
 - [影音平台 | 2018九合一選舉](https://udn.com/vote2018/videolist)
+- [韓國瑜推「幫我回家」短片　18萬點閱逼哭網友 | 即時新聞 | 新聞 | 壹電視 NextTV](http://www.nexttv.com.tw/news/realtime/politics/12168531/%E9%9F%93%E5%9C%8B%E7%91%9C%E6%8E%A8%E3%80%8C%E5%B9%AB%E6%88%91%E5%9B%9E%E5%AE%B6%E3%80%8D%E7%9F%AD%E7%89%87%E3%80%8018%E8%90%AC%E9%BB%9E%E9%96%B1%E9%80%BC%E5%93%AD%E7%B6%B2%E5%8F%8B)
 
 ## 陳其邁,韓國瑜,顏曉菁,馬英九
 
