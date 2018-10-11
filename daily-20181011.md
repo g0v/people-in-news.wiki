@@ -35,6 +35,7 @@
 - [她的競選服務處布置超詭異 網嚇：進去要先鞠躬 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011000010-260405)
 - [她的競選服務處布置超詭異　網嚇：進去要先鞠躬 - 必PO TV](http://bepo.ctitv.com.tw/2018/10/463254/)
 - [▇  逸氣風發 程逸仁 ▇ 陶藝家之五 | PeoPo 公民新聞](https://www.peopo.org/news/380093)
+- [年青人要就業要高薪  打倒派系黑金拼經濟  捍衛國旗等於捍衛和平](http://gotv.ctitv.com.tw/2018/10/976023.htm)
 - [「這位」候選人的競選服務處布置超詭異！網友驚：像靈堂 | 奇人異事 | NOWnews 今日新聞](https://www.nownews.com/news/20181011/3008394/)
 - [兩廳院售票](https://www.artsticket.com.tw/CKSCC2005/Product/Product00/ProductsDetailsPage.aspx?ProductID=hsobWfDDQ3RdB8Z4NqQtHw)
 
@@ -80,6 +81,7 @@
 ## 吳宗憲
 
 - [市民時報新聞 黃金之湯遠近馳名，吸引媒體節目拍攝取景](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25626)
+- [不滿《小明星》名稱被剽竊 海裕芬曝對Sandy「有敵意」](http://gotv.ctitv.com.tw/2018/10/975960.htm)
 - [金鐘53／「花甲」奪4獎 盧廣仲、黃姵嘉登視帝后 - 火線話題](https://news.rti.org.tw/hotLine/view/id/308)
 
 ## 吳志揚
@@ -317,6 +319,7 @@
 - [市民時報新聞 蔡英文總統聘任田弘茂先生為總統府資政](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25796)
 - [雙十演說 總統:台灣求穩"4不會" - 華視新聞網](https://news.cts.com.tw/cts/politics/201810/201810111939485.html)
 - [關西機場事件滿月 日媒揭中國造假新聞企圖動搖台灣內部](https://news.rti.org.tw/news/view/id/427172)
+- [國慶演說僅341字談拚經濟 國民黨：證實蔡政府喊假的](http://gotv.ctitv.com.tw/2018/10/976026.htm)
 - [蔡英文國慶演說 3重點調整台灣供應鏈 - 中時電子報](https://www.chinatimes.com/realtimenews/20181010002405-260410)
 - [市民時報新聞  蔡英文總統母親張金鳳辭世 享壽93歲](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25113)
 - [市民時報新聞 蔡英文總統出席「國際大屠殺紀念日」活動](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=24967)
@@ -347,6 +350,7 @@
 - [第八屆金漫獎頒獎典禮 蔡英文:台灣漫畫產業的重視 -- 前衛即時新聞 AGTV NEWS](http://www.liku.com.tw/list.php?id=6648)
 - [Search result for TAEF, page 1 | Taiwan News](https://www.taiwannews.com.tw/en/search?keyword=TAEF&page=1)
 - [放言Fount Media ｜ 香港留學生的心聲：聽完蔡英文的國慶演說，其實我們也想要民主](https://www.fountmedia.io/article/1278)
+- [【玉山論壇】蔡英文「新南向政策」5承諾　讓台灣成亞洲產業人才培育中心 -- 上報 / 焦點](https://www.upmedia.mg/news_info.php?SerialNo=49728)
 - [蔡英文新南向政策行不行？印度執政黨秘書長分析台商優勢 - 報導者 The Reporter](https://www.twreporter.org/a/new-southward-policy-india)
 - [國慶向北京喊話　小英：負責任大國，不該是衝突來源 | 台灣好新聞 TaiwanHot.net](https://www.taiwanhot.net/?p=640325)
 - [玉山論壇開幕　蔡英文：台灣協助亞洲，亞洲協助台灣 | 亞太聚焦 | NOWnews 今日新聞](https://www.nownews.com/news/20181011/3008830/)
@@ -487,6 +491,7 @@
 
 - [台股創史上最大跌幅 財、金首長：沒有失序 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011002382-260410)
 - [台股創史上盤中最大跌點 顧立雄籲：庫藏股救股價 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011002330-260410)
+- [【創史上最大跌點】台股收盤爆跌660點　國安基金「備戰狀態」 -- 上報 / 焦點](https://www.upmedia.mg/news_info.php?SerialNo=49730)
 - [有錢人6個偏差行為 省了4.6萬管理費 卻花了30萬手續費 | 互動看政經 | 多媒體看時事 | 時事話題](https://theme.udn.com/theme/story/6773/3413368)
 - [Taiwan stock market suffers largest one-... | Taiwan News](https://www.taiwannews.com.tw/en/news/3549815)
 
@@ -862,9 +867,17 @@
 
 - [市民時報新聞 亞泥議題協商會議說明](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25647)
 
+## 李智,陳其邁,韓國瑜
+
+- [館長嗆聲敢上直播專訪嗎？　陳其邁打太極：選市長不是比肌肉 -- 上報 / 焦點](https://www.upmedia.mg/news_info.php?SerialNo=49733)
+
 ## 丁守中,吳敦義,郝龍斌
 
 - [國民黨內還有主張台獨的楊西崑嗎？  –  新公民議會](http://newcongress.tw/?p=14520)
+
+## 丁守中,徐佳青,柯俊雄
+
+- [中影拍愛國片只為歌頌國民黨軍？丁守中痛批黨產會](http://gotv.ctitv.com.tw/2018/10/976024.htm)
 
 ## 何博文,張宏陸,羅致政
 
@@ -1013,6 +1026,10 @@
 
 - [2018藝氣風發臺灣共好－卡司公布記者會│Live線上直播│三立新聞網 SETN.COM](https://live.setn.com/Live/1377)
 
+## 郭國文,高思博,黃偉哲
+
+- [台南》黃偉哲宣布參加辯論會 高思博：樂見他正面迎戰](http://gotv.ctitv.com.tw/2018/10/976025.htm)
+
 ## 鄭麗文,陳其邁,韓國瑜
 
 - [高雄》七大因素恐讓民進黨慘敗！在地高雄人：韓國瑜會當選  - 中時電子報](https://www.chinatimes.com/realtimenews/20181007000985-260407)
@@ -1138,6 +1155,10 @@
 ## 江義雄,翁重鈞,蔡文旭,黃敏惠
 
 - [「嘉義‧故宮零距離」特展熱鬧揭幕　-活動| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=7&id=21281)
+
+## 管碧玲,趙天麟,陳其邁,韓國瑜
+
+- [高雄》「幫我回家」廣發重新上架 管碧玲：證明是韓陣營所為](http://gotv.ctitv.com.tw/2018/10/976022.htm)
 
 ## 賴岸璋,邱建富,陳文彬,魏明谷
 
