@@ -150,6 +150,7 @@
 - [張縣長接見IBAF世界少棒錦標賽鄒族國手-社會| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=2&id=30221)
 - [嘉義》吳芳銘離職專心選縣長 張花冠祝他「心想事成」 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011002024-260407)
 - [吳芳銘下李明岳上　嘉義縣副縣長佈達 | 九合一選戰 | NOWnews 今日新聞](https://www.nownews.com/news/20181011/3009042/)
+- [嘉義副縣長佈達典禮　張花冠祝吳芳銘「心想事成」 | 台灣好新聞 TaiwanHot.net](https://www.taiwanhot.net/?p=640646)
 - [我的E政府](https://www.gov.tw/Default.aspx)
 
 ## 徐國勇
@@ -318,6 +319,7 @@
 
 - [市民時報新聞 騎單車傾聽民意 涂醒哲市長84里走透透](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25033)
 - [如何化解心理窘境　醫生市長涂醒哲談應對-健康| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=8&id=129288)
+- [嘉市報告施政成果　客觀數據驗證嘉市經濟穩健發展 | 台灣好新聞 TaiwanHot.net](https://www.taiwanhot.net/?p=640644)
 - [一跑入魂公益跑壘　魏德聖盼KANO讓世界看見嘉義 | 台灣好新聞 TaiwanHot.net](https://www.taiwanhot.net/?p=640359)
 - [嘉市安然度過超大豪雨　涂醒哲：水溝不清就像動脈硬化 | 台灣好新聞 TaiwanHot.net](https://www.taiwanhot.net/?p=640035)
 
@@ -414,6 +416,7 @@
 - [蔡英文國慶演說 3重點調整台灣供應鏈 - 中時電子報](https://www.chinatimes.com/realtimenews/20181010002405-260410)
 - [市民時報新聞  蔡英文總統母親張金鳳辭世 享壽93歲](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25113)
 - [市民時報新聞 蔡英文總統出席「國際大屠殺紀念日」活動](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=24967)
+- [100 million計畫到台灣 沙提雅提明與學子座談](https://news.rti.org.tw/news/view/id/427955)
 - [新聞透視－從尋求對話 走向聯合國際制陸 - 中時電子報](https://www.chinatimes.com/newspapers/20181011000551-260118)
 - [市民時報新聞 陳建仁副總統出席「2018台灣資安大會」](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25388)
 - [翻轉地方學習 社大歡慶20歲  | PeoPo 公民新聞](https://www.peopo.org/news/379723)
@@ -547,6 +550,10 @@
 
 - [〈時評〉假新聞就是劣幣驅逐良幣 | 台灣英文新聞](https://www.taiwannews.com.tw/ch/news/3522211)
 
+## 郝龍斌
+
+- [松山線週六通車 免費搭1個月 - 華視新聞網](https://news.cts.com.tw/cts/general/201411/201411101535736.html)
+
 ## 郭俊銘
 
 - [市民時報新聞 A-Team成員堅強的技術實力，讓全場與會之代表印象深刻，驚艷連連](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25708)
@@ -563,6 +570,10 @@
 - [市民時報新聞 光啟高中TTQS授證暨堆高機培訓及檢定場啟用典禮](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25556)
 - [桃園年底公告社會住宅出租辦法  2019年2月受理申請 | 台灣英文新聞](https://www.taiwannews.com.tw/ch/news/3550100)
 - [市民時報新聞 桃園市府衛生局全國首創採用藥品優良運銷規範（GDP），將疫苗專業配送至全市253家合約醫療院所](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25398)
+
+## 鄭麗君
+
+- [2018亞太傳藝節 窺見傳統術原味與轉變](https://news.rti.org.tw/news/view/id/427954)
 
 ## 陳其邁
 
@@ -818,6 +829,10 @@
 
 - [市民時報新聞 賴清德院長座車係為租用之舊款車](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25375)
 
+## 徐欣瑩,馬英九
+
+- [新新聞-徐欣瑩：善用小數據  編織日常幸福](https://www.new7.com.tw/NewsView.aspx?t=TOP&i=TXT20181010162511AH6)
+
 ## 曾銘宗,賴士葆
 
 - [台股摜破萬點 國安基金下午決議是否護盤](https://news.rti.org.tw/news/view/id/427884)
@@ -858,6 +873,10 @@
 ## 林佳龍,盧秀燕
 
 - [台中國慶升旗 龍燕楚河漢界 | 台灣民眾電子報](http://www.allnews.tw/?p=37495)
+
+## 林信義,蔡英文
+
+- [新新聞-【呂紹煒專欄】臉書忽悠台灣嗎？](https://www.new7.com.tw/talk/talkView.aspx?i=TXT20181003173430DYZ)
 
 ## 林政則,馬英九
 
@@ -915,6 +934,10 @@
 
 - [蔡英文首度出席台北國際書展 總統書單看這裡 | 台灣英文新聞](https://www.taiwannews.com.tw/ch/news/3359520)
 
+## 洪健益,郝龍斌
+
+- [坑洞奪命求償千萬 60億路平破功? - 華視新聞網](https://news.cts.com.tw/cts/politics/201408/201408291492620.html)
+
 ## 王高成,蔡英文
 
 - [蔡總統國慶談話 美媒：強調民主讓北京不安](https://news.rti.org.tw/news/view/id/427874)
@@ -954,6 +977,7 @@
 
 ## 蔡英文,謝長廷
 
+- [智付通Spgateway第三方支付金流平台](https://core.spgateway.com/EPG/new7/ZsIPTj)
 - [日橫濱僑界國慶遊行 謝長廷高喊中華民國萬歲](https://news.rti.org.tw/news/view/id/427824)
 
 ## 蔡英文,賴清德
@@ -1031,6 +1055,10 @@
 
 - [桃園市長 | 指傳媒 Fingermedia](http://www.fingermedia.tw/?tag=%e6%a1%83%e5%9c%92%e5%b8%82%e9%95%b7)
 - [桃園市議員 | 指傳媒 Fingermedia](http://www.fingermedia.tw/?tag=%e6%a1%83%e5%9c%92%e5%b8%82%e8%ad%b0%e5%93%a1)
+
+## 郝龍斌,馬英九
+
+- [松山線明通車 西門-松山15分鐘 - 華視新聞網](https://news.cts.com.tw/cts/general/201411/201411141539618.html)
 
 ## 鄭文燦,鄭運鵬
 
@@ -1247,6 +1275,10 @@
 
 - [自立晚報 - 詹順貴掛冠       一個個求去不利綠選情](http://www.idn.com.tw/news/news_content.php?catid=1&catsid=2&catdid=0&artid=20181008abcd001)
 
+## 李應元,賴清德,陳志強
+
+- [新新聞-深澳換觀塘，賴揆的「過度期待」實現，詹順貴掛冠](https://www.new7.com.tw/NewsView.aspx?t=TOP&i=TXT20181010151445MA7)
+
 ## 李登輝,陳水扁,陳致中
 
 - [國慶大典收邀請函又勸別去 扁轟裝肖維　雙十節是愚人節嗎? 扁PO文怒轟中央 - 台視新聞](https://www.ttv.com.tw/news/view/10710100003400I/568)
@@ -1426,6 +1458,10 @@
 
 - [陳揶瑜應斷國民黨奶水 別穿黑內衣 - 中時電子報](https://www.chinatimes.com/newspapers/20181011000572-260118)
 
+## 劉敬祥,張花冠,林沐惠,楊秀玉
+
+- [嘉縣贈鄰長電動自行車　盼落實基層服務 | 台灣好新聞 TaiwanHot.net](https://www.taiwanhot.net/?p=640635)
+
 ## 卓榮泰,宋楚瑜,徐國勇,賴清德
 
 - [市民時報新聞 陳建仁副總統：傳統產業與中小企業是台灣經濟發展重要支柱](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25208)
@@ -1554,6 +1590,10 @@
 ## 李智,洪雪文,蔡英文,郭琇琮,陳勤
 
 - [社評：台灣人其實不關心轉型正義 -- 上報 / 評論](https://www.upmedia.mg/news_info.php?SerialNo=49633)
+
+## 張偉,曾銘宗,賴勁麟,賴清德,顧立雄
+
+- [新新聞-驚動蔡總統！中華電信爆綠營內戰](https://www.new7.com.tw/NewsView.aspx?t=TOP&i=TXT20181010151517YKV)
 
 ## 彭明敏,李敖,蔡英文,鄭麗君,馬英九
 
@@ -1797,6 +1837,10 @@
 
 - [國民黨週日台中萬人晚會 6都參選人同台造勢](https://news.rti.org.tw/news/view/id/427926)
 
+## 丁守中,柯文哲,楊秋興,陳其邁,陳學聖,韓國瑜,高思博,黃昭順
+
+- [新新聞-【左眼看新聞】韓國瑜像太陽  國民黨像月亮](https://www.new7.com.tw/talk/talkView.aspx?i=TXT20181003173520R3N)
+
 ## 侯友宜,姚文智,柯文哲,盧秀燕,蘇貞昌,陳其邁,韓國瑜,黃偉哲
 
 - [提社會住宅5訴求 住盟：6都市長選將4人不回應 | 中央社 | NOWnews 今日新聞](https://www.nownews.com/news/20181011/3008822/)
@@ -1886,6 +1930,10 @@
 ## 劉世芳,李昆澤,林岱樺,管碧玲,許智傑,賴瑞隆,趙天麟,邱志偉,邱議瑩,鍾孔炤,陳其邁,陳明文,韓國瑜
 
 - [〈韓流來襲2〉韓國瑜步步進逼　陳其邁反守為攻【壹特報】](https://www.nextmag.com.tw/realtimenews/news/449194)
+
+## 卓伯源,吳敦義,周清玉,朱立倫,林佳龍,林滄敏,林錫山,王惠美,王金平,盧秀燕,翁金珠,馬英九,魏明谷
+
+- [新新聞-決戰中台灣，綠占行政優勢、藍靠吳朱馬王黏合派系](https://www.new7.com.tw/NewsView.aspx?t=TOP&i=TXT201810101517362ZZ)
 
 ## 張麗善,徐志榮,曾永權,曾銘宗,李彥秀,林德福,林明溱,王惠美,王育敏,盧秀燕,費鴻泰,賴士葆,郝龍斌,陳宜民,黃昭順
 
