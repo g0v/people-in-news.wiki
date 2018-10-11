@@ -216,6 +216,10 @@
 - [市議員何敏誠出新書 分享台中政壇過去數十年秘辛 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011002083-260405)
 - [何敏誠出書 林佳龍寫序推薦 | 台灣民眾電子報](http://www.allnews.tw/?p=37633)
 
+## 何敏誠,林佳龍
+
+- [議員何敏誠出書爆料　議長選舉「1票2千萬」秘辛 | 中彰投 | NOWnews 今日新聞](https://www.nownews.com/news/20181011/3009801/)
+
 ## 何欣純,侯友宜,盧秀燕,許崑源,陳其邁,韓國瑜,馬英九
 
 - [放言Fount Media ｜ 嗑了偽造迷幻藥抄到「食髓知味」國民黨無下限　選民還要寬容多久？](https://www.fountmedia.io/article/1291)
@@ -298,6 +302,10 @@
 
 - [新北市長選戰 是蘇侯之爭？還是蘇朱之戰？ | 民報 Taiwan People News](http://www.peoplenews.tw/news/303d25a0-816f-4f6c-8813-87dffe23681f)
 
+## 侯友宜,周錫瑋,羅明才
+
+- [拚新北好體力　虎哥周錫瑋有練過 | 北北基 | NOWnews 今日新聞](https://www.nownews.com/news/20180103/2674450/)
+
 ## 侯友宜,姚文智,李登輝,柯文哲,王鴻薇,蘇貞昌,陳水扁,馬英九,黃國昌
 
 - [《金恆煒專欄》侯友宜的鐵布衫 -台灣e新聞](https://www.taiwanenews.com/doc/kim20180705.php)
@@ -361,6 +369,10 @@
 - [遠雄密售大巨蛋？　柯P：換誰來都一樣，會過也是他的本事 | 台灣好新聞 TaiwanHot.net](https://www.taiwanhot.net/?p=640344)
 - [被質疑赴北市府替侯友宜文大宿舍解圍　邱敬斌：討論慶生 | 北北基 | NOWnews 今日新聞](https://www.nownews.com/news/20180613/2771040/)
 
+## 侯友宜,柯文哲,蘇貞昌
+
+- [反制雙北柯侯行動平台侯總部踢館　左批侯柯、右打蘇 | 九合一選戰 | NOWnews 今日新聞](https://www.nownews.com/news/20181011/3009954/)
+
 ## 侯友宜,柯文哲,郝龍斌,陳水扁,馬英九
 
 - [大巨蛋傳350億轉售台日集團？北市府：態度一致，誰來都要通過審查 - The News Lens 關鍵評論網](https://www.thenewslens.com/article/105808)
@@ -386,6 +398,7 @@
 - [新北市長選戰蘇貞昌政見受青睞　侯友宜看好度高 | 政治 | NOWnews 今日新聞](https://www.nownews.com/news/20181011/2999821/)
 - [最新民調出爐！新北市侯友宜49.4％大幅領先 | 政治 | NOWnews 今日新聞](https://www.nownews.com/news/20181011/3008311/)
 - [「非常擔心民調」侯友宜：顯現我的一個危機 | 2018九合一選舉](https://udn.com/vote2018/story/10958/3415752)
+- [蘇貞昌批侯四反人　侯辦嗆：蘇是民主政治最佳負面教材 | 九合一選戰 | NOWnews 今日新聞](https://www.nownews.com/news/20181011/3010054/#)
 
 ## 侯友宜,陳其邁,韓國瑜
 
@@ -460,6 +473,10 @@
 ## 劉玉秋
 
 - [為選戰加溫 民進黨規劃各縣市大型造勢](https://news.rti.org.tw/news/view/id/427937)
+
+## 劉耀仁,吳碧珠,周柏雅,宋楚瑜,柯文哲,歐陽龍,王孝維,王欣儀,秦慧珠,陳錦祥
+
+- [秦慧珠邀柯P站台　市黨部主委跳腳嗆重話](https://www.nextmag.com.tw/realtimenews/news/449376)
 
 ## 劉良彬,林保光,林光榮,蘇明輝,許阿勇,趙一先
 
@@ -555,6 +572,10 @@
 ## 吳志揚,賴清德,鄭文燦
 
 - [「非核減煤、救藻礁不用擇一犧牲！」環團痛批鄭文燦違反承諾！大選前發動3次遊行-風傳媒](https://www.storm.mg/article/536315)
+
+## 吳志揚,鄭文燦
+
+- [觀塘案被批態度「前後不一」　鄭文燦Po千字澄清文 | 政治 | NOWnews 今日新聞](https://www.nownews.com/news/20181010/3006996/)
 
 ## 吳思瑤,呂孫綾,張宏陸,彭添富,朱立倫,白珮茹,萬美玲,蘇貞昌,陳志謀,高志鵬
 
@@ -881,6 +902,10 @@
 
 - [新新聞-驚動蔡總統！中華電信爆綠營內戰](https://www.new7.com.tw/NewsView.aspx?t=TOP&i=TXT20181010151517YKV)
 
+## 張再
+
+- [香港籍古斌《角頭2》被排擠？　進休息室被吼「滾出去」 | 娛樂 | NOWnews 今日新聞](https://www.nownews.com/news/20171223/2667905/)
+
 ## 張嘉郡
 
 - [企業捐贈交通車　力挺西螺文昌國小棒球隊　 | 台灣好新聞 TaiwanHot.net](https://www.taiwanhot.net/?p=640284)
@@ -1076,6 +1101,7 @@
 - [自立晚報 - 新北環保局歡慶30歲生日 萬人接力做掃帚](http://www.idn.com.tw/news/news_content.php?catid=5&catsid=7&catdid=0&artid=20181011joanne011)
 - [自立晚報 - 觀塘案環評過關 朱:籲中央尊重專業](http://www.idn.com.tw/news/news_content.php?catid=5&catsid=7&catdid=0&artid=20181009joanne021)
 - [新北聲動、時尚，客傳雪梨，2018新北客家青年澳洲交流團，海外傳承客家文化 | PeoPo 公民新聞](https://www.peopo.org/news/380815)
+- [搜尋 李文潔 的結果，第1頁 | 台灣英文新聞](https://www.taiwannews.com.tw/ch/search?keyword=%E6%9D%8E%E6%96%87%E6%BD%94&page=1)
 
 ## 朱立倫,李慶元,柯文哲
 
@@ -1117,6 +1143,10 @@
 ## 李國禎
 
 - [時力李國禎揭發學校工程詐取百萬工程款 -- 前衛即時新聞 AGTV NEWS](http://www.liku.com.tw/list.php?id=6715)
+
+## 李彥秀
+
+- [海華基金會轉型服務僑台商　僑委會：沒有定案 | 中央社 | NOWnews 今日新聞](https://www.nownews.com/news/20181011/3009022/)
 
 ## 李彥秀,蔡英文
 
@@ -1243,6 +1273,7 @@
 - [陪老人甩寂寞 打開神秘盒子… 把90歲嬤變大明星 | 互動享生活 | 多媒體看時事 | 時事話題](https://theme.udn.com/theme/story/6774/3375150)
 - [美環保署副助理署長訪台 玉山論壇發表演講](https://news.rti.org.tw/news/view/id/427878)
 - [日本蔦屋書店進駐七期　林佳龍：台中文化新地標 | 中彰投 | NOWnews 今日新聞](https://www.nownews.com/news/20180426/2743155/)
+- [台中國際動畫影展登場　駐村計畫交流創意 | 中彰投 | NOWnews 今日新聞](https://www.nownews.com/news/20181011/3009680/)
 
 ## 林佳龍,柯文哲,蔡英文,鄭文燦
 
@@ -1511,6 +1542,10 @@
 
 - [影／柯媽台中助選 分享如何教出醫師兒 | 2018九合一選舉](https://udn.com/vote2018/story/7325/3414230)
 
+## 柯文哲,陳其邁,韓國瑜
+
+- [韓國瑜網路聲量虛胖？網友一段話分析「深藍韓粉」亂造神 | 政治 | NOWnews 今日新聞](https://www.nownews.com/news/20181011/3008342/)
+
 ## 柯文哲,陳明章
 
 - [市民時報新聞 歡慶新北投車站102歲 柯文哲盼新北投未來成為城市博物館](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=26822)
@@ -1518,6 +1553,10 @@
 ## 柯文哲,陳景峻
 
 - [市民時報新聞 柯文哲市長出席台北燈節開幕儀式](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=24953)
+
+## 柯文哲,陳永昌
+
+- [日媒問是否選總統 柯文哲：還沒計畫 | 中央社 | NOWnews 今日新聞](https://www.nownews.com/news/20181011/3008597/)
 
 ## 柯文哲,韓國瑜,馬英九,高嘉瑜
 
@@ -1576,6 +1615,10 @@
 ## 歐陽龍
 
 - [鄒承恩首次當爸 與歐陽娣娣演父女 他笑說：很新鮮 -- 前衛即時新聞 AGTV NEWS](http://www.liku.com.tw/list.php?id=5621)
+
+## 江啟臣,羅致政,蔡英文
+
+- [中國對僑界統戰  僑委會：也有陸新移民認同台灣 | 中央社 | NOWnews 今日新聞](https://www.nownews.com/news/20181011/3008845/)
 
 ## 江啟臣,蔡英文
 
@@ -1677,6 +1720,10 @@
 ## 盧秀燕,黃偉哲
 
 - [ETtoday財經新聞 | ETtoday新聞雲](https://www.ettoday.net/news/focus/%E8%B2%A1%E7%B6%93/)
+
+## 童仲彥
+
+- [童仲彥曬照放閃「得罪阿姑」？網驚：未來怎麼混演藝圈 | 政治 | NOWnews 今日新聞](https://www.nownews.com/news/20181011/3009999/)
 
 ## 管碧玲
 
@@ -1928,6 +1975,11 @@
 - [中時社論：蔡總統「台灣共好」的盲點系列二》請蔡政府婉拒美在台海軍演 - 中時電子報](https://opinion.chinatimes.com/20181011003375-262101)
 - [股民、外資打臉 蔡政府國慶行情變國衰行情 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011004444-260407)
 - [談新南向 總統：台灣幫助亞洲 亞洲幫助台灣 | 政治 | 重點新聞 | 中央社 CNA](http://www.cna.com.tw/news/firstnews/201810110153.aspx)
+- [陸批蔡國慶演說搞兩國論　陸委會：國號就是中華民國 | 兩岸 | NOWnews 今日新聞](https://www.nownews.com/news/20181011/3009749/)
+- [搜尋 玉山論壇 的結果，第1頁 | 台灣英文新聞](https://www.taiwannews.com.tw/ch/search?keyword=%E7%8E%89%E5%B1%B1%E8%AB%96%E5%A3%87&page=1)
+- [首屆新南向大型區域對話「玉山論壇」登場  蔡英文強調互惠互利 | 台灣英文新聞](https://www.taiwannews.com.tw/ch/news/3271982)
+- [玉山論壇開幕　蔡英文：臺灣協助亞洲　亞洲協助臺灣 | 台灣英文新聞](https://www.taiwannews.com.tw/ch/news/3549926)
+- [臺亞基金會揭牌　蔡英文：結合民間能量推動新南向政策  | 台灣英文新聞](https://www.taiwannews.com.tw/ch/news/3501973)
 
 ## 蔡英文,蕭美琴
 
@@ -2054,6 +2106,7 @@
 
 - [呂孫福競選總部成立　蘇貞昌站台力挺　 | 即時新聞 | 新聞 | 壹電視 NextTV](http://www.nexttv.com.tw/news/realtime/politics/12168831/%E5%91%82%E5%AD%AB%E7%A6%8F%E7%AB%B6%E9%81%B8%E7%B8%BD%E9%83%A8%E6%88%90%E7%AB%8B%E3%80%80%E8%98%87%E8%B2%9E%E6%98%8C%E7%AB%99%E5%8F%B0%E5%8A%9B%E6%8C%BA#)
 - [臺灣時報](http://www.twtimes.com.tw/?page=news&nid=745179)
+- [蘇貞昌提4大政策主軸　強調不用等待，換人比較快 | 北北基 | NOWnews 今日新聞](https://www.nownews.com/news/20180724/2792135/)
 
 ## 蘇貞昌,陳其邁
 
@@ -2062,6 +2115,10 @@
 ## 蘇貞昌,陳其邁,韓國瑜
 
 - [高雄》9萬網友看他洗頭！ 韓國瑜：禿頭也有尊嚴的 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011003164-260407)
+
+## 蘇貞昌,韓國瑜
+
+- [影／10萬網友看他直播洗頭！韓國瑜：不知蘇貞昌怎麼洗的 | 政治 | NOWnews 今日新聞](https://www.nownews.com/news/20181011/3009480/)
 
 ## 許信良
 
@@ -2278,6 +2335,7 @@
 - [放言Fount Media ｜ 搜尋](https://www.fountmedia.io/search/keyword?q=%E9%99%B3%E5%85%B6%E9%82%81)
 - [施展菜販切割功夫！北漂影片遭爆抄襲 韓國瑜：不認識影片作者　 | 政治 | 新頭殼 Newtalk](https://newtalk.tw/news/view/2018-10-11/151309)
 - [館長臉書遭停權開嗆 陳沂：動動腦好嗎？ | 政治 | 新頭殼 Newtalk](https://newtalk.tw/news/view/2018-10-11/151332)
+- [NOWnews 今日新聞](https://www.nownews.com/)
 
 ## 陳坤
 
@@ -2443,6 +2501,7 @@
 - [黃偉哲.林義豐互訪交流 期許君子之爭　共騎T-bike玩遊戲 黃.林談笑毫無隔閡 - 台視新聞](https://www.ttv.com.tw/news/view/10710100022700N/568)
 - [讓市民進入未來的台南　黃偉哲推「台南特有種」攤車 | 台灣好新聞 TaiwanHot.net](https://www.taiwanhot.net/?p=640604)
 - [黃偉哲身邊有「仙氣學妹」幕僚 神似周子瑜 | 2018九合一選舉](https://udn.com/vote2018/story/10958/3416173)
+- [黃偉哲推「台南特有種」攤車　推廣在地農漁特產 | 九合一選戰 | NOWnews 今日新聞](https://www.nownews.com/news/20181011/3009663/)
 
 ## 黃健庭
 
