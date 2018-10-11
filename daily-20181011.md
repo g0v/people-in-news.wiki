@@ -98,8 +98,10 @@
 - [市民時報新聞 迎戰颱風豪雨 北市水利處水災防汛演練備戰](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25421)
 - [市民時報新聞 金剛猩猩「寶寶」遠赴荷蘭，柯文哲前往歡送](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25515)
 - [市民時報新聞 台北市「週五綠色運輸日」由台北推廣至全國](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25054)
+- [金恒煒](http://wenichin.blogspot.com/)
 - [市民時報新聞 台北YouBike「敬老啟程、幸福轉乘」及突破1億人次！](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25545)
 - [市民時報新聞 公共運輸定期票13日起開放預購 歡迎持悠遊卡至捷運車站購買](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25337)
+- [自由廣場》《金恒煒專欄》問題比「騙子」嚴重多了 - 自由電子報 自由評論網](http://talk.ltn.com.tw/article/paper/1236835)
 - [葛特曼不道歉 柯文哲正式提告妨害名譽│Live線上直播│三立新聞網 SETN.COM](https://live.setn.com/Live/1388)
 - [直播便當會大「嬌」點　柯揪學姊快問快答 | 即時新聞 | 新聞 | 壹電視 NextTV](http://www.nexttv.com.tw/news/realtime/politics/12168824/%E7%9B%B4%E6%92%AD%E4%BE%BF%E7%95%B6%E6%9C%83%E5%A4%A7%E3%80%8C%E5%AC%8C%E3%80%8D%E9%BB%9E%E3%80%80%E6%9F%AF%E6%8F%AA%E5%AD%B8%E5%A7%8A%E5%BF%AB%E5%95%8F%E5%BF%AB%E7%AD%94)
 
@@ -257,6 +259,11 @@
 
 - [市民時報新聞 吳敦義：深澳電廠反對多，政府應制定更好能源政策](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25537)
 - [市民時報新聞 吳敦義主席：「百業達人綻放光芒，使台灣百業更興旺」](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25776)
+
+## 吳祥輝,柯文哲
+
+- [《金恆煒專欄》葛特曼的七日傳奇 -台灣e新聞](https://www.taiwanenews.com/kim20181011)
+- [爭議書《屠殺》在台出版：柯文哲移植用的器官來自法輪功 - 政治 - 自由時報電子報](http://news.ltn.com.tw/news/politics/breakingnews/2539285)
 
 ## 呂秀蓮,羅致政
 
