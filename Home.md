@@ -22,6 +22,10 @@
 
 - [音樂無國界！台美女鋼琴家赴巴基斯坦做文化交流 - 中時電子報](https://www.chinatimes.com/realtimenews/20181010000893-260405)
 
+## 黃天
+
+- [OPPO R17 / R17 Pro 即將在台上市，發表前官方舉辦攝影比賽首獎東京雙人來回機票 | T客邦](https://www.techbang.com/posts/61778-oppo-r17-r17-pro-will-be-listed-in-taiwan-pre-release-official-photo-contest-first-prize-tokyo-double-round-trip-ticket?from=home_latest)
+
 ## 余秀芳
 
 - [台東》意外闖入政治叢林的小白兔 張全馨嵐全力拚連任](http://gotv.ctitv.com.tw/2018/10/975795.htm)
@@ -42,6 +46,7 @@
 ## 吳宏謀
 
 - [市民時報新聞 百年「棧貳庫」開幕 陳菊市長盼港市共榮](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=26808)
+- [Taiwan's test for scooter licenses become... | Taiwan News](https://www.taiwannews.com.tw/en/news/3548208)
 
 ## 吳宗憲
 
@@ -75,6 +80,10 @@
 ## 徐榛蔚
 
 - [市民時報新聞 傅崐萁與立委徐榛蔚拜會交通部觀光局長和民航局長](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25485)
+
+## 曾永權
+
+- [連署集體偽造？洪耀福嗆賭國民黨 - 華視新聞網](https://news.cts.com.tw/cts/politics/201810/201810041938911.html)
 
 ## 朱立倫
 
@@ -146,6 +155,10 @@
 
 - [金酒秘方流中國？　楊鎮浯競選總部提3質疑 | 即時新聞 | 新聞 | 壹電視 NextTV](http://www.nexttv.com.tw/news/realtime/local/12168842/%E9%87%91%E9%85%92%E7%A7%98%E6%96%B9%E6%B5%81%E4%B8%AD%E5%9C%8B%EF%BC%9F%E3%80%80%E6%A5%8A%E9%8E%AE%E6%B5%AF%E7%AB%B6%E9%81%B8%E7%B8%BD%E9%83%A8%E6%8F%903%E8%B3%AA%E7%96%91)
 
+## 洪秀柱
+
+- [黃士修絕食抗議 中選會：珍重身體 - 華視新聞網](https://news.cts.com.tw/cts/politics/201809/201809171937316.html)
+
 ## 涂醒哲
 
 - [市民時報新聞 騎單車傾聽民意 涂醒哲市長84里走透透](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25033)
@@ -157,6 +170,11 @@
 
 - [市民時報新聞 防制衛生紙遭哄抬物價或不當囤積，北市府應劍及履及！](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25014)
 
+## 盧秀燕
+
+- [藍委反空汙公投成案 年底綁大選投票 - 華視新聞網](https://news.cts.com.tw/cts/politics/201810/201810031938741.html)
+- [反空汙公投連署疑造假 周二審議是否成案 - 華視新聞網](https://news.cts.com.tw/cts/politics/201809/201809301938477.html)
+
 ## 羅致政
 
 - [市民時報新聞 立委羅致政前往板橋頂新公園植樹活動](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25326)
@@ -166,6 +184,10 @@
 ## 胡木源
 
 - [新北警局長胡木源汐止視察反賄網 期勉落實安居緝毒零死角 | 一零一傳媒](https://www.101newsmedia.com/news/48237)
+
+## 蔡明憲
+
+- [東京奧運正名公投 蔡明憲:有助台入聯 - 華視新聞網](https://news.cts.com.tw/cts/politics/201809/201809111936777.html)
 
 ## 蔡英文
 
@@ -201,10 +223,20 @@
 - [總統國慶演說　聚焦外交國家改革！ | 即時新聞 | 新聞 | 壹電視 NextTV](http://www.nexttv.com.tw/news/realtime/politics/12168599/%E7%B8%BD%E7%B5%B1%E5%9C%8B%E6%85%B6%E6%BC%94%E8%AA%AA%E3%80%80%E8%81%9A%E7%84%A6%E5%A4%96%E4%BA%A4%E5%9C%8B%E5%AE%B6%E6%94%B9%E9%9D%A9%EF%BC%81)
 - [看蔡英文國慶演說... 美媒分析：台灣更親美、北京擔心 - 國際 - 自由時報電子報](http://news.ltn.com.tw/news/world/breakingnews/2577196)
 - [夜市小吃進台北賓館　總統變地陪介紹　 | 即時新聞 | 新聞 | 壹電視 NextTV](http://www.nexttv.com.tw/news/realtime/politics/12168913/%E5%A4%9C%E5%B8%82%E5%B0%8F%E5%90%83%E9%80%B2%E5%8F%B0%E5%8C%97%E8%B3%93%E9%A4%A8%E3%80%80%E7%B8%BD%E7%B5%B1%E8%AE%8A%E5%9C%B0%E9%99%AA%E4%BB%8B%E7%B4%B9)
+- [Search result for TAEF, page 1 | Taiwan News](https://www.taiwannews.com.tw/en/search?keyword=TAEF&page=1)
 - [國慶向北京喊話　小英：負責任大國，不該是衝突來源 | 台灣好新聞 TaiwanHot.net](https://www.taiwanhot.net/?p=640325)
 - [2018台灣共好 慶祝中華民國107年國慶 | Radio Taiwan International](http://dtenday.rti.org.tw/2018/)
+- [Search result for Teng Pei-ju, page... | Taiwan News](https://www.taiwannews.com.tw/en/search?keyword=Teng%20Pei-ju&page=1)
+- [Search result for New Southbound Po... | Taiwan News](https://www.taiwannews.com.tw/en/search?keyword=New%20Southbound%20Policy&page=1)
+- [Search result for National Day cele... | Taiwan News](https://www.taiwannews.com.tw/en/search?keyword=National%20Day%20celebration&page=1)
+- ['Stability, adaptability, progress:' ... | Taiwan News](https://www.taiwannews.com.tw/en/news/3549201)
+- [Taiwan chooses big democracies over old partn... | Taiwan News](https://www.taiwannews.com.tw/en/news/3549248)
+- [Taiwan President discusses transitional justi... | Taiwan News](https://www.taiwannews.com.tw/en/news/3549285)
+- [Taiwan President calls for cooperation with S... | Taiwan News](https://www.taiwannews.com.tw/en/news/3549816)
+- [China should give Taiwan more international s... | Taiwan News](https://www.taiwannews.com.tw/en/news/3549218)
 - [President Tsai lauded  Taiwan as a beacon of democracy | The China Post](https://chinapost.nownews.com/20181010-437363)
 - [President Tsai, ex-South African leader discuss transitional justice | The China Post](https://chinapost.nownews.com/20181011-437616)
+- [Taiwan News Online － Breaking News, Politics, Environment, Immigrants, Travel, and Health](https://www.taiwannews.com.tw/)
 
 ## 蔣萬安
 
@@ -214,6 +246,7 @@
 ## 蘇嘉全
 
 - [2／3高空彈失靈 國慶焰火落漆 - 中時電子報](https://www.chinatimes.com/newspapers/20181011000558-260118)
+- [Taiwan's National Day fireworks display s... | Taiwan News](https://www.taiwannews.com.tw/en/news/3549717)
 
 ## 蘇貞昌
 
@@ -230,11 +263,13 @@
 ## 賴清德
 
 - [市民時報新聞 綠能科學城動工 貴賓齊聚獻祝福](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=26778)
+- [賴揆首度鬆口 深澳電廠有條件停建! - 華視新聞網](https://news.cts.com.tw/cts/politics/201810/201810051939058.html)
 - [賴清德：促轉會不因個別事件 改變公正角色 - 火線話題](https://news.rti.org.tw/hotLine/view/id/304)
 - [極端氣候下的大地工程╱還水於地 還地於海 - 新聞專題](https://news.rti.org.tw/subject/view/id/1909)
 - [極端氣候下的大地工程╱江河怒吼 千堤難防 - 新聞專題](https://news.rti.org.tw/subject/view/id/1906)
 - [市民時報新聞 清明連假 賴清德請交通部督導疏運單位強化整備](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=26724)
 - [市民時報新聞 因應近期國際兩岸局勢 總統蔡英文召開國安首長會議](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25610)
+- [Taiwan government mulls additional incentives... | Taiwan News](https://www.taiwannews.com.tw/en/news/3532369)
 
 ## 賴美惠
 
@@ -440,6 +475,10 @@
 ## 蔡英文,蕭美琴
 
 - [市民時報新聞 蔡英文總統與媒體共進早餐　推薦花蓮好山好水](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=26800)
+
+## 蔡英文,蘇嘉全
+
+- [Photo story: Taiwan National Day parade in Ta... | Taiwan News](https://www.taiwannews.com.tw/en/news/3549219)
 
 ## 蔡英文,謝長廷
 
