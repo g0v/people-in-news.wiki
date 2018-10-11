@@ -88,6 +88,7 @@
 
 - [張縣長接見IBAF世界少棒錦標賽鄒族國手-社會| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=2&id=30221)
 - [嘉義》吳芳銘離職專心選縣長 張花冠祝他「心想事成」 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011002024-260407)
+- [我的E政府](https://www.gov.tw/Default.aspx)
 
 ## 徐國勇
 
@@ -169,6 +170,7 @@
 - [市民時報新聞 邱文祥副市長新書發表會](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25132)
 - [搜尋 施家恩 的結果，第1頁 | 台灣英文新聞](https://www.taiwannews.com.tw/ch/search?keyword=%E6%96%BD%E5%AE%B6%E6%81%A9&page=1)
 - [市民時報新聞 柯文哲出席南港小彎基地公宅開工儀式](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25239)
+- [大巨蛋易主求解套 柯「須合法安全」 - 中時電子報](https://www.chinatimes.com/newspapers/20181011000580-260114)
 - [市民時報新聞 迎戰颱風豪雨 北市水利處水災防汛演練備戰](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25421)
 - [市民時報新聞 金剛猩猩「寶寶」遠赴荷蘭，柯文哲前往歡送](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25515)
 - [市民時報新聞 台北市「週五綠色運輸日」由台北推廣至全國](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25054)
@@ -250,6 +252,7 @@
 - [市民時報新聞 蔡英文總統聘任田弘茂先生為總統府資政](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25796)
 - [雙十演說 總統:台灣求穩"4不會" - 華視新聞網](https://news.cts.com.tw/cts/politics/201810/201810111939485.html)
 - [關西機場事件滿月 日媒揭中國造假新聞企圖動搖台灣內部](https://news.rti.org.tw/news/view/id/427172)
+- [蔡英文國慶演說 3重點調整台灣供應鏈 - 中時電子報](https://www.chinatimes.com/realtimenews/20181010002405-260410)
 - [市民時報新聞  蔡英文總統母親張金鳳辭世 享壽93歲](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25113)
 - [市民時報新聞 蔡英文總統出席「國際大屠殺紀念日」活動](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=24967)
 - [新聞透視－從尋求對話 走向聯合國際制陸 - 中時電子報](https://www.chinatimes.com/newspapers/20181011000551-260118)
@@ -276,6 +279,7 @@
 - [放言Fount Media ｜ 香港留學生的心聲：聽完蔡英文的國慶演說，其實我們也想要民主](https://www.fountmedia.io/article/1278)
 - [蔡英文新南向政策行不行？印度執政黨秘書長分析台商優勢 - 報導者 The Reporter](https://www.twreporter.org/a/new-southward-policy-india)
 - [國慶向北京喊話　小英：負責任大國，不該是衝突來源 | 台灣好新聞 TaiwanHot.net](https://www.taiwanhot.net/?p=640325)
+- [國慶演說 總統:不升高對抗 不屈從退讓　面對變局因應關鍵 總統求穩.應變.進步 - 台視新聞](https://www.ttv.com.tw/news/view/10710100002600I/568)
 - [公視新聞網](https://news.pts.org.tw/article/409287)
 - [2018台灣共好 慶祝中華民國107年國慶 | Radio Taiwan International](http://dtenday.rti.org.tw/2018/)
 - [Search result for Teng Pei-ju, page... | Taiwan News](https://www.taiwannews.com.tw/en/search?keyword=Teng%20Pei-ju&page=1)
@@ -378,6 +382,8 @@
 
 ## 顧立雄
 
+- [台股創史上最大跌幅 財、金首長：沒有失序 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011002382-260410)
+- [台股創史上盤中最大跌點 顧立雄籲：庫藏股救股價 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011002330-260410)
 - [有錢人6個偏差行為 省了4.6萬管理費 卻花了30萬手續費 | 互動看政經 | 多媒體看時事 | 時事話題](https://theme.udn.com/theme/story/6773/3413368)
 
 ## 饒慶鈴
@@ -402,6 +408,7 @@
 - [互參訪取經　黃偉哲林義豐較勁意味濃 | 即時新聞 | 新聞 | 壹電視 NextTV](http://www.nexttv.com.tw/news/realtime/politics/12168828/%E4%BA%92%E5%8F%83%E8%A8%AA%E5%8F%96%E7%B6%93%E3%80%80%E9%BB%83%E5%81%89%E5%93%B2%E6%9E%97%E7%BE%A9%E8%B1%90%E8%BC%83%E5%8B%81%E6%84%8F%E5%91%B3%E6%BF%83)
 - [來一場君子之爭　黃偉哲與林義豐互訪交流政見　 | 台灣好新聞 TaiwanHot.net](https://www.taiwanhot.net/?p=640446)
 - [黃偉哲與林義豐互訪交流政見　共同建構君子競爭　推動優質市長選舉-政治| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=1&id=130219)
+- [黃偉哲.林義豐互訪交流 期許君子之爭　共騎T-bike玩遊戲 黃.林談笑毫無隔閡 - 台視新聞](https://www.ttv.com.tw/news/view/10710100022700N/568)
 
 ## 黃文玲
 
@@ -502,6 +509,7 @@
 ## 曾銘宗,賴士葆
 
 - [台股摜破萬點 國安基金下午決議是否護盤](https://news.rti.org.tw/news/view/id/427884)
+- [台股沒失序 曾銘宗：國安基金政治性護盤就送監察院 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011002261-260410)
 
 ## 朱立倫,林奕華
 
@@ -550,6 +558,10 @@
 ## 林滄敏,邱建富
 
 - [六川電梯工業公司認養彰化火車站跨站人行天橋電梯 -- 前衛即時新聞 AGTV NEWS](http://www.liku.com.tw/list.php?id=6821)
+
+## 柯文哲,藍世聰
+
+- [搶拿北市國慶嗡嗡包4.0 排隊爆衝突　5千人搶3千個 插隊.拿假券狀況一籮筐 - 台視新聞](https://www.ttv.com.tw/news/view/10710100002900I/568)
 
 ## 柯文哲,蘇煥智
 
@@ -649,6 +661,10 @@
 
 - [市民時報新聞 金鐘影帝莊凱勛擔任「2018彰化獨立電影節」影展大使](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25465)
 
+## 顧立雄,黃國昌
+
+- [黃有容 - 中國時報 - 中時電子報](https://www.chinatimes.com/reporter/2093)
+
 ## 仉桂美,高金素梅
 
 - [監院通過年改釋憲 「大法官早就想好駁回理由」？ | 互動看政經 | 多媒體看時事 | 時事話題](https://theme.udn.com/theme/story/6773/3413426)
@@ -711,6 +727,10 @@
 ## 朱立倫,李慶元,柯文哲
 
 - [包出遊、包假牙不夠看！這裡敬老金都包到9千了 | 互動看政經 | 多媒體看時事 | 時事話題](https://theme.udn.com/theme/story/6773/3406267)
+
+## 李登輝,陳水扁,陳致中
+
+- [國慶大典收邀請函又勸別去 扁轟裝肖維　雙十節是愚人節嗎? 扁PO文怒轟中央 - 台視新聞](https://www.ttv.com.tw/news/view/10710100003400I/568)
 
 ## 李進勇,蔡英文,賴清德
 
@@ -856,6 +876,11 @@
 ## 丁守中,吳佩芸,童仲彥,蔡英文,馬英九
 
 - [放言Fount Media ｜ 沒有父權何來女權？從慰安婦議題省思「女權自助餐」](https://www.fountmedia.io/article/848)
+
+## 丁守中,吳敦義,朱立倫,洪秀柱,馬英九
+
+- [丁守中競選總部開幕 藍營大咖齊聚聲援　馬英九.吳敦義都到場 與執政黨互別苗頭 - 台視新聞](https://www.ttv.com.tw/news/view/10710100010000N/568)
+- [丁守中競選總部開幕 藍營大咖齊聚聲援　馬英九.吳敦義都到場 與執政黨互別苗頭 - 台視新聞](https://www.ttv.com.tw/news/view/10710100006800N/568)
 
 ## 侯友宜,柯文哲,郝龍斌,陳水扁,馬英九
 
@@ -1008,6 +1033,11 @@
 ## 吳志揚,呂玉玲,梁為超,舒翠玲,謝彰文,鄭文燦,陳學聖,魯明哲
 
 - [民間版國慶升旗典禮　雲南文化公園旗海飄揚 | 台灣好新聞 TaiwanHot.net](https://www.taiwanhot.net/?p=640389)
+
+## 吳敦義,宋楚瑜,柯文哲,蔡英文,蘇嘉全,賴清德,馬英九,黃國昌
+
+- [賴揆.吳敦義兩人坐隔壁 上演藍綠大和解　宋楚瑜.黃國昌頻頻咬耳朵 橘.黃好感情 - 台視新聞](https://www.ttv.com.tw/news/view/10710100009000N/568)
+- [賴揆.吳敦義兩人坐隔壁 上演藍綠大和解　宋楚瑜.黃國昌頻頻咬耳朵 橘.黃好感情 - 台視新聞](https://www.ttv.com.tw/news/view/10710100003500I/568)
 
 ## 呂秀蓮,姚文智,柯建銘,柯文哲,童仲彥,陳水扁,陳致中,韓國瑜
 
