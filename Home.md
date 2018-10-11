@@ -150,6 +150,7 @@
 - [張縣長接見IBAF世界少棒錦標賽鄒族國手-社會| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=2&id=30221)
 - [嘉義》吳芳銘離職專心選縣長 張花冠祝他「心想事成」 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011002024-260407)
 - [吳芳銘下李明岳上　嘉義縣副縣長佈達 | 九合一選戰 | NOWnews 今日新聞](https://www.nownews.com/news/20181011/3009042/)
+- [因應H7N9禽流感，「嘉倍安心 好食雞」三重安全機制把關!-生活| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=5&id=69868)
 - [嘉義副縣長佈達典禮　張花冠祝吳芳銘「心想事成」 | 台灣好新聞 TaiwanHot.net](https://www.taiwanhot.net/?p=640646)
 - [我的E政府](https://www.gov.tw/Default.aspx)
 
@@ -318,6 +319,7 @@
 ## 涂醒哲
 
 - [市民時報新聞 騎單車傾聽民意 涂醒哲市長84里走透透](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25033)
+- [除夕佳節　涂醒哲慰勞第一線執勤人員-政治| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=1&id=123637)
 - [如何化解心理窘境　醫生市長涂醒哲談應對-健康| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=8&id=129288)
 - [嘉市報告施政成果　客觀數據驗證嘉市經濟穩健發展 | 台灣好新聞 TaiwanHot.net](https://www.taiwanhot.net/?p=640644)
 - [一跑入魂公益跑壘　魏德聖盼KANO讓世界看見嘉義 | 台灣好新聞 TaiwanHot.net](https://www.taiwanhot.net/?p=640359)
