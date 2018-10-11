@@ -128,6 +128,7 @@
 
 ## 朱立倫
 
+- [公益 | 指傳媒 Fingermedia](http://www.fingermedia.tw/?cat=18859)
 - [市民時報新聞 捷運三鶯線列車外觀票選活動開跑！](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25336)
 - [市民時報新聞 朱立倫參拜發福袋 祈祝狗年旺來福來](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=24932)
 - [市民時報新聞 朱立倫率新北市府員工旅遊首發團到花蓮](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=26779)
@@ -172,6 +173,10 @@
 ## 林奕華
 
 - [扎根校園能源管理  引領業界先行 - 熱門新訊 - 自由電子報](http://market.ltn.com.tw/article/4814)
+
+## 林姿妙
+
+- [政治 | 指傳媒 Fingermedia](http://www.fingermedia.tw/?cat=21)
 
 ## 林明裕
 
@@ -283,6 +288,7 @@
 - [接見克國總督 總統：開創商機加深台克邦誼](https://news.rti.org.tw/news/view/id/427904)
 - [調整供應鏈 不能忽視大陸 - 中時電子報](https://www.chinatimes.com/newspapers/20181011000548-260118)
 - [政府直接管制 民眾難信服 - 中時電子報](https://www.chinatimes.com/newspapers/20181011000546-260118)
+- [巴拿馬文件 - 维基百科，自由的百科全书](https://zh.wikipedia.org/wiki/%E5%B7%B4%E6%8B%BF%E9%A6%AC%E6%96%87%E4%BB%B6)
 - [「特勤」 - 相關新聞 - 自由時報電子報](http://news.ltn.com.tw/topic/%E7%89%B9%E5%8B%A4)
 - [國安層級打假 製造白色恐怖 - 中時電子報](https://www.chinatimes.com/newspapers/20181011000547-260118)
 - [蔡總統國慶談話 AIT理事主席：為兩岸留扇門](https://news.rti.org.tw/news/view/id/427899)
@@ -400,6 +406,9 @@
 
 ## 鄭文燦
 
+- [運動 | 指傳媒 Fingermedia](http://www.fingermedia.tw/?cat=45)
+- [教育 | 指傳媒 Fingermedia](http://www.fingermedia.tw/?tag=%e6%95%99%e8%82%b2)
+- [求職求才 | 指傳媒 Fingermedia](http://www.fingermedia.tw/?tag=%e6%b1%82%e8%81%b7%e6%b1%82%e6%89%8d)
 - [市民時報新聞 鄭文燦出席桃園市府捷運局揭牌儀式](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25538)
 - [市民時報新聞 鄭文燦出席桃園彩色海芋季開幕典禮](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25269)
 - [市民時報新聞 鄭文燦出席亞洲･矽谷智慧城鄉交流媒合會](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=24975)
@@ -455,6 +464,7 @@
 
 ## 馬英九
 
+- [共伴空間 | 指傳媒 Fingermedia](http://www.fingermedia.tw/?tag=%e5%85%b1%e4%bc%b4%e7%a9%ba%e9%96%93)
 - [市民時報新聞 前總統馬英九前往花蓮促進花蓮觀光發展](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25115)
 - [臺灣時報](http://www.twtimes.com.tw/?page=news&nid=744971)
 - [臺灣時報](http://www.twtimes.com.tw/?page=news&nid=745165)
@@ -506,6 +516,10 @@
 ## 蔡英文,連戰
 
 - [美前國防部官員建議中共 邀蔡總統訪北京](https://news.rti.org.tw/news/view/id/427892)
+
+## 鄭文燦,陳盛
+
+- [中秋節 | 指傳媒 Fingermedia](http://www.fingermedia.tw/?tag=%e4%b8%ad%e7%a7%8b%e7%af%80)
 
 ## 何欣純,韓國瑜
 
@@ -610,6 +624,10 @@
 
 - [藍委批海華轉型違法 僑委會委員長吳新興髮夾彎「還沒定案」 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011002307-260407)
 
+## 李應元,鄭文燦
+
+- [沈志修 | 指傳媒 Fingermedia](http://www.fingermedia.tw/?tag=%e6%b2%88%e5%bf%97%e4%bf%ae)
+
 ## 李昆澤,賴瑞隆
 
 - [市民時報新聞 落實加碼新南向政策，提升大高雄地區觀光誘因](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25463)
@@ -677,6 +695,10 @@
 ## 盧嘉辰,馬英九
 
 - [影／總統府地底藏屍骨！命理師到5樓驚「樑上全是鬼」　前參謀證實：是冤魂 | ETtoday新奇 | ETtoday新聞雲](https://www.ettoday.net/news/20181010/1277922.htm?ercamp=hot_news)
+
+## 盧秀燕,黃偉哲
+
+- [ETtoday財經新聞 | ETtoday新聞雲](https://www.ettoday.net/news/focus/%E8%B2%A1%E7%B6%93/)
 
 ## 蔡其昌,賴清德
 
@@ -748,13 +770,23 @@
 
 - [市民時報新聞 鄭文燦出席中壢區復興公園籃球場興建天幕開工典禮](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25641)
 
+## 邱素芬,鄭文燦
+
+- [桃園市長 | 指傳媒 Fingermedia](http://www.fingermedia.tw/?tag=%e6%a1%83%e5%9c%92%e5%b8%82%e9%95%b7)
+- [桃園市議員 | 指傳媒 Fingermedia](http://www.fingermedia.tw/?tag=%e6%a1%83%e5%9c%92%e5%b8%82%e8%ad%b0%e5%93%a1)
+
 ## 鄭文燦,鄭運鵬
 
 - [放言Fount Media ｜ 觀塘第三接收站修正案，前環保署副署長詹順貴主導完成，請辭聲明「滿意開發面積縮減」！立委鄭運鵬：比國民黨執政還要更好！](https://www.fountmedia.io/article/1282)
 
 ## 鄭文燦,陳學聖
 
+- [國民黨 | 指傳媒 Fingermedia](http://www.fingermedia.tw/?tag=%e5%9c%8b%e6%b0%91%e9%bb%a8)
 - [機捷票價降10元　陳學聖：應一次到位 | 地方 | NOWnews 今日新聞](https://www.nownews.com/news/20180717/2789015/)
+
+## 鄭文燦,陳美梅
+
+- [市議員 | 指傳媒 Fingermedia](http://www.fingermedia.tw/?tag=%e5%b8%82%e8%ad%b0%e5%93%a1)
 
 ## 陳其邁,韓國瑜
 
@@ -784,6 +816,10 @@
 ## 仉桂美,高金素梅
 
 - [監院通過年改釋憲 「大法官早就想好駁回理由」？ | 互動看政經 | 多媒體看時事 | 時事話題](https://theme.udn.com/theme/story/6773/3413426)
+
+## 邱莊秀美,鄭文燦
+
+- [文化局 | 指傳媒 Fingermedia](http://www.fingermedia.tw/?tag=%e6%96%87%e5%8c%96%e5%b1%80)
 
 ## 夷將．拔路兒,蔡英文
 
@@ -847,6 +883,10 @@
 ## 姚立明,陳其邁,韓國瑜
 
 - [陳其邁組10綠委總幹事團 韓國瑜求：快點「政治斷奶」 - 中時電子報](https://www.chinatimes.com/realtimenews/20181010000019-260407)
+
+## 宋楚瑜,朱立倫,林洋港
+
+- [時事評論 | 指傳媒 Fingermedia](http://www.fingermedia.tw/?tag=%e6%99%82%e4%ba%8b%e8%a9%95%e8%ab%96)
 
 ## 康裕成,管碧玲,陳信瑜
 
@@ -961,6 +1001,10 @@
 
 - [吉安鄉長4搶1 花蓮縣競爭最激烈 - 中時電子報](https://www.chinatimes.com/newspapers/20181010000551-260107)
 
+## 李志鏞,莊嚴,陳文新,陳文昌
+
+- [提倡全民運動 三星鄉運熱鬧登場! | 指傳媒 Fingermedia](http://www.fingermedia.tw/?p=648868)
+
 ## 丁守中,姚文智,柯文哲,秦慧珠
 
 - [棄丁保柯？藍營議員邀柯P站台　姚文智酸：丁丁加油，該輪到你煩惱了 | 台灣好新聞 TaiwanHot.net](https://www.taiwanhot.net/?p=640453)
@@ -1030,6 +1074,10 @@
 - [【鏡觀】為減稅煞車喝采 - 鏡週刊](https://www.mirrormedia.mg/story/20180925inf002/)
 - [陳水扁批蔡英文國慶演說「四個不會」　「不是等死是什麼？」　 -- 上報 / 焦點](https://www.upmedia.mg/news_info.php?SerialNo=49713)
 
+## 林政賢,鄭文燦,陳美梅,黃婉如
+
+- [桃園市政府 | 指傳媒 Fingermedia](http://www.fingermedia.tw/?tag=%e6%a1%83%e5%9c%92%e5%b8%82%e6%94%bf%e5%ba%9c)
+
 ## 林明裕,蔡英文,邱建富,魏明谷
 
 - [魏明谷拜會邱建富化解心結彰化團結牌待驗證 -- 前衛即時新聞 AGTV NEWS](http://www.liku.com.tw/list.php?id=6693)
@@ -1074,6 +1122,10 @@
 ## 侯友宜,柯文哲,郝龍斌,陳水扁,馬英九
 
 - [大巨蛋傳350億轉售台日集團？北市府：態度一致，誰來都要通過審查 - The News Lens 關鍵評論網](https://www.thenewslens.com/article/105808)
+
+## 劉添梧,林姿妙,蘇貞昌,陳歐珀,韓國瑜
+
+- [ETtoday政治新聞 | ETtoday新聞雲](https://www.ettoday.net/news/focus/%E6%94%BF%E6%B2%BB/)
 
 ## 古榮耀,吳發仁,徐茂淦,莊雲嬌,邱鏡淳
 
@@ -1257,6 +1309,10 @@
 
 - [扁該回監》阿扁一家十大爭議！ 第一名讓人氣到發抖 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011000003-260402)
 - [扁該回監》阿扁一家十大爭議！ 第一名讓人氣到發抖 - 必PO TV](http://bepo.ctitv.com.tw/2018/10/463258/)
+
+## 李曉鐘,林政賢,范綱祥,萬美玲,邱素芬,鄭文燦,陳美梅,黃婉如,黃景熙
+
+- [張世威 | 指傳媒 Fingermedia](http://www.fingermedia.tw/?tag=%e5%bc%b5%e4%b8%96%e5%a8%81)
 
 ## 吳敦義,宋瑋莉,張通榮,徐少萍,林右昌,林水木,林清良,鄭林清良,馬英九
 
