@@ -116,6 +116,7 @@
 ## 徐國勇
 
 - [即日起持澳洲護照來台  只要「嗶一下」就出關 | 台灣英文新聞](https://www.taiwannews.com.tw/ch/news/3544550)
+- [Taiwan’s e-Gate border check opens for ... | Taiwan News](https://www.taiwannews.com.tw/en/news/3544743)
 - [自立生活旅遊網](http://www.idn-news.com/currect/content.php?catdid=1&artid=20181006li001)
 
 ## 徐榛蔚
@@ -158,6 +159,11 @@
 
 - [虎尾MT 日處理百噸廢棄物 - 中時電子報](https://www.chinatimes.com/newspapers/20181011000658-260107)
 - [影／全國首座MT順利運轉　機械處理讓垃圾分類更有效 | 地方 | NOWnews 今日新聞](https://www.nownews.com/news/20181011/3008755/)
+
+## 李鴻章
+
+- [中共危在旦夕  –  新公民議會](http://newcongress.tw/?p=14538)
+- [你需要洗錢嗎？  –  新公民議會](http://newcongress.tw/?p=8620)
 
 ## 林佳龍
 
@@ -215,6 +221,8 @@
 - [市民時報新聞 迎戰颱風豪雨 北市水利處水災防汛演練備戰](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25421)
 - [市民時報新聞 金剛猩猩「寶寶」遠赴荷蘭，柯文哲前往歡送](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25515)
 - [市民時報新聞 台北市「週五綠色運輸日」由台北推廣至全國](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25054)
+- [親愛的柯文哲，您看見性少數女孩了嗎？  –  新公民議會](http://newcongress.tw?p=14541)
+- [柯黑醒醒腦 — 有中立的政論節目嗎？  –  新公民議會](http://newcongress.tw/?p=13541)
 - [金恒煒](http://wenichin.blogspot.com/)
 - [興隆公宅住戶嗆北市府開芭樂票 柯P：還要時間整合 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011001769-260405)
 - [北市府升旗典禮「柯友」出席踴躍 柯P：會出現就是會出現 - 中時電子報](https://www.chinatimes.com/realtimenews/20181010000961-260407)
@@ -247,6 +255,10 @@
 
 - [食旅中台灣首發團 阿湯哥主軸推廣沿線深度旅遊 -- 前衛即時新聞 AGTV NEWS](http://www.liku.com.tw/list.php?id=6649)
 
+## 王世堅
+
+- [Alarms raised over Beijing's United Front... | Taiwan News](https://www.taiwannews.com.tw/en/news/3545613)
+
 ## 王欣儀
 
 - [市民時報新聞 防制衛生紙遭哄抬物價或不當囤積，北市府應劍及履及！](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25014)
@@ -266,6 +278,10 @@
 ## 胡木源
 
 - [新北警局長胡木源汐止視察反賄網 期勉落實安居緝毒零死角 | 一零一傳媒](https://www.101newsmedia.com/news/48237)
+
+## 莊碩漢
+
+- [Taiwan’s TAITRA calls for US-Taiwan fre... | Taiwan News](https://www.taiwannews.com.tw/en/news/3545396)
 
 ## 蔡明憲
 
@@ -296,6 +312,8 @@
 - [搜尋 道指 的結果，第1頁 | 台灣英文新聞](https://www.taiwannews.com.tw/ch/search?keyword=%E9%81%93%E6%8C%87&page=1)
 - [出席玉山論壇 總統：台灣能幫亞洲 亞洲能幫台灣](https://news.rti.org.tw/news/view/id/427896)
 - [偽造文書打假新聞 律師指難成案 - 中時電子報](https://www.chinatimes.com/newspapers/20181007000610-260106)
+- [從小燈泡事件，談「廢死」的荒謬  –  新公民議會](http://newcongress.tw/?p=13340)
+- [就是因為「艾格蒙」那一大堆錢！  –  新公民議會](http://newcongress.tw/?p=10678)
 - [市民時報新聞 蔡英文總統聘任田弘茂先生為總統府資政](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25796)
 - [雙十演說 總統:台灣求穩"4不會" - 華視新聞網](https://news.cts.com.tw/cts/politics/201810/201810111939485.html)
 - [關西機場事件滿月 日媒揭中國造假新聞企圖動搖台灣內部](https://news.rti.org.tw/news/view/id/427172)
@@ -334,9 +352,11 @@
 - [玉山論壇開幕　蔡英文：台灣協助亞洲，亞洲協助台灣 | 亞太聚焦 | NOWnews 今日新聞](https://www.nownews.com/news/20181011/3008830/)
 - [國慶文告／看小英雙十演說　黃智賢評：中華民國如漢獻帝 | 兩岸 | NOWnews 今日新聞](https://www.nownews.com/news/20181011/3008665/)
 - [國慶演說 總統:不升高對抗 不屈從退讓　面對變局因應關鍵 總統求穩.應變.進步 - 台視新聞](https://www.ttv.com.tw/news/view/10710100002600I/568)
+- [Search result for students, page 1 | Taiwan News](https://www.taiwannews.com.tw/en/search?keyword=students&page=1)
 - [公視新聞網](https://news.pts.org.tw/article/409287)
 - [2018台灣共好 慶祝中華民國107年國慶 | Radio Taiwan International](http://dtenday.rti.org.tw/2018/)
 - [Search result for Teng Pei-ju, page... | Taiwan News](https://www.taiwannews.com.tw/en/search?keyword=Teng%20Pei-ju&page=1)
+- [Search result for Matthew Strong, p... | Taiwan News](https://www.taiwannews.com.tw/en/search?keyword=Matthew%20Strong&page=1)
 - [Search result for New Southbound Po... | Taiwan News](https://www.taiwannews.com.tw/en/search?keyword=New%20Southbound%20Policy&page=1)
 - [Search result for National Day cele... | Taiwan News](https://www.taiwannews.com.tw/en/search?keyword=National%20Day%20celebration&page=1)
 - ['Stability, adaptability, progress:' ... | Taiwan News](https://www.taiwannews.com.tw/en/news/3549201)
@@ -388,7 +408,14 @@
 - [市民時報新聞 因應近期國際兩岸局勢 總統蔡英文召開國安首長會議](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25610)
 - [觀塘翻案 潘忠政：不放棄搶救藻礁 11月3日上凱道 - 中時電子報](https://www.chinatimes.com/realtimenews/20181009003320-260405)
 - [前「深澳」、後「觀塘」 斧鑿痕跡深！新聞透視－民進黨政治力介入 摧死環評精神 - 中時電子報](https://www.chinatimes.com/newspapers/20181010000437-260118)
+- [Search result for Taipei, page 1 | Taiwan News](https://www.taiwannews.com.tw/en/search?keyword=Taipei&page=1)
+- [Search result for influenza, page 1 | Taiwan News](https://www.taiwannews.com.tw/en/search?keyword=influenza&page=1)
+- [Search result for William Lai, page... | Taiwan News](https://www.taiwannews.com.tw/en/search?keyword=William%20Lai&page=1)
+- [Search result for flu vaccine, page... | Taiwan News](https://www.taiwannews.com.tw/en/search?keyword=flu%20vaccine&page=1)
 - [Taiwan government mulls additional incentives... | Taiwan News](https://www.taiwannews.com.tw/en/news/3532369)
+- [Taiwan to invest NT$6.4 billion nurturing spo... | Taiwan News](https://www.taiwannews.com.tw/en/news/3522889)
+- [Taiwan Premier encourages public to get flu v... | Taiwan News](https://www.taiwannews.com.tw/en/news/3550008)
+- [Taiwan News Online － Breaking News, Politics, Environment, Immigrants, Travel, and Health](https://www.taiwannews.com.tw/)
 
 ## 賴美惠
 
@@ -425,6 +452,10 @@
 
 - [市民時報新聞 彰化縣暫定古蹟「太岳之胤」古厝認養](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25210)
 
+## 陳文茜
+
+- [好不容易出國，還要聽嚴長壽自吹自擂  –  新公民議會](http://newcongress.tw/?p=3762)
+
 ## 陳明志
 
 - [滿頭鮮血逛大街 他因為這個原因自殘... - 中時電子報](https://www.chinatimes.com/realtimenews/20181011002462-260402)
@@ -457,6 +488,7 @@
 - [台股創史上最大跌幅 財、金首長：沒有失序 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011002382-260410)
 - [台股創史上盤中最大跌點 顧立雄籲：庫藏股救股價 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011002330-260410)
 - [有錢人6個偏差行為 省了4.6萬管理費 卻花了30萬手續費 | 互動看政經 | 多媒體看時事 | 時事話題](https://theme.udn.com/theme/story/6773/3413368)
+- [Taiwan stock market suffers largest one-... | Taiwan News](https://www.taiwannews.com.tw/en/news/3549815)
 
 ## 饒慶鈴
 
@@ -700,6 +732,10 @@
 
 - [ETtoday財經新聞 | ETtoday新聞雲](https://www.ettoday.net/news/focus/%E8%B2%A1%E7%B6%93/)
 
+## 莊碩漢,蔡英文
+
+- [Search result for MOEA, page 1 | Taiwan News](https://www.taiwannews.com.tw/en/search?keyword=MOEA&page=1)
+
 ## 蔡其昌,賴清德
 
 - [海洋研究院設台中港區　蔡其昌：讓海線均衡發展 | 中彰投 | NOWnews 今日新聞](https://www.nownews.com/news/20181004/2997914/)
@@ -727,6 +763,7 @@
 - [賴清德務實台獨論　蔡英文：非心存惡意 | 兩岸 | NOWnews 今日新聞](https://www.nownews.com/news/20180514/2753596/)
 - [總統府同意林全請辭 蔡英文介紹新閣揆賴清德 -- 前衛即時新聞 AGTV NEWS](http://www.liku.com.tw/list.php?id=6637)
 - [藍智庫民調：完全執政　逾五成民眾憂民進黨獨斷獨行 | 政治 | NOWnews 今日新聞](https://www.nownews.com/news/20171222/2667079/)
+- [Search result for Scott Morgan, pag... | Taiwan News](https://www.taiwannews.com.tw/en/search?keyword=Scott%20Morgan&page=1)
 
 ## 蔡英文,邱建富
 
@@ -825,6 +862,10 @@
 
 - [市民時報新聞 亞泥議題協商會議說明](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25647)
 
+## 丁守中,吳敦義,郝龍斌
+
+- [國民黨內還有主張台獨的楊西崑嗎？  –  新公民議會](http://newcongress.tw/?p=14520)
+
 ## 何博文,張宏陸,羅致政
 
 - [市民時報新聞 市民時報社長詹清林成立週年談話](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25161)
@@ -850,6 +891,10 @@
 ## 吳敦義,徐佳青,蔡英文
 
 - [回擊吳敦義　民進黨：台灣經濟最糟年代　是吳當行政院長 | 九合一選戰 | NOWnews 今日新聞](https://www.nownews.com/news/20181011/3008881/)
+
+## 吳敦義,盧秀燕,賴清德
+
+- [盧秀燕、吳敦義的數學邏輯在哪裡？  –  新公民議會](http://newcongress.tw/?p=14523)
 
 ## 吳敦義,蔡英文,馬英九
 
@@ -1009,6 +1054,10 @@
 
 - [棄丁保柯？藍營議員邀柯P站台　姚文智酸：丁丁加油，該輪到你煩惱了 | 台灣好新聞 TaiwanHot.net](https://www.taiwanhot.net/?p=640453)
 
+## 侯友宜,周錫瑋,朱立倫,蘇貞昌
+
+- [新北市長選戰 是蘇侯之爭？還是蘇朱之戰？ | 民報 Taiwan People News](http://www.peoplenews.tw/news/303d25a0-816f-4f6c-8813-87dffe23681f)
+
 ## 侯友宜,蔡英文,蘇貞昌,賴清德
 
 - [【鏡觀】觀塘之役　戰火未熄 - 鏡週刊](https://www.mirrormedia.mg/story/20181009inf001/)
@@ -1101,6 +1150,10 @@
 ## 陳志明,陳志銘,陳明志,陳重光
 
 - [中埔鄉嘉檳文化館陳志明西畫展-活動| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=7&id=30713)
+
+## Kolas Yotaka,賴清德
+
+- [Taiwan Premier considers English lessons in k... | Taiwan News](https://www.taiwannews.com.tw/en/news/3540223)
 
 ## Kolas Yotaka,顧立雄
 
