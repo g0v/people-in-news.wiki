@@ -1,3 +1,7 @@
+## 張玲
+
+- [別怕醫師不開心 專家建議病人做好功課開口問 | 生活新聞 | 生活 | 聯合新聞網](https://udn.com/news/story/7266/3415543?from=udn-relatednews_ch2)
+
 ## 李敖
 
 - [市民時報新聞 知名作家李敖病逝 享壽83歲](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25507)
@@ -159,6 +163,10 @@
 - [市民時報新聞 公部門達成共識軍改軍人月退樓地板38990元](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25285)
 - [市民時報新聞 立委羅致政稱讚陳明通主委回鍋陸委會，可說是適才適所](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25567)
 
+## 胡木源
+
+- [新北警局長胡木源汐止視察反賄網 期勉落實安居緝毒零死角 | 一零一傳媒](https://www.101newsmedia.com/news/48237)
+
 ## 蔡英文
 
 - [Taiwan's cross-strait strategy steady-handed: former U.S. official | Politics | FOCUS TAIWAN - CNA ENGLISH NEWS](http://focustaiwan.tw/news/aipl/201810100025.aspx)
@@ -223,6 +231,8 @@
 
 - [市民時報新聞 綠能科學城動工 貴賓齊聚獻祝福](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=26778)
 - [賴清德：促轉會不因個別事件 改變公正角色 - 火線話題](https://news.rti.org.tw/hotLine/view/id/304)
+- [極端氣候下的大地工程╱還水於地 還地於海 - 新聞專題](https://news.rti.org.tw/subject/view/id/1909)
+- [極端氣候下的大地工程╱江河怒吼 千堤難防 - 新聞專題](https://news.rti.org.tw/subject/view/id/1906)
 - [市民時報新聞 清明連假 賴清德請交通部督導疏運單位強化整備](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=26724)
 - [市民時報新聞 因應近期國際兩岸局勢 總統蔡英文召開國安首長會議](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25610)
 
@@ -249,6 +259,10 @@
 ## 陳文彬
 
 - [市民時報新聞 彰化縣暫定古蹟「太岳之胤」古厝認養](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25210)
+
+## 陳瑞昌
+
+- [桃園醫院早產兒慶生會 上百位家屬孩童共襄盛舉 | 生活新聞 | 生活 | 聯合新聞網](https://udn.com/news/story/7266/3415508?from=udn-relatednews_ch2)
 
 ## 陳習珍
 
@@ -304,6 +318,10 @@
 ## 林幼,林智堅
 
 - [竹市福林非營利幼兒園　營運滿月一起吃油飯 | 台灣好新聞 TaiwanHot.net](https://www.taiwanhot.net/?p=640149)
+
+## 蔡英文,連戰
+
+- [美前國防部官員建議中共 邀蔡總統訪北京](https://news.rti.org.tw/news/view/id/427892)
 
 ## 何正森,林政則
 
@@ -553,6 +571,10 @@
 
 - [棄丁保柯？藍營議員邀柯P站台　姚文智酸：丁丁加油，該輪到你煩惱了 | 台灣好新聞 TaiwanHot.net](https://www.taiwanhot.net/?p=640453)
 
+## 侯友宜,蔡英文,蘇貞昌,賴清德
+
+- [【鏡觀】觀塘之役　戰火未熄 - 鏡週刊](https://www.mirrormedia.mg/story/20181009inf001/)
+
 ## 卓榮泰,宋楚瑜,徐國勇,賴清德
 
 - [市民時報新聞 陳建仁副總統：傳統產業與中小企業是台灣經濟發展重要支柱](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25208)
@@ -588,6 +610,10 @@
 ## 李明哲,蘇貞昌,賴清德,馬英九
 
 - [孔令信觀點：蔡英文國慶講話，把治國當選戰-風傳媒](https://www.storm.mg/article/535586)
+
+## 李登輝,蔡英文,陳水扁,馬英九
+
+- [【鏡觀】為減稅煞車喝采 - 鏡週刊](https://www.mirrormedia.mg/story/20180925inf002/)
 
 ## 柯志恩,洪慈庸,鄭麗君,陳水扁
 
@@ -680,6 +706,10 @@
 ## 蔡英文,蘇嘉全,邱太三,陳水扁,陳致中,馬英九
 
 - [綠色執政，保證國慶不給來？ 看扁絕地大反擊… | 互動看政經 | 多媒體看時事 | 時事話題](https://theme.udn.com/theme/story/6773/3415103)
+
+## Kolas Yotaka,谷辣斯．尤達卡,顧立雄
+
+- [國安基金備戰 政院對重回萬點有信心](https://news.rti.org.tw/news/view/id/427894)
 
 ## 余天,吳志揚,周玉琴,張火爐,李家興,鄭文燦,陳賴素美
 
