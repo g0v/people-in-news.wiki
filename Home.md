@@ -88,6 +88,7 @@
 - [市民時報新聞 台北市「週五綠色運輸日」由台北推廣至全國](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25054)
 - [市民時報新聞 台北YouBike「敬老啟程、幸福轉乘」及突破1億人次！](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25545)
 - [市民時報新聞 公共運輸定期票13日起開放預購 歡迎持悠遊卡至捷運車站購買](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25337)
+- [葛特曼不道歉 柯文哲正式提告妨害名譽│Live線上直播│三立新聞網 SETN.COM](https://live.setn.com/Live/1388)
 
 ## 涂醒哲
 
@@ -120,11 +121,14 @@
 - [市民時報新聞 AIoT時代來臨　蔡英文總統：台灣絕不落後](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25779)
 - [市民時報新聞 蔡英文總統出席「台北市美國商會2018謝年飯」](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25613)
 - [市民時報新聞 蔡英文總統花蓮行前往富興村鳳梨公園　親自採收品嚐鳳梨](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=26801)
+- [總統蔡英文出席中華民國107國慶大會-1583758 | 三立新聞網](https://www.setn.com/Photos.aspx?ProjectID=5490)
 - [市民時報新聞 參訪林田山林業文化園區　蔡英文總統肯定林業文化保存完善](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=26816)
 - [市民時報新聞 接見聖文森副總理　蔡英文總統盼強化台聖兩國各項交流合作](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=26699)
 - [市民時報新聞 蔡英文總統接見「美國聯邦眾議院外交委員會主席羅伊斯訪問團」](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25767)
 - [蔡拋四個不會 籲北京勿成衝突來源！國台辦批配合西方反華勢力 - 中時電子報](https://www.chinatimes.com/newspapers/20181011000540-260118)
 - [市民時報新聞 蔡英文總統接見國際獅子會300A2區及355A區(韓國釜山市)代表](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=24979)
+- [President Tsai lauded  Taiwan as a beacon of democracy | The China Post](https://chinapost.nownews.com/20181010-437363)
+- [President Tsai, ex-South African leader discuss transitional justice | The China Post](https://chinapost.nownews.com/20181011-437616)
 
 ## 蘇嘉全
 
@@ -156,6 +160,10 @@
 - [市民時報新聞 光啟高中TTQS授證暨堆高機培訓及檢定場啟用典禮](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25556)
 - [市民時報新聞 桃園市府衛生局全國首創採用藥品優良運銷規範（GDP），將疫苗專業配送至全市253家合約醫療院所](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25398)
 
+## 陳其邁
+
+- [〈韓流來襲3〉韓國瑜震動高雄　陳菊陳其邁暫泯恩仇【壹特報】](https://www.nextmag.com.tw/realtimenews/news/449196)
+
 ## 陳文彬
 
 - [市民時報新聞 彰化縣暫定古蹟「太岳之胤」古厝認養](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25210)
@@ -163,6 +171,10 @@
 ## 陳習珍
 
 - [新住民的辛酸苦境心聲  台中陳習珍幫她們來發聲-政治| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=1&id=125452)
+
+## 韓國瑜
+
+- [汪志雄觀點：高雄市狂打省籍牌，民進黨為何如此不堪？-風傳媒](https://www.storm.mg/article/533427)
 
 ## 饒慶鈴
 
@@ -256,6 +268,7 @@
 
 ## 蔡英文,賴清德
 
+- [顧爾德專欄：民進黨該懂得珍惜「詹順貴們」-風傳媒](https://www.storm.mg/article/534982)
 - [市民時報新聞 賴清德期勉生醫產業發展成為下一個兆元產業](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25427)
 
 ## 蔡英文,邱泰源
@@ -315,6 +328,14 @@
 
 - [市民時報新聞 林明裕出席彰化縣各界慶祝107年青年節表揚大會](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25548)
 
+## 蘇嘉全,陳金德,高建智
+
+- [2018藝氣風發臺灣共好－卡司公布記者會│Live線上直播│三立新聞網 SETN.COM](https://live.setn.com/Live/1377)
+
+## 蔡英文,賴清德,高金素梅
+
+- [風評：許宗力把初心給了民進黨，把遺憾留給中華民國-風傳媒](https://www.storm.mg/article/533975)
+
 ## 夷將．拔路兒,蔡英文,蕭美琴
 
 - [市民時報新聞 蔡英文總統：花蓮值得我們細細品味　請大家發展多樣化的花蓮旅遊行程](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=26775)
@@ -327,6 +348,10 @@
 ## 周春米,潘孟安,莊瑞雄,蔡英文
 
 - [市民時報新聞 蔡英文總統前往屏東枋山鄉楓港德隆宮發放福袋](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=24933)
+
+## 宋楚瑜,李明哲,蔡英文,馬英九
+
+- [吳介民專文（下）：中國如何操控台灣？-風傳媒](https://www.storm.mg/article/527858)
 
 ## 張肇良,蔣絜安,鄭寶清,鄭文燦
 
@@ -343,6 +368,10 @@
 ## 李俊俋,葉宜津,蔡英文,邱志偉
 
 - [強調用盡一切方式防範！蔡嚴打假消息 有證據辦到底 - 中時電子報](https://www.chinatimes.com/newspapers/20181011000543-260118)
+
+## 李明哲,蘇貞昌,賴清德,馬英九
+
+- [孔令信觀點：蔡英文國慶講話，把治國當選戰-風傳媒](https://www.storm.mg/article/535586)
 
 ## 江義雄,翁重鈞,蔡文旭,黃敏惠
 
@@ -431,6 +460,14 @@
 ## 劉景滄,劉錦昌,洪宗熠,蕭如意,蕭淑芬,詹木根,陳素月,魏明谷
 
 - [市民時報新聞 第一屆社頭織襪產業園-廠商嘉年華會暨台灣手套博物館揭幕儀式](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25267)
+
+## 侯友宜,朱立倫,溫良恭,謝長廷,陳其邁,陳學聖,韓國瑜,馬英九,高思博,黃偉哲
+
+- [〈韓流來襲1〉韓國瑜肚爛戰法　民進黨膽顫心驚【壹特報】](https://www.nextmag.com.tw/realtimenews/news/449192)
+
+## 劉世芳,李昆澤,林岱樺,管碧玲,許智傑,賴瑞隆,趙天麟,邱志偉,邱議瑩,鍾孔炤,陳其邁,陳明文,韓國瑜
+
+- [〈韓流來襲2〉韓國瑜步步進逼　陳其邁反守為攻【壹特報】](https://www.nextmag.com.tw/realtimenews/news/449194)
 
 ## 張麗善,徐志榮,曾永權,曾銘宗,李彥秀,林德福,林明溱,王惠美,王育敏,盧秀燕,費鴻泰,賴士葆,郝龍斌,陳宜民,黃昭順
 
