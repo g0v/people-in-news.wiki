@@ -342,6 +342,7 @@
 - [ETtoday專題報導-全部-第1頁 | ETtoday新聞雲](https://www.ettoday.net/feature/index)
 - [蔡英文國慶演說「四個不會」  游梓翔：只剩三空 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011000015-260407)
 - [風評：「英系監委」看不懂釋憲文，「英系大法官」幫補課吧！-風傳媒](https://www.storm.mg/article/517751)
+- [國慶日昏倒上葉克膜搶救　駐多明尼加前大使湯繼仁已清醒 - 鏡週刊](https://www.mirrormedia.mg/story/20181011edi013/)
 - [出席「玉山論壇」蔡英文：台灣協助亞洲 亞洲協助台灣 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011002211-260407)
 - [看蔡英文國慶演說 黃智賢心寒：中華民國如「漢獻帝」 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011001479-260407)
 - [市民時報新聞 蔡英文總統花蓮行前往富興村鳳梨公園　親自採收品嚐鳳梨](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=26801)
@@ -506,6 +507,7 @@
 ## 顧立雄
 
 - [新台幣匯率 | 自由財經](http://ec.ltn.com.tw/keyword/38112)
+- [【台股大跳水】股災來了　政府出哪些招護盤 - 鏡週刊](https://www.mirrormedia.mg/story/20181011fin003/)
 - [台股創史上最大跌幅 財、金首長：沒有失序 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011002382-260410)
 - [台股創史上盤中最大跌點 顧立雄籲：庫藏股救股價 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011002330-260410)
 - [【創史上最大跌點】台股收盤爆跌660點　國安基金「備戰狀態」 -- 上報 / 焦點](https://www.upmedia.mg/news_info.php?SerialNo=49730)
@@ -863,6 +865,7 @@
 - [黨產會保庇？高雄雙雄到底誰該斷奶 | 台灣民眾電子報](http://www.allnews.tw/?p=37514&variant=zh-hant)
 - [政治斷奶、北漂影片延燒 韓國瑜：快成阿里巴巴與40大盜](http://gotv.ctitv.com.tw/2018/10/975940.htm)
 - [高雄》北漂影片延燒 韓國瑜：放馬過來！ - 中時電子報](https://www.chinatimes.com/realtimenews/20181011002158-260407)
+- [直播訪韓國瑜後臉書被停權　館長喊話：陳其邁也來嘛！ - 鏡週刊](https://www.mirrormedia.mg/story/20181011edi011/)
 - [館長聲稱被臉書停權7天  怒嗆：陳其邁可以來啊 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011000017-260407)
 - [高雄》綠營輪番修理 韓國瑜：快成阿里巴巴與40大盜 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011002073-260407)
 - [高雄》陳其邁婉謝館長邀約 「要比政策牛肉不是比肌肉」 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011002400-260407)
