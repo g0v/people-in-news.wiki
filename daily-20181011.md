@@ -88,6 +88,10 @@
 
 - [市民時報新聞 周錫瑋關心我們的家園！電量越來越吃重](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25188)
 
+## 孫明德
+
+- [NOWnews 今日新聞](https://www.nownews.com/)
+
 ## 張嘉郡
 
 - [企業捐贈交通車　力挺西螺文昌國小棒球隊　 | 台灣好新聞 TaiwanHot.net](https://www.taiwanhot.net/?p=640284)
@@ -299,6 +303,8 @@
 - [放言Fount Media ｜ 香港留學生的心聲：聽完蔡英文的國慶演說，其實我們也想要民主](https://www.fountmedia.io/article/1278)
 - [蔡英文新南向政策行不行？印度執政黨秘書長分析台商優勢 - 報導者 The Reporter](https://www.twreporter.org/a/new-southward-policy-india)
 - [國慶向北京喊話　小英：負責任大國，不該是衝突來源 | 台灣好新聞 TaiwanHot.net](https://www.taiwanhot.net/?p=640325)
+- [玉山論壇開幕　蔡英文：台灣協助亞洲，亞洲協助台灣 | 亞太聚焦 | NOWnews 今日新聞](https://www.nownews.com/news/20181011/3008830/)
+- [國慶文告／看小英雙十演說　黃智賢評：中華民國如漢獻帝 | 兩岸 | NOWnews 今日新聞](https://www.nownews.com/news/20181011/3008665/)
 - [國慶演說 總統:不升高對抗 不屈從退讓　面對變局因應關鍵 總統求穩.應變.進步 - 台視新聞](https://www.ttv.com.tw/news/view/10710100002600I/568)
 - [公視新聞網](https://news.pts.org.tw/article/409287)
 - [2018台灣共好 慶祝中華民國107年國慶 | Radio Taiwan International](http://dtenday.rti.org.tw/2018/)
@@ -389,6 +395,10 @@
 ## 陳明志
 
 - [滿頭鮮血逛大街 他因為這個原因自殘... - 中時電子報](https://www.chinatimes.com/realtimenews/20181011002462-260402)
+
+## 陳永昌
+
+- [金正恩於勞動黨建黨日錦繡山太陽宮謁靈 | 中央社 | NOWnews 今日新聞](https://www.nownews.com/news/20181011/3008737/)
 
 ## 陳瑞昌
 
@@ -487,6 +497,11 @@
 
 - [旺旺中時 新北市長最新民調！侯友宜贏蘇貞昌16.6％ - 中時電子報](https://www.chinatimes.com/newspapers/20181011000536-260102)
 - [新北》民調領先16.6％  侯友宜憂民眾以為「穩贏」就不投票 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011002339-260407)
+- [菊姐被點名選北市？侯友宜：菊姐看起來很忙 | 北北基 | NOWnews 今日新聞](https://www.nownews.com/news/20180518/2756881/)
+
+## 吳志揚,蔡英文
+
+- [國慶文告／司法院變駁回院？蔡英文國慶「忘記」提司改 | 政治 | NOWnews 今日新聞](https://www.nownews.com/news/20181011/3008806/)
 
 ## 吳政杰,吳明浩
 
@@ -525,6 +540,10 @@
 ## 姚文智,柯文哲
 
 - [柯爸媽助選嗡嗡嗡　與姚文智同場未碰頭　 | 即時新聞 | 新聞 | 壹電視 NextTV](http://www.nexttv.com.tw/news/realtime/politics/12168914/%E6%9F%AF%E7%88%B8%E5%AA%BD%E5%8A%A9%E9%81%B8%E5%97%A1%E5%97%A1%E5%97%A1%E3%80%80%E8%88%87%E5%A7%9A%E6%96%87%E6%99%BA%E5%90%8C%E5%A0%B4%E6%9C%AA%E7%A2%B0%E9%A0%AD)
+
+## 孫大千,韓國瑜
+
+- [韓國瑜氣勢強強滾　孫大千：年底高雄市長選舉深具意義 | 九合一選戰 | NOWnews 今日新聞](https://www.nownews.com/news/20181011/3008360/)
 
 ## 張榮志,潘孟安
 
@@ -644,7 +663,9 @@
 - [市民時報新聞 賴清德期勉生醫產業發展成為下一個兆元產業](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25427)
 - [賴揆指示施俊吉召集財金部會 穩定金融市場 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011002362-260407)
 - [【股民大失血】台股盤中跌逾600點　500多家跌停 -- 上報 / 焦點](https://www.upmedia.mg/news_info.php?SerialNo=49721)
+- [賴清德務實台獨論　蔡英文：非心存惡意 | 兩岸 | NOWnews 今日新聞](https://www.nownews.com/news/20180514/2753596/)
 - [總統府同意林全請辭 蔡英文介紹新閣揆賴清德 -- 前衛即時新聞 AGTV NEWS](http://www.liku.com.tw/list.php?id=6637)
+- [藍智庫民調：完全執政　逾五成民眾憂民進黨獨斷獨行 | 政治 | NOWnews 今日新聞](https://www.nownews.com/news/20171222/2667079/)
 
 ## 蔡英文,邱建富
 
@@ -739,6 +760,10 @@
 
 - [向工商界要錢 洪孟楷轟蔡政府：當自己山寨大王？ - 中時電子報](https://www.chinatimes.com/realtimenews/20181007001185-260407)
 
+## 吳敦義,徐佳青,蔡英文
+
+- [回擊吳敦義　民進黨：台灣經濟最糟年代　是吳當行政院長 | 九合一選戰 | NOWnews 今日新聞](https://www.nownews.com/news/20181011/3008881/)
+
 ## 吳敦義,蔡英文,馬英九
 
 - [陳建仁：尋求社會共識 逐步化解兩岸交流障礙](https://news.rti.org.tw/news/view/id/427888)
@@ -804,9 +829,17 @@
 
 - [巧！龍燕競總都節約　都選歇業餐廳改裝　 | 即時新聞 | 新聞 | 壹電視 NextTV](http://www.nexttv.com.tw/news/realtime/local/12168843/%E5%B7%A7%EF%BC%81%E9%BE%8D%E7%87%95%E7%AB%B6%E7%B8%BD%E9%83%BD%E7%AF%80%E7%B4%84%E3%80%80%E9%83%BD%E9%81%B8%E6%AD%87%E6%A5%AD%E9%A4%90%E5%BB%B3%E6%94%B9%E8%A3%9D)
 
+## 林俊憲,蔡英文,賴清德
+
+- [賴神內閣改組幅度過小？　林俊憲緩頰：首重穩定 | 政治 | NOWnews 今日新聞](https://www.nownews.com/news/20170906/2604444/)
+
 ## 林明裕,王惠美,魏明谷
 
 - [市民時報新聞 林明裕出席彰化縣各界慶祝107年青年節表揚大會](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25548)
+
+## 林濁水,蔡英文,馬英九
+
+- [國慶文告僅314字談經濟　唐德明：蔡政府真的關心經濟？ | 政治 | NOWnews 今日新聞](https://www.nownews.com/news/20181011/3008627/)
 
 ## 柯志恩,洪慈庸,鄭麗君
 
@@ -816,9 +849,17 @@
 
 - [《全台最速報》美股慘遭血洗 台股開盤暴跌500點 摜破萬點](http://gotv.ctitv.com.tw/2018/10/975951.htm)
 
+## 柯文哲,魏明谷,黃文玲
+
+- [影／彰化縣長候選人Google趨勢搜尋度　黃文玲高達66% | 中彰投 | NOWnews 今日新聞](https://www.nownews.com/news/20181011/3008292/)
+
 ## 楊美紅,蔡英文,鄭麗君
 
 - [書展掃書　蔡英文籲迎接轉型挑戰，勿自怨自艾 | 台灣英文新聞](https://www.taiwannews.com.tw/ch/news/3357945)
+
+## 涂醒哲,蔡英文,謝長廷
+
+- [日方盼溝通開放核災區食品？謝長廷：沒有壓力 | 政治 | NOWnews 今日新聞](https://www.nownews.com/news/20171102/2636490/)
 
 ## 涂醒哲,蔡英文,賴清德
 
@@ -1082,6 +1123,7 @@
 ## Kolas Yotaka,谷辣斯．尤達卡,顧立雄
 
 - [國安基金備戰 政院對重回萬點有信心](https://news.rti.org.tw/news/view/id/427894)
+- [〈台股摔破萬點〉國安基金護盤未知 金管會先祭兩招穩定 | 鉅亨網 | NOWnews 今日新聞](https://www.nownews.com/news/20181011/3008842/)
 
 ## 何博文,管碧玲,翁瑞珠,趙天麟,邱議瑩,陳其邁,黃秋
 
@@ -1123,6 +1165,10 @@
 
 - [促轉會新任主委 政院：不排除找人代理 - 火線話題](https://news.rti.org.tw/hotLine/view/id/307)
 
+## 侯友宜,姚文智,柯文哲,盧秀燕,蘇貞昌,陳其邁,韓國瑜,黃偉哲
+
+- [提社會住宅5訴求 住盟：6都市長選將4人不回應 | 中央社 | NOWnews 今日新聞](https://www.nownews.com/news/20181011/3008822/)
+
 ## 劉景滄,劉錦昌,洪宗熠,蕭如意,蕭淑芬,詹木根,陳素月,魏明谷
 
 - [市民時報新聞 第一屆社頭織襪產業園-廠商嘉年華會暨台灣手套博物館揭幕儀式](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25267)
@@ -1140,6 +1186,10 @@
 
 - [扁該回監》阿扁一家十大爭議！ 第一名讓人氣到發抖 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011000003-260402)
 - [扁該回監》阿扁一家十大爭議！ 第一名讓人氣到發抖 - 必PO TV](http://bepo.ctitv.com.tw/2018/10/463258/)
+
+## 吳敦義,宋瑋莉,張通榮,徐少萍,林右昌,林水木,林清良,鄭林清良,馬英九
+
+- [巷仔內》陳志仁／吳敦義「內定說」為基隆選情埋下未爆彈 | 九合一選戰 | NOWnews 今日新聞](https://www.nownews.com/news/20181011/3007966/)
 
 ## 唐鎮林,林滄喜,林滄敏,林維浩,賴岸璋,顧黃水花,魏明谷,黃秀芳,黃育寬
 
