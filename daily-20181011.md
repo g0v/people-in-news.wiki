@@ -332,6 +332,7 @@
 
 - [日報 - 中時電子報](https://www.chinatimes.com/newspapers/)
 - [10月11日三大報頭條 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011000940-260405)
+- [ETtoday政治新聞 | ETtoday新聞雲](https://www.ettoday.net/news/focus/%E6%94%BF%E6%B2%BB/)
 
 ## 呂秀蓮,蔡明憲,蔡英文
 
