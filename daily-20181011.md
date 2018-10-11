@@ -1,6 +1,7 @@
 ## Kolas Yotaka
 
 - [台股跌破萬點 政院：國安基金備戰 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011002091-260407)
+- [台股大跌國安基金暫不進場 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011004172-260407)
 
 ## Kolas Yotaka,侯友宜,陳其邁,韓國瑜
 
@@ -438,6 +439,7 @@
 ## 劉曾玉春,劉美華,曾玉春,楊麗環,陳華興,黃俊賢
 
 - [違紀輔選參選 桃園國民黨通過處分31人 | 2018九合一選舉](https://udn.com/vote2018/story/7324/3416421)
+- [桃園》國民黨桃市黨部議處31人 牛煦庭、謝美英在列 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011004238-260407)
 
 ## 劉櫂豪,彭明敏,蔡英文,謝聰敏,魏廷朝
 
@@ -454,6 +456,7 @@
 ## 劉良彬,林保光,林光榮,蘇明輝,許阿勇,趙一先
 
 - [貪污收賄 國民黨新竹縣6議員要坐牢](https://www.msn.com/zh-tw/news/national/%e8%b2%aa%e6%b1%a1%e6%94%b6%e8%b3%84-%e5%9c%8b%e6%b0%91%e9%bb%a8%e6%96%b0%e7%ab%b9%e7%b8%a36%e8%ad%b0%e5%93%a1%e8%a6%81%e5%9d%90%e7%89%a2/ar-BBOdX5q?li=BBqj0iS)
+- [判決定讞! 新竹縣6議員收賄全部要坐牢 最多13年 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011003246-260402)
 
 ## 劉陳昭玲,陳光,陳光復
 
@@ -692,6 +695,10 @@
 
 - [市民時報新聞 鄭文燦出席桃園市政府海岸管理處成立揭牌儀式](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25428)
 
+## 呂秀蓮
+
+- [中時社論：蔡總統「台灣共好」的盲點系列一》沒有中國 何來中華民國 - 中時電子報](https://opinion.chinatimes.com/20181010002650-262101)
+
 ## 呂秀蓮,姚文智,柯建銘,柯文哲,童仲彥,陳水扁,陳致中,韓國瑜
 
 - [扁該回監》阿扁一家十大爭議！ 第一名讓人氣到發抖 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011000003-260402)
@@ -833,6 +840,10 @@
 
 - [吳介民專文（下）：中國如何操控台灣？-風傳媒](https://www.storm.mg/article/527858)
 
+## 宋楚瑜,林國成,柯文哲
+
+- [台北市還清債務 柯文哲：看不順眼就自己去還錢 - 中時電子報](https://www.chinatimes.com/realtimenews/20181007001825-260407)
+
 ## 尤瑞春,曾煥彰,王惠美,賴清美,陳素月,魏明谷
 
 - [市民時報新聞 魏明谷主持彰化縣烏溪堤岸設施改善工程動土儀式](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=24995)
@@ -881,6 +892,7 @@
 ## 張天欽,蔡英文,黃煌雄
 
 - [自立晚報 - 「促轉停轉    東廠名不正言不順」](http://www.idn.com.tw/news/news_content.php?catid=1&catsid=2&catdid=0&artid=20181008abcd007)
+- [改革不走回頭路!？ 黃子哲一句話破蔡英文政治老梗 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011004373-260407)
 
 ## 張廖乃綸,朱立倫,楊正中,盧秀燕,黃馨,黃馨慧
 
@@ -1107,6 +1119,7 @@
 ## 李應元
 
 - [審興達電廠案 環委諷：不要變成觀塘案第二 - 中時電子報](https://www.chinatimes.com/realtimenews/20181009003343-260405)
+- [快評》環評制度該修了 - 中時電子報](https://opinion.chinatimes.com/print/20181011004450-262103)
 
 ## 李應元,楊麗環,蔡英文,賴清德,鄭文燦,陳學聖
 
@@ -1115,6 +1128,10 @@
 ## 李應元,蔡英文,黃煌雄
 
 - [自立晚報 - 詹順貴掛冠       一個個求去不利綠選情](http://www.idn.com.tw/news/news_content.php?catid=1&catsid=2&catdid=0&artid=20181008abcd001)
+
+## 李應元,賴清德
+
+- [黃暐瀚：失去民眾信任的政府 神仙難醫 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011004491-260407)
 
 ## 李應元,賴清德,陳志強
 
@@ -1353,6 +1370,10 @@
 
 - [一信相思情難了 白嘉莉送別摯愛黃雙安信公開 | 生活 | 新頭殼 Newtalk](https://newtalk.tw/news/view/2018-10-11/151297)
 
+## 林深,陳永昌
+
+- [白嘉莉盼再為夫讀詞 送別黃雙安信催淚 | 娛樂 | 中央社 CNA](http://www.cna.com.tw/news/amov/201810110222.aspx)
+
 ## 林滄敏,邱建富
 
 - [六川電梯工業公司認養彰化火車站跨站人行天橋電梯 -- 前衛即時新聞 AGTV NEWS](http://www.liku.com.tw/list.php?id=6821)
@@ -1374,6 +1395,7 @@
 - [金曲獎第29屆得獎名單陳奕迅徐佳瑩封歌王歌后 -- 前衛即時新聞 AGTV NEWS](http://www.liku.com.tw/list.php?id=6780)
 - [全臺主題樂園網 - 全臺樂園地圖](http://www.themepark.net.tw:80/Park)
 - [自立生活旅遊網](http://www.idn-news.com/currect/content.php?catdid=7&artid=20170223sean007)
+- [香港台灣月  張照堂歲月之旅攝影展揭序幕 | 兩岸 | 中央社 CNA](http://www.cna.com.tw/news/acn/201810110385.aspx)
 
 ## 林生,洪宗熠,魏明谷
 
@@ -1437,6 +1459,11 @@
 - [(影) 三槍射擊柯文哲金牌影片流傳  柯辦強烈譴責 | 政治 | 新頭殼 Newtalk](https://newtalk.tw/news/view/2018-10-11/151362)
 - [柯文哲的黑資料在中國手中？開講無疆界 - 讀者投書 新頭殼 Newtalk](https://newtalk.tw/citizen/view/55612)
 - [（影）政見未兌現「食言了」 台男槍擊柯文哲「金牌」競選小物 | 政治 | 新頭殼 Newtalk](https://newtalk.tw/news/view/2018-10-11/151368)
+- [清晨離台　葛特曼：若再受邀會毫不猶豫的回來 - 中時電子報](https://www.chinatimes.com/realtimenews/20181008001503-260402)
+
+## 柯文哲,王世堅,韓國瑜,馬英九
+
+- [台北》罵誰誰就紅 網友笑問王世堅是否有「扶龍命格」 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011003728-260407)
 
 ## 柯文哲,秦慧珠
 
@@ -1469,6 +1496,10 @@
 ## 柯文哲,陳景峻
 
 - [市民時報新聞 柯文哲市長出席台北燈節開幕儀式](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=24953)
+
+## 柯文哲,韓國瑜,馬英九,高嘉瑜
+
+- [高雄》臉書按讚人數少 韓國瑜網路聲量被指是「泡泡」 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011002972-260407)
 
 ## 柯文哲,魏明谷,黃文玲
 
@@ -1562,6 +1593,10 @@
 
 - [全國首創購買LED照明服務 亮10年、不花市庫半毛錢 - 熱門新訊 - 自由電子報](http://market.ltn.com.tw/article/4785)
 
+## 游吾和
+
+- [也是為民服務 議員躲樹林尿尿竟發現上吊白骨 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011004358-260402)
+
 ## 游盈隆,陳水扁,馬英九
 
 - [《金恆煒專欄》管爺事件，誰政治化誰不？-台灣e新聞](https://www.taiwanenews.com/doc/kim20180222.php)
@@ -1581,6 +1616,7 @@
 ## 王明
 
 - [自立生活旅遊網](http://www.idn-news.com/currect/content.php?catdid=3&artid=20140627sarlin001)
+- [《能源大小事 鳳馨幫你問明白》 電力與能源經濟 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011000090-260407)
 
 ## 王明,王明麗,蘇有仁
 
@@ -1620,6 +1656,7 @@
 
 - [陳其邁：只有知道高雄的痛　才能真正疼惜高雄 | 九合一選戰 | NOWnews 今日新聞](https://www.nownews.com/news/20181011/3009612/)
 - [高雄拚經濟 陳其邁打藝文牌 | 台灣民眾電子報](http://www.allnews.tw/?p=37661#print)
+- [陳其邁：只有知道高雄的痛 才能真正疼惜高雄 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011004299-260407)
 
 ## 管碧玲,許智傑,賴瑞隆,趙天麟,陳其邁,韓國瑜
 
@@ -1655,6 +1692,7 @@
 ## 翁章梁
 
 - [嘉義縣長候選人　分別推出觀光政策力推轉型 | 九合一選戰 | NOWnews 今日新聞](https://www.nownews.com/news/20181011/3009573/)
+- [嘉義縣長候選人翁章梁提出振興山海觀光政策-政治| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=1&id=130238)
 
 ## 翁章梁,蘇煥智,陳其邁,韓國瑜,高思博,黃偉哲
 
@@ -1667,6 +1705,7 @@
 ## 花村祥,賴清德,陳昭南
 
 - [農田水利會草案內容引爭議  陳昭南：這到底是誰出的餿主意？ | 政治 | 新頭殼 Newtalk](https://newtalk.tw/news/view/2018-10-11/151048)
+- [農田水利法修法有異見 10水利會共組顧問團陳情反對納編農委會](https://news.rti.org.tw/news/view/id/427967)
 
 ## 范綱祥,鄭文燦,陳美梅
 
@@ -1731,6 +1770,10 @@
 ## 蔡玉玲
 
 - [《金恆煒專欄》台大〉遴委會且遴委會≠台大-台灣e新聞](https://www.taiwanenews.com/doc/kim20180201.php)
+
+## 蔡秋蘭,蔡蘇秋金,謝財旺,陳朝來
+
+- [台南》這個市議員參選人競總成立很另類 要辦嘉年華會 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011004252-260407)
 
 ## 蔡育輝
 
@@ -1851,6 +1894,8 @@
 - [蔡總統：感謝聖克里斯多福在聯大為台仗義執言 | 政治 | 中央社 CNA](http://www.cna.com.tw/news/aipl/201810110201.aspx)
 - [國慶演說遭批「兩國論」 陸委會：我們的國號就是中華民國 | 政治 | 新頭殼 Newtalk](https://newtalk.tw/news/view/2018-10-11/151369)
 - [國慶演說僅341字 藍批蔡政府拚經濟喊假的 | 台灣民眾電子報](http://www.allnews.tw/?p=37650)
+- [中時社論：蔡總統「台灣共好」的盲點系列二》請蔡政府婉拒美在台海軍演 - 中時電子報](https://opinion.chinatimes.com/20181011003375-262101)
+- [股民、外資打臉 蔡政府國慶行情變國衰行情 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011004444-260407)
 
 ## 蔡英文,蕭美琴
 
@@ -1981,6 +2026,10 @@
 
 - [擔心選民認不清 民進黨許乃文掛聯合看板 - 中時電子報](https://www.chinatimes.com/realtimenews/20181010002410-260407)
 
+## 蘇貞昌,陳其邁,韓國瑜
+
+- [高雄》9萬網友看他洗頭！ 韓國瑜：禿頭也有尊嚴的 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011003164-260407)
+
 ## 許信良
 
 - [市民時報新聞 聲援103年度中山獎學金解凍](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25061)
@@ -2050,6 +2099,7 @@
 - [Search result for foreign teachers,... | Taiwan News](https://www.taiwannews.com.tw/en/search?keyword=foreign%20teachers&page=1)
 - [Taiwan to make English an official secon... | Taiwan News](https://www.taiwannews.com.tw/en/news/3515890)
 - [Search result for ESL, page 1 | Taiwan News](https://www.taiwannews.com.tw/en/search?keyword=ESL&page=1)
+- [李沃牆》投資人要繫好安全帶 - 中時電子報](https://opinion.chinatimes.com/20181011004512-262105)
 
 ## 賴清德,鄭文燦,馬英九
 
@@ -2236,6 +2286,10 @@
 
 - [滿頭鮮血逛大街 他因為這個原因自殘... - 中時電子報](https://www.chinatimes.com/print/realtimenews/20181011002462-260402)
 
+## 陳昭南
+
+- [中華經濟研究院新任董事長 曹添旺書生報國 為時不晚 - 中時電子報](https://www.chinatimes.com/newspapers/20181007000257-260202)
+
 ## 陳景峻
 
 - [北捷不打烊！白晝之夜齊聚中山北路　10月6日一起日夜顛倒 | 台灣英文新聞](https://www.taiwannews.com.tw/ch/news/3539625)
@@ -2251,6 +2305,10 @@
 ## 陳瑞昌
 
 - [桃園醫院早產兒慶生會 上百位家屬孩童共襄盛舉 | 生活新聞 | 生活 | 聯合新聞網](https://udn.com/news/story/7266/3415508?from=udn-relatednews_ch2)
+
+## 陳瑩
+
+- [法蘭克福書展 台灣第30度參展](https://news.rti.org.tw/news/view/id/427957)
 
 ## 陳生
 
