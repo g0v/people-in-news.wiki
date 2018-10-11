@@ -56,6 +56,10 @@
 
 - [六都市長候選人住宅政策大PK 雙北四人拿五星 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011002195-260407)
 
+## 丁守中,侯友宜,姚文智,盧秀燕,陳其邁,陳學聖,韓國瑜,高思博,黃偉哲
+
+- [公視新聞網](https://news.pts.org.tw/article/409340)
+
 ## 丁守中,侯友宜,孫大千,蘇貞昌
 
 - [酸丁侯唱Rap 孫大千嗆：蘇貞昌已被未來政壇淘汰出局 | 2018九合一選舉](https://udn.com/vote2018/story/10958/3414409)
@@ -83,6 +87,10 @@
 ## 丁守中,吳敦義,吳碧珠,朱立倫,柯文哲,江啟臣,洪秀柱,邱瓊玉,郁慕明,郝龍斌,郭昭巖,馬英九
 
 - [耽誤丁守中16年 馬英九笑稱：大家不要再耽誤他了 | 2018九合一選舉](https://udn.com/vote2018/story/10958/3414004)
+
+## 丁守中,吳敦義,姚文智,柯文哲,馬英九
+
+- [公視新聞網](https://news.pts.org.tw/article/409221)
 
 ## 丁守中,吳敦義,曾永權,柯文哲
 
@@ -1024,6 +1032,7 @@
 - [中影被認定為國民黨附隨組織　郭台強：藍綠政爭結果，將行政救濟-風傳媒](https://www.storm.mg/article/536603)
 - [銀行關切營運 黨產會促中影速提支出需求](https://news.rti.org.tw/news/view/id/427924#)
 - [法院裁定停止執行追徵 黨產會將提抗告](https://news.rti.org.tw/news/view/id/426935)
+- [公視新聞網](https://news.pts.org.tw/article/409381)
 
 ## 曾永權
 
@@ -1308,6 +1317,10 @@
 ## 林幼,林智堅
 
 - [竹市福林非營利幼兒園　營運滿月一起吃油飯 | 台灣好新聞 TaiwanHot.net](https://www.taiwanhot.net/?p=640149)
+
+## 林德福
+
+- [公視新聞網](https://news.pts.org.tw/article/408691)
 
 ## 林惠萍
 
@@ -1634,6 +1647,10 @@
 ## 王明,王明麗,蘇有仁
 
 - [任期3個月 「落選頭」王明麗將遞補就任新北市議員 | 2018九合一選舉](https://udn.com/vote2018/story/7323/3415557)
+
+## 王朝坤
+
+- [公視新聞網](https://news.pts.org.tw/article/409394)
 
 ## 王欣儀
 
@@ -2009,6 +2026,7 @@
 - [天災假立法 許銘春：現行要點已有拘束力](https://news.rti.org.tw/news/view/id/427886)
 - [商總提「颱風假補班」引譁然　勞動部：停班非放假，沒補班問題-風傳媒](https://www.storm.mg/article/536252)
 - [天災假入不入法 勞長：社會沒共識 | 中央社 | NOWnews 今日新聞](https://www.nownews.com/news/20181011/3008771/)
+- [公視新聞網](https://news.pts.org.tw/article/409397)
 
 ## 蔣萬安,賴清德,鄭文燦
 
@@ -2197,6 +2215,7 @@
 - [求職求才 | 指傳媒 Fingermedia](http://www.fingermedia.tw/?tag=%e6%b1%82%e8%81%b7%e6%b1%82%e6%89%8d)
 - [教育 | 指傳媒 Fingermedia](http://www.fingermedia.tw/?tag=%e6%95%99%e8%82%b2)
 - [桃園年底公告社會住宅出租辦法  2019年2月受理申請 | 台灣英文新聞](https://www.taiwannews.com.tw/ch/news/3550100#login)
+- [公視新聞網](https://news.pts.org.tw/article/409383)
 
 ## 鄭文燦,鄭運鵬
 
