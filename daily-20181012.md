@@ -211,6 +211,10 @@
 
 - [市民時報新聞 蔡英文總統訪視安捷飛航訓練中心](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=39148)
 
+## 劉玉秋
+
+- [為選戰加溫 民進黨規劃各縣市大型造勢](https://news.rti.org.tw/news/view/id/427937)
+
 ## 卓伯源,吳敦義,姚嘉文,張東正,李俊俋,李智,林滄敏,江昭儀,洪宗熠,王惠美,王金平,白鴻森,翁金珠,蔡英文,蕭景田,謝典霖,謝章捷,賴清德,鄭汝芬,阮剛猛,陳朝容,陳杰,陳素月,魏明谷,黃秀芳
 
 - [嚴防彰化縣再度「綠化」　泛藍空前團結喊贏魏明谷10萬票 -- 上報 / 調查](https://www.upmedia.mg/news_info.php?SerialNo=49578)
@@ -258,6 +262,7 @@
 ## 吳敦義,蔡英文,馬英九
 
 - [兩岸 | NOWnews 今日新聞](https://www.nownews.com/cat/chinaindex/)
+- [陳建仁：尋求社會共識 逐步化解兩岸交流障礙](https://news.rti.org.tw/news/view/id/427888)
 
 ## 吳清,吳清基,馬英九
 
@@ -314,6 +319,10 @@
 ## 周五六,陳春生
 
 - [秋風起，臺灣鯖魚「尚青」，為何市場充斥挪威鯖魚？](https://news.rti.org.tw/news/view/id/427934)
+
+## 周奕成
+
+- [基隆古厝藝文趣 | PeoPo 公民新聞](https://www.peopo.org/news/364979)
 
 ## 周錫瑋,朱立倫
 
@@ -383,6 +392,10 @@
 ## 張天欽,曾銘宗,林為洲,賴清德
 
 - [賴清德 為東廠事件向台灣人民道歉 | 台灣民眾電子報](http://www.allnews.tw/?p=36468)
+
+## 張天欽,蔡英文,黃煌雄
+
+- [改革不走回頭路!？ 黃子哲一句話破蔡英文政治老梗 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011004373-260407)
 
 ## 張天欽,陳其邁,韓國瑜
 
@@ -484,6 +497,7 @@
 ## 李應元,賴清德
 
 - [深澳電廠從「非要不可」到「有條件不建」　政府決策要如此不誠實嗎-風傳媒](https://www.storm.mg/article/536894)
+- [黃暐瀚：失去民眾信任的政府 神仙難醫 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011004491-260407)
 
 ## 李政憲,林錫山
 
@@ -492,6 +506,7 @@
 ## 李敖
 
 - [新潮文庫為台灣打開面向世界的窗！創辦人張清吉為了文化奮鬥一生-風傳媒](https://www.storm.mg/lifestyle/536416)
+- [udn 讀書吧 ∣ 電子書、雜誌、報紙、小說立即看](http://reading.udn.com/v2/bookMain.do)
 - [udn 讀書吧 ∣ 電子書、雜誌、報紙、小說立即看](http://reading.udn.com/v2/bookMain.do)
 
 ## 李永福,賴岸璋,魏明谷
@@ -513,6 +528,10 @@
 ## 李錫錕
 
 - [「Power錕」關站內幕？ 前粉專小編爆：李錫錕拖欠薪水 - 政治 - 自由時報電子報](http://news.ltn.com.tw/news/politics/breakingnews/2482105)
+
+## 李雲強,林俐玲,鄭文燦,陳志謀
+
+- [讓坪頂地區更方便　桃市辦A8長庚醫院周邊交通改善說明會 | 台灣好新聞 TaiwanHot.net](https://www.taiwanhot.net/?p=640874)
 
 ## 李鴻章
 
@@ -567,6 +586,10 @@
 
 - [新竹美展得獎作品展 登場 | 台灣民眾電子報](http://www.allnews.tw/?p=37646)
 
+## 林正雄
+
+- [師生一同拼觀光，導覽瑞芳老街 | PeoPo 公民新聞](https://www.peopo.org/news/315903)
+
 ## 林永福
 
 - [嘉縣》嘉106鄉道改善工程 芒果樹何去何從惹議 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011005041-260405)
@@ -589,6 +612,7 @@
 - [聲林之王 - 中天電視](http://www.ctitv.com.tw/channel36/jungle-voice)
 - [香港台灣月  張照堂歲月之旅攝影展揭序幕 | 兩岸 | 中央社 CNA](http://www.cna.com.tw/news/acn/201810110385.aspx)
 - [探索臺灣 > 自然環境 >  交通部觀光局](https://www.taiwan.net.tw/m1.aspx?sNo=0001006)
+- [香港台灣月 張照堂歲月之旅攝影展揭序幕](https://news.rti.org.tw/news/view/id/427970)
 
 ## 林益世,馬英九
 
@@ -751,6 +775,10 @@
 - [玉東卡本特，華山圓滿落幕 | PeoPo 公民新聞](https://www.peopo.org/news/372617)
 - [有「木」共睹，花蓮玉東國中畢展 7/8 華山義賣中 | PeoPo 公民新聞](https://www.peopo.org/news/372501)
 
+## 蔡淑惠,陳淑惠
+
+- [猴硐社區精采展現社區凝聚力 | PeoPo 公民新聞](https://www.peopo.org/news/100450)
+
 ## 蔡英文
 
 - [前南非總統戴克拉克：領導人要有願景並說服選民支持-風傳媒](https://www.storm.mg/article/536316)
@@ -815,6 +843,20 @@
 - [探索臺灣 > 臺灣概況 >  交通部觀光局](https://www.taiwan.net.tw/m1.aspx?sNo=0001004)
 - [投書：蔡英文的善意一如初衷　但中共呢 -- 上報 / 評論](https://www.upmedia.mg/news_info.php?SerialNo=49759)
 - [ETtoday專題報導-全部-第1頁 | ETtoday新聞雲](https://www.ettoday.net/feature/index)
+- [政治 | NOWnews 今日新聞](https://www.nownews.com/cat/politics/)
+- [中時社論：蔡總統「台灣共好」的盲點系列二》請蔡政府婉拒美在台海軍演 - 中時電子報](https://opinion.chinatimes.com/20181011003375-262101)
+- [陳副總統出訪梵蒂岡 盼兩岸永續和平 | 政治 | 重點新聞 | 中央社 CNA](http://www.cna.com.tw/news/firstnews/201810125001.aspx)
+- [Taiwan President calls for cooperation with S... | Taiwan News](https://www.taiwannews.com.tw/en/news/3549816)
+- [Taiwan President discusses transitional justi... | Taiwan News](https://www.taiwannews.com.tw/en/news/3549285)
+- [Taiwan chooses big democracies over old partn... | Taiwan News](https://www.taiwannews.com.tw/en/news/3549248)
+- [啟程訪梵 副總統：將邀教宗訪台 深化邦誼](https://news.rti.org.tw/news/view/id/427982)
+- [100 million計畫到台灣 沙提雅提明與學子座談](https://news.rti.org.tw/news/view/id/427955)
+- [「中華民國台灣」邱垂正：是現狀也是團結底線](https://news.rti.org.tw/news/view/id/427945)
+- [接見克國總督 總統：開創商機加深台克邦誼](https://news.rti.org.tw/news/view/id/427904)
+- [總統：台美是最堅實盟友 也是最可靠貿易夥伴](https://news.rti.org.tw/news/view/id/427781)
+- [國宴宴請聖露西亞總理查士納 總統盼擴大合作](https://news.rti.org.tw/news/view/id/427653)
+- [聖露西亞總理查士納：面臨壓力 仍堅持台露邦誼](https://news.rti.org.tw/news/view/id/427651)
+- [總統國慶談話 學者：以民主戰略地位抗中](https://news.rti.org.tw/news/view/id/427916)
 
 ## 蔡英文,蘇嘉全
 
@@ -958,6 +1000,14 @@
 
 - [Taiwan Plus 東京文青市集　單日人潮破萬 | 台灣英文新聞](https://www.taiwannews.com.tw/ch/news/3537014)
 
+## 陳志銘
+
+- [Taiwanese beef noodle shop in a pickle over&n... | Taiwan News](https://www.taiwannews.com.tw/en/news/3550043)
+
+## 陳忠
+
+- [Taiwan donates another $500,000 for&nbsp... | Taiwan News](https://www.taiwannews.com.tw/en/news/3550160)
+
 ## 陳怡潔
 
 - [市民時報新聞 國慶光雕展演　凝聚台灣各地特色 分享台灣運動員在亞運的精彩表現](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=39443)
@@ -986,6 +1036,10 @@
 
 - [國立台北大學與中嘉集團合作「 不老時光機」首映建立青銀交流 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011004780-260405)
 
+## 陳聰明
+
+- [苗栗最大入口網站-TNN數位苗栗-苗栗旅遊 苗栗旅遊網](http://ml.tnn.tw/)
+
 ## 陳雙,陳雙全
 
 - [澎湖縣 | 指傳媒 Fingermedia](http://www.fingermedia.tw/?cat=6238)
@@ -993,6 +1047,7 @@
 ## 韓國瑜
 
 - [新新聞-專欄評論](https://www.new7.com.tw/talk/)
+- [「幫我回家」取材6影片！　綠轟韓國瑜切割 | 即時新聞 | 新聞 | 壹電視 NextTV](http://www.nexttv.com.tw/news/realtime/politics/12169022/%E3%80%8C%E5%B9%AB%E6%88%91%E5%9B%9E%E5%AE%B6%E3%80%8D%E5%8F%96%E6%9D%906%E5%BD%B1%E7%89%87%EF%BC%81%E3%80%80%E7%B6%A0%E8%BD%9F%E9%9F%93%E5%9C%8B%E7%91%9C%E5%88%87%E5%89%B2)
 
 ## 顏曉菁
 
@@ -1047,6 +1102,10 @@
 ## 黃文玲
 
 - [黃文玲送慈善月餅踢館不二家 代購民眾吃完繼續排 -- 前衛即時新聞 AGTV NEWS](http://www.liku.com.tw/list.php?id=6822)
+
+## 黃明正
+
+- [柿餅季揚帆，客家美食上菜 | PeoPo 公民新聞](https://www.peopo.org/news/218387)
 
 ## 黃柏霖
 
