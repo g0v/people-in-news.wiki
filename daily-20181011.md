@@ -7,6 +7,7 @@
 - [市民時報新聞 孫中山逝世93周年 中華公所緬懷](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25359)
 - [屏東》崇大社區舉行國慶升旗 林恊松：國旗飄揚好激動](http://gotv.ctitv.com.tw/2018/10/975794.htm)
 - [她的競選服務處布置超詭異 網嚇：進去要先鞠躬 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011000010-260405)
+- [▇  逸氣風發 程逸仁 ▇ 陶藝家之五 | PeoPo 公民新聞](https://www.peopo.org/news/380093)
 - [兩廳院售票](https://www.artsticket.com.tw/CKSCC2005/Product/Product00/ProductsDetailsPage.aspx?ProductID=hsobWfDDQ3RdB8Z4NqQtHw)
 
 ## 陳盛
@@ -24,6 +25,7 @@
 ## 劉政鴻
 
 - [「數位山城 行動學習」升學王數位教學系統捐贈記者會-學習| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=9&id=45569)
+- [在山上一個意外 可能讓你傾家蕩產！這樣的登山環境像話嗎？ | PeoPo 公民新聞](https://www.peopo.org/news/380431)
 
 ## 吳宏謀
 
@@ -69,6 +71,7 @@
 ## 林佳龍
 
 - [市民時報新聞 康寧友達攜手合作建置太陽能板，響應綠能發電](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25194)
+- [陪老人甩寂寞 打開神秘盒子… 把90歲嬤變大明星 | 互動享生活 | 多媒體看時事 | 時事話題](https://theme.udn.com/theme/story/6774/3375150)
 
 ## 林信義
 
@@ -83,6 +86,10 @@
 - [市民時報新聞 新竹市府幸福街角廣場4月底登場](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25466)
 - [市民時報新聞 頭前溪河濱公園新設棒球場 新竹左岸運動休憩功能再提升](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25140)
 - [天天吃好料》新竹艷麗Pondok  南洋異國美食娘惹糕 - 生活 - 自由時報電子報](http://news.ltn.com.tw/news/life/breakingnews/2572312)
+
+## 林聰賢
+
+- [如果廚餘不餵豬 我家廚餘怎麼辦？ | 互動享生活 | 多媒體看時事 | 時事話題](https://theme.udn.com/theme/story/6774/3399028)
 
 ## 柯文哲
 
@@ -129,6 +136,7 @@
 - [市民時報新聞 蔡英文總統出席「國際大屠殺紀念日」活動](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=24967)
 - [新聞透視－從尋求對話 走向聯合國際制陸 - 中時電子報](https://www.chinatimes.com/newspapers/20181011000551-260118)
 - [市民時報新聞 陳建仁副總統出席「2018台灣資安大會」](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25388)
+- [翻轉地方學習 社大歡慶20歲  | PeoPo 公民新聞](https://www.peopo.org/news/379723)
 - [市民時報新聞 AIoT時代來臨　蔡英文總統：台灣絕不落後](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25779)
 - [市民時報新聞 蔡英文總統出席「台北市美國商會2018謝年飯」](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25613)
 - [ETtoday專題報導-全部-第1頁 | ETtoday新聞雲](https://www.ettoday.net/feature/index)
@@ -191,9 +199,17 @@
 
 - [新住民的辛酸苦境心聲  台中陳習珍幫她們來發聲-政治| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=1&id=125452)
 
+## 陳超明
+
+- [白沙屯媽「顯靈」！ 「狂撞」電桿示警...要台電聽令！ | 互動享生活 | 多媒體看時事 | 時事話題](https://theme.udn.com/theme/story/6774/3393253)
+
 ## 韓國瑜
 
 - [汪志雄觀點：高雄市狂打省籍牌，民進黨為何如此不堪？-風傳媒](https://www.storm.mg/article/533427)
+
+## 顧立雄
+
+- [有錢人6個偏差行為 省了4.6萬管理費 卻花了30萬手續費 | 互動看政經 | 多媒體看時事 | 時事話題](https://theme.udn.com/theme/story/6773/3413368)
 
 ## 饒慶鈴
 
@@ -202,6 +218,10 @@
 ## 馬英九
 
 - [市民時報新聞 前總統馬英九前往花蓮促進花蓮觀光發展](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25115)
+
+## 高育仁
+
+- [沈君山的浪漫 與紀政希臘曬恩愛、病房高掛林志玲... | 互動享生活 | 多媒體看時事 | 時事話題](https://theme.udn.com/theme/story/6774/3364425)
 
 ## 黃偉哲
 
@@ -262,6 +282,10 @@
 
 - [市民時報新聞 淡海輕軌吸引年輕家庭入住新市鎮 朱立倫啟動設校計畫](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=26738)
 
+## 朱立倫,萬美玲
+
+- [網友暴動喊正！選舉撞臉 天母林志玲、桃園王祖賢都來了 | 互動看政經 | 多媒體看時事 | 時事話題](https://theme.udn.com/theme/story/6773/3414852)
+
 ## 朱立倫,蔡英文
 
 - [市民時報新聞 蔡英文總統：到花蓮走走看看  讓花蓮可以越來越好](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=26765)
@@ -273,6 +297,10 @@
 ## 林政則,馬英九
 
 - [桃園縣德林詩學研究會黃周戊先生榮膺103年臺灣省績優詩社表揚-社會| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=2&id=88579)
+
+## 林昶佐,柯文哲
+
+- [沃草國會無雙 | 沃草國會無雙](https://musou.tw/)
 
 ## 柯文哲,蘇煥智
 
@@ -320,6 +348,10 @@
 
 - [市民時報新聞 金鐘影帝莊凱勛擔任「2018彰化獨立電影節」影展大使](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25465)
 
+## 仉桂美,高金素梅
+
+- [監院通過年改釋憲 「大法官早就想好駁回理由」？ | 互動看政經 | 多媒體看時事 | 時事話題](https://theme.udn.com/theme/story/6773/3413426)
+
 ## 夷將．拔路兒,蔡英文
 
 - [市民時報新聞 亞泥議題協商會議說明](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25647)
@@ -349,6 +381,10 @@
 ## 施月英,洪宗熠,陳曼麗
 
 - [市民時報新聞 彰化海岸濕地認列國家重要濕地說明會](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25645)
+
+## 朱立倫,李慶元,柯文哲
+
+- [包出遊、包假牙不夠看！這裡敬老金都包到9千了 | 互動看政經 | 多媒體看時事 | 時事話題](https://theme.udn.com/theme/story/6773/3406267)
 
 ## 李進勇,蔡英文,賴清德
 
@@ -491,6 +527,10 @@
 
 - [市民時報新聞 魏明谷主持彰化縣烏溪堤岸設施改善工程動土儀式](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=24995)
 
+## 蔡英文,蘇嘉全,邱太三,陳水扁,陳致中,馬英九
+
+- [綠色執政，保證國慶不給來？ 看扁絕地大反擊… | 互動看政經 | 多媒體看時事 | 時事話題](https://theme.udn.com/theme/story/6773/3415103)
+
 ## 侯友宜,吳敦義,徐欣瑩,朱立倫,林為洲,盧秀燕,韓國瑜
 
 - [民調報喜 選情樂觀看待！新聞透視－新北若勝 2020國民黨有望重返執政 - 中時電子報](https://www.chinatimes.com/newspapers/20181011000560-260118)
@@ -498,6 +538,14 @@
 ## 吳志揚,徐佳青,林政則,許明財,謝文進,鄭文燦,陳學聖
 
 - [國旗屋升旗 吳志揚鄭文燦較勁 - 中時電子報](https://www.chinatimes.com/newspapers/20181011000624-260107)
+
+## 吳敦義,吳祥輝,宋楚瑜,李應元,柯文哲,賴清德,陳春生
+
+- [選前講不清的謠言攻擊 吳敦義、宋楚瑜當年都中招落馬 | 互動看政經 | 多媒體看時事 | 時事話題](https://theme.udn.com/theme/story/6773/3402236)
+
+## 張麗善,李進勇,林光榮,蔡英文,趙天麟,陳其邁,韓國瑜
+
+- [韓國瑜拚逆襲 陳其邁要固樁 全指望「北漂」？ | 互動看政經 | 多媒體看時事 | 時事話題](https://theme.udn.com/theme/story/6773/3411461)
 
 ## 林政賢,萬美玲,邱素芬,鄭文燦,陳美梅,黃婉如,黃景熙
 
@@ -518,5 +566,9 @@
 ## 張麗善,徐志榮,曾永權,曾銘宗,李彥秀,林德福,林明溱,王惠美,王育敏,盧秀燕,費鴻泰,賴士葆,郝龍斌,陳宜民,黃昭順
 
 - [市民時報新聞 捍衛國人健康  國民黨啟動反核食及反空汙公投連署](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25060)
+
+## 吳育昇,周五六,張俊雄,戴振耀,朱高正,李慶安,李慶華,李文忠,林明義,林為洲,林豐喜,王定宇,王幸男,盧修一,羅明才,羅福助,蔡豪,蘇煥智,許淑華,邱議瑩,郁慕明,郭玟成,陳宜民,陳水扁,陳致中,韓國瑜,黃偉哲
+
+- [一個人的武林？政壇最強打手 一巴掌讓阿扁住院3天 | 互動看政經 | 多媒體看時事 | 時事話題](https://theme.udn.com/theme/story/6773/3400109)
 
 
