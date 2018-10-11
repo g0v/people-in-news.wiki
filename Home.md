@@ -43,6 +43,10 @@
 - [「這位」候選人的競選服務處布置超詭異！網友驚：像靈堂 | 奇人異事 | NOWnews 今日新聞](https://www.nownews.com/news/20181011/3008394/)
 - [兩廳院售票](https://www.artsticket.com.tw/CKSCC2005/Product/Product00/ProductsDetailsPage.aspx?ProductID=hsobWfDDQ3RdB8Z4NqQtHw)
 
+## 陳坤
+
+- [慢飛兒童破蛹而出 蛻變人生新風景 | PeoPo 公民新聞](https://www.peopo.org/news/372019)
+
 ## 陳生
 
 - [王俸鋼／嚴刑峻罰，能解決動物虐待問題？ - 報導者 The Reporter](https://www.twreporter.org/a/opinion-animal-cruelty)
@@ -533,6 +537,10 @@
 
 - [沈君山的浪漫 與紀政希臘曬恩愛、病房高掛林志玲... | 互動享生活 | 多媒體看時事 | 時事話題](https://theme.udn.com/theme/story/6774/3364425)
 
+## 魏明谷
+
+- [彰化縣歷史建築風華再現 員林游氏宗祠安座大典 | PeoPo 公民新聞](https://www.peopo.org/news/380727)
+
 ## 黃偉哲
 
 - [市民時報新聞 民進黨台南市長初選民調 黃偉哲勝出](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25232)
@@ -835,6 +843,10 @@
 ## 謝典霖,魏明谷
 
 - [議長盃軟式網球錦標賽 網球之夜迎賓拉開序幕 -- 前衛即時新聞 AGTV NEWS](http://www.liku.com.tw/list.php?id=5496)
+
+## 賴燕雪,陳翰立
+
+- [賴燕雪議員焦慮公托政策與育兒津貼的不落實-政治| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=1&id=130236)
 
 ## 邱奕勝,鄭文燦
 
@@ -1286,6 +1298,10 @@
 ## 姚文智,柯文哲,蔡英文,蘇貞昌,陳建銘
 
 - [放言Fount Media ｜ 小野老師辭職是他個人的堅持 柯文哲拿來借題發揮真的很low](https://www.fountmedia.io/article/1126)
+
+## 廖秋蓉,徐忠徹,李進勇,林文彬,鄭玲惠
+
+- [雲縣府用心照顧您 長照2.0成果亮眼-政治| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=1&id=130235)
 
 ## 張天欽,蔡英文,賴清德,高思博,黃偉哲
 
