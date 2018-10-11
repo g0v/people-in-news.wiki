@@ -2,6 +2,10 @@
 
 - [楊梅懷舊金曲音樂會　邀金曲歌王重陽獻唱 | 台灣好新聞 TaiwanHot.net](https://www.taiwanhot.net/?p=638558)
 
+## 史強
+
+- [幸福、富裕、健康及深厚文化底蘊..信義鄉公所全球資訊網](http://www.shini.gov.tw/)
+
 ## 吳清
 
 - [闊別35年後重溫舊誼　新埔校友見證母校巨大進步-生活| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=5&id=130224)
@@ -282,6 +286,7 @@
 - [日媒問是否選總統 柯文哲：還沒計畫](https://news.rti.org.tw/news/view/id/427889)
 - [市民時報新聞 邱文祥副市長新書發表會](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25132)
 - [搜尋 施家恩 的結果，第1頁 | 台灣英文新聞](https://www.taiwannews.com.tw/ch/search?keyword=%E6%96%BD%E5%AE%B6%E6%81%A9&page=1)
+- [【逆境． 溺境．求生】 | PeoPo 公民新聞](https://www.peopo.org/news/366699)
 - [市民時報新聞 柯文哲出席南港小彎基地公宅開工儀式](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25239)
 - [大巨蛋易主求解套 柯「須合法安全」 - 中時電子報](https://www.chinatimes.com/newspapers/20181011000580-260114)
 - [《金恆煒專欄》從郭文貴爆料看柯文哲的補漏 -台灣e新聞](https://www.taiwanenews.com/doc/kim20180830.php)
@@ -291,6 +296,7 @@
 - [市民時報新聞 台北市「週五綠色運輸日」由台北推廣至全國](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25054)
 - [親愛的柯文哲，您看見性少數女孩了嗎？  –  新公民議會](http://newcongress.tw?p=14541)
 - [柯黑醒醒腦 — 有中立的政論節目嗎？  –  新公民議會](http://newcongress.tw/?p=13541)
+- [【愛的剪刀手．剪掉冷漠．留住愛】 | PeoPo 公民新聞](https://www.peopo.org/news/366165)
 - [金恒煒](http://wenichin.blogspot.com/)
 - [婉拒參加雙北市長青年論壇　柯文哲：辯論的事等請假再來想-風傳媒](https://www.storm.mg/article/536366)
 - [興隆公宅住戶嗆北市府開芭樂票 柯P：還要時間整合 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011001769-260405)
@@ -630,6 +636,10 @@
 - [高市議員揭韓國瑜影片抄襲泰國對照版 - 政治 - 自由時報電子報](http://news.ltn.com.tw/news/politics/breakingnews/2577396)
 - [影》高市街頭千面國旗飛揚 民眾高呼：韓國瑜凍蒜！ - 中時電子報](https://www.chinatimes.com/realtimenews/20181011001321-260407)
 - [網友自製競選影片爆抄襲　韓國瑜：別在技術性問題做文章 -- 上報 / 焦點](https://www.upmedia.mg/news_info.php?SerialNo=49716)
+
+## 顏清標
+
+- [青島市媽祖文化聯誼會受邀參加臺灣媽祖聯誼會年會 -- 前衛即時新聞 AGTV NEWS](http://www.liku.com.tw/list.php?id=6777)
 
 ## 顧立雄
 
