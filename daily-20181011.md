@@ -102,6 +102,10 @@
 
 - [《金恆煒專欄》姚文智危機就是蔡英文危機 -台灣e新聞](https://www.taiwanenews.com/doc/kim20180802.php)
 
+## 丁守中,姚文智,李慶鋒,柯文哲,阮昭雄
+
+- [姚文智籲丁守中  一起要求柯文哲出來辯論 | 地方 | 中央社 CNA](http://www.cna.com.tw/news/aloc/201810110115.aspx)
+
 ## 丁守中,姚文智,李錫錕,柯文哲
 
 - [首都選戰辯論嗎？柯Ｐ鬆口：該辯還是辯 請假後再處理 | 2018九合一選舉](https://udn.com/vote2018/story/10958/3415476)
@@ -121,6 +125,7 @@
 - [遭兩黨封殺？柯P：有人寄帖子來邀請卻要我不要去 | 2018九合一選舉](https://udn.com/vote2018/story/10958/3415546)
 - [藍黨部主委震怒「邀柯同台黨紀處分」秦慧珠：不邀了 | 2018九合一選舉](https://udn.com/vote2018/story/7323/3414571)
 - [藍議員邀柯文哲出席活動 姚文智：丁丁加油 | 2018九合一選舉](https://udn.com/vote2018/story/7323/3413756)
+- [丁守中：柯文哲可在參加辯論時公布競選經費 | 地方 | 中央社 CNA](http://www.cna.com.tw/news/aloc/201810110217.aspx)
 
 ## 丁守中,姚文智,柯文哲,蔡正元,賴清德,高嘉瑜
 
@@ -191,6 +196,10 @@
 
 - [市議員何敏誠出新書 分享台中政壇過去數十年秘辛 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011002083-260405)
 
+## 何欣純,侯友宜,盧秀燕,許崑源,陳其邁,韓國瑜,馬英九
+
+- [放言Fount Media ｜ 嗑了偽造迷幻藥抄到「食髓知味」國民黨無下限　選民還要寬容多久？](https://www.fountmedia.io/article/1291)
+
 ## 何欣純,吳宗憲,陳其邁,韓國瑜,馬英九
 
 - [NOW晚報／台股創史上最大跌點　國安基金暫不進場 | 財經 | NOWnews 今日新聞](https://www.nownews.com/news/20181011/3009724/)
@@ -202,6 +211,7 @@
 ## 何欣純,韓國瑜
 
 - [高雄》綠委指《韓國瑜 幫我回家》剽竊創作 原創者：準備提告 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011002164-260407)
+- [網友自製韓國瑜影片 原創者控抄襲 | 地方 | 中央社 CNA](http://www.cna.com.tw/news/aloc/201810110214.aspx)
 
 ## 何欣純,韓國瑜,馬英九
 
@@ -234,6 +244,7 @@
 ## 侯友宜
 
 - [政見會比拚　侯友宜：打造十三層遺址成新北「龐貝古城」 | 北北基 | NOWnews 今日新聞](https://www.nownews.com/news/20180330/2727311/)
+- [台灣國辦公室踢館  侯友宜總部：搞錯地方 | 地方 | 中央社 CNA](http://www.cna.com.tw/news/aloc/201810110330.aspx)
 
 ## 侯友宜,劉哲彰,曾銘宗,江啟臣,洪秀柱,羅明才,陳儀君
 
@@ -366,6 +377,10 @@
 ## 劉世芳,吳敦義,康裕成,朱立倫,李進勇,柯文哲,江啟臣,蘇南成,賴清德,陳學聖
 
 - [「建設」 - 相關新聞 - 自由時報電子報](http://news.ltn.com.tw/topic/%E5%BB%BA%E8%A8%AD)
+
+## 劉世芳,張顯耀,謝長廷,賴瑞隆,陳其邁
+
+- [放言Fount Media ｜ 《放眼看選舉》劉世芳任總召集人 花媽團隊力挺陳其邁！派系大和解？賴瑞隆：「平常心看待！」](https://www.fountmedia.io/article/1231)
 
 ## 劉世芳,李昆澤,林岱樺,管碧玲,許智傑,賴瑞隆,趙天麟,邱志偉,邱議瑩,鍾孔炤,陳其邁,陳明文,韓國瑜
 
@@ -724,6 +739,7 @@
 - [姚文智掃街拜票 和柯爸媽差點同台 | 2018九合一選舉](https://udn.com/vote2018/story/10958/3414966)
 - [姚文智推公辦都更 以公益容積增加社福空間 | 2018九合一選舉](https://udn.com/vote2018/story/10958/3416342)
 - [選前傳出遠雄密售大巨蛋 姚文智：現應進入看守時刻 | 2018九合一選舉](https://udn.com/vote2018/story/7323/3413852)
+- [姚文智推公辦都更 以公益容積增加社福空間 | 地方 | 中央社 CNA](http://www.cna.com.tw/news/aloc/201810110264.aspx)
 
 ## 姚文智,柯文哲,秦慧珠
 
@@ -1419,6 +1435,10 @@
 
 - [鄒承恩首次當爸 與歐陽娣娣演父女 他笑說：很新鮮 -- 前衛即時新聞 AGTV NEWS](http://www.liku.com.tw/list.php?id=5621)
 
+## 江啟臣,蔡英文
+
+- [北京批評總統國慶談話  陸委會：未能反躬自省 | 兩岸 | 中央社 CNA](http://www.cna.com.tw/news/acn/201810110312.aspx)
+
 ## 江義雄,翁重鈞,蔡文旭,黃敏惠
 
 - [「嘉義‧故宮零距離」特展熱鬧揭幕　-活動| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=7&id=21281)
@@ -1505,6 +1525,10 @@
 
 - [陳其邁：只有知道高雄的痛　才能真正疼惜高雄 | 九合一選戰 | NOWnews 今日新聞](https://www.nownews.com/news/20181011/3009612/)
 
+## 管碧玲,許智傑,賴瑞隆,趙天麟,陳其邁,韓國瑜
+
+- [衛武營加流音中心 陳其邁：可創300億產值 | 地方 | 中央社 CNA](http://www.cna.com.tw/news/aloc/201810110229.aspx)
+
 ## 管碧玲,許智傑,賴瑞隆,陳其邁,陳水扁
 
 - [衛武營國家藝術中心13日啟用　陳其邁：過去遭延宕，民進黨執政才能完成-風傳媒](https://www.storm.mg/article/536508)
@@ -1554,6 +1578,7 @@
 - [她的競選服務處布置超詭異　網嚇：進去要先鞠躬 - 必PO TV](http://bepo.ctitv.com.tw/2018/10/463254/)
 - [「這位」候選人的競選服務處布置超詭異！網友驚：像靈堂 | 奇人異事 | NOWnews 今日新聞](https://www.nownews.com/news/20181011/3008394/)
 - [年青人要就業要高薪  打倒派系黑金拼經濟  捍衛國旗等於捍衛和平](http://gotv.ctitv.com.tw/2018/10/976023.htm)
+- [【塔位也能偷】出趟國母親骨灰被失蹤　市立納骨塔200塔位遭盜賣 - 鏡週刊](https://www.mirrormedia.mg/story/20180702soc010/)
 
 ## 莊嚴,邱建富
 
@@ -1715,6 +1740,7 @@
 - [Search result for Taipei Arena, pag... | Taiwan News](https://www.taiwannews.com.tw/en/search?keyword=Taipei%20Arena&page=1)
 - [Search result for Double Ten Day, p... | Taiwan News](https://www.taiwannews.com.tw/en/search?keyword=Double%20Ten%20Day&page=1)
 - [U.S. urges cross-strait dialogue to resolve differences | The China Post](https://chinapost.nownews.com/20181011-438055)
+- [蔡總統：感謝聖克里斯多福在聯大為台仗義執言 | 政治 | 中央社 CNA](http://www.cna.com.tw/news/aipl/201810110201.aspx)
 
 ## 蔡英文,蕭美琴
 
@@ -1848,6 +1874,7 @@
 ## 許文龍
 
 - [提琴蒐藏量傲視全球 奇美博物館躍CNN版面](https://news.rti.org.tw/news/view/id/427879)
+- [提琴收藏量傲視全球 奇美博物館躍CNN版面 | 文化 | 重點新聞 | 中央社 CNA](http://www.cna.com.tw/news/firstnews/201810110063.aspx)
 
 ## 謝典霖
 
@@ -2036,6 +2063,7 @@
 - [專訪韓國瑜次日臉書遭停權 館長怒嗆：不然叫陳其邁來嘛！ | 2018九合一選舉](https://udn.com/vote2018/story/10958/3415412)
 - [斷國民黨奶水？ 韓國瑜：駐高1年多黨的奶水都沒吸到 | 2018九合一選舉](https://udn.com/vote2018/story/10958/3414751)
 - [網友留言被封鎖 羅智強：陳其邁在選「鎖」長嗎？ | 2018九合一選舉](https://udn.com/vote2018/story/10958/3416381)
+- [放言Fount Media ｜ 搜尋](https://www.fountmedia.io/search/keyword?q=%E9%99%B3%E5%85%B6%E9%82%81)
 
 ## 陳坤
 
@@ -2124,6 +2152,7 @@
 - [網友自製競選影片爆抄襲　韓國瑜：別在技術性問題做文章 -- 上報 / 焦點](https://www.upmedia.mg/news_info.php?SerialNo=49716)
 - [高市議員揭韓國瑜影片抄襲泰國對照版 - 政治 - 自由時報電子報](http://news.ltn.com.tw/news/politics/breakingnews/2577396)
 - [小黃司機挺韓國瑜 韓：小黃蕭條 城市經濟就動能不足 | 2018九合一選舉](https://udn.com/vote2018/story/10958/3415853)
+- [沈玉琳幫變裝爆炸頭　韓國瑜自嘲「好久沒梳過頭」 - 鏡週刊](https://www.mirrormedia.mg/story/20181011ent020/)
 
 ## 顏清標
 
