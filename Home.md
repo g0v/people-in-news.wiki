@@ -74,6 +74,10 @@
 
 - [市民時報新聞 「前進吧！青年們！」露天電影院X義起做公益活動](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25709)
 
+## 林奕華
+
+- [扎根校園能源管理  引領業界先行 - 熱門新訊 - 自由電子報](http://market.ltn.com.tw/article/4814)
+
 ## 林智堅
 
 - [市民時報新聞 新竹市府幸福街角廣場4月底登場](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25466)
@@ -89,6 +93,11 @@
 - [市民時報新聞 台北YouBike「敬老啟程、幸福轉乘」及突破1億人次！](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25545)
 - [市民時報新聞 公共運輸定期票13日起開放預購 歡迎持悠遊卡至捷運車站購買](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25337)
 - [葛特曼不道歉 柯文哲正式提告妨害名譽│Live線上直播│三立新聞網 SETN.COM](https://live.setn.com/Live/1388)
+- [直播便當會大「嬌」點　柯揪學姊快問快答 | 即時新聞 | 新聞 | 壹電視 NextTV](http://www.nexttv.com.tw/news/realtime/politics/12168824/%E7%9B%B4%E6%92%AD%E4%BE%BF%E7%95%B6%E6%9C%83%E5%A4%A7%E3%80%8C%E5%AC%8C%E3%80%8D%E9%BB%9E%E3%80%80%E6%9F%AF%E6%8F%AA%E5%AD%B8%E5%A7%8A%E5%BF%AB%E5%95%8F%E5%BF%AB%E7%AD%94)
+
+## 楊鎮浯
+
+- [金酒秘方流中國？　楊鎮浯競選總部提3質疑 | 即時新聞 | 新聞 | 壹電視 NextTV](http://www.nexttv.com.tw/news/realtime/local/12168842/%E9%87%91%E9%85%92%E7%A7%98%E6%96%B9%E6%B5%81%E4%B8%AD%E5%9C%8B%EF%BC%9F%E3%80%80%E6%A5%8A%E9%8E%AE%E6%B5%AF%E7%AB%B6%E9%81%B8%E7%B8%BD%E9%83%A8%E6%8F%903%E8%B3%AA%E7%96%91)
 
 ## 涂醒哲
 
@@ -111,6 +120,7 @@
 - [President Tsai, ex-South African leader discuss transitional justice | Politics | FOCUS TAIWAN - CNA ENGLISH NEWS](http://focustaiwan.tw/news/aipl/201810100026.aspx)
 - [調整供應鏈 不能忽視大陸 - 中時電子報](https://www.chinatimes.com/newspapers/20181011000548-260118)
 - [政府直接管制 民眾難信服 - 中時電子報](https://www.chinatimes.com/newspapers/20181011000546-260118)
+- [「特勤」 - 相關新聞 - 自由時報電子報](http://news.ltn.com.tw/topic/%E7%89%B9%E5%8B%A4)
 - [國安層級打假 製造白色恐怖 - 中時電子報](https://www.chinatimes.com/newspapers/20181011000547-260118)
 - [拚經濟最大阻礙…　就是蔡政府 - 中時電子報](https://www.chinatimes.com/newspapers/20181011000550-260118)
 - [市民時報新聞 蔡英文總統聘任田弘茂先生為總統府資政](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25796)
@@ -127,12 +137,19 @@
 - [市民時報新聞 蔡英文總統接見「美國聯邦眾議院外交委員會主席羅伊斯訪問團」](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25767)
 - [蔡拋四個不會 籲北京勿成衝突來源！國台辦批配合西方反華勢力 - 中時電子報](https://www.chinatimes.com/newspapers/20181011000540-260118)
 - [市民時報新聞 蔡英文總統接見國際獅子會300A2區及355A區(韓國釜山市)代表](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=24979)
+- [總統國慶演說　聚焦外交國家改革！ | 即時新聞 | 新聞 | 壹電視 NextTV](http://www.nexttv.com.tw/news/realtime/politics/12168599/%E7%B8%BD%E7%B5%B1%E5%9C%8B%E6%85%B6%E6%BC%94%E8%AA%AA%E3%80%80%E8%81%9A%E7%84%A6%E5%A4%96%E4%BA%A4%E5%9C%8B%E5%AE%B6%E6%94%B9%E9%9D%A9%EF%BC%81)
+- [看蔡英文國慶演說... 美媒分析：台灣更親美、北京擔心 - 國際 - 自由時報電子報](http://news.ltn.com.tw/news/world/breakingnews/2577196)
+- [夜市小吃進台北賓館　總統變地陪介紹　 | 即時新聞 | 新聞 | 壹電視 NextTV](http://www.nexttv.com.tw/news/realtime/politics/12168913/%E5%A4%9C%E5%B8%82%E5%B0%8F%E5%90%83%E9%80%B2%E5%8F%B0%E5%8C%97%E8%B3%93%E9%A4%A8%E3%80%80%E7%B8%BD%E7%B5%B1%E8%AE%8A%E5%9C%B0%E9%99%AA%E4%BB%8B%E7%B4%B9)
 - [President Tsai lauded  Taiwan as a beacon of democracy | The China Post](https://chinapost.nownews.com/20181010-437363)
 - [President Tsai, ex-South African leader discuss transitional justice | The China Post](https://chinapost.nownews.com/20181011-437616)
 
 ## 蘇嘉全
 
 - [2／3高空彈失靈 國慶焰火落漆 - 中時電子報](https://www.chinatimes.com/newspapers/20181011000558-260118)
+
+## 蘇貞昌
+
+- [呂孫福競選總部成立　蘇貞昌站台力挺　 | 即時新聞 | 新聞 | 壹電視 NextTV](http://www.nexttv.com.tw/news/realtime/politics/12168831/%E5%91%82%E5%AD%AB%E7%A6%8F%E7%AB%B6%E9%81%B8%E7%B8%BD%E9%83%A8%E6%88%90%E7%AB%8B%E3%80%80%E8%98%87%E8%B2%9E%E6%98%8C%E7%AB%99%E5%8F%B0%E5%8A%9B%E6%8C%BA)
 
 ## 許信良
 
@@ -187,6 +204,7 @@
 ## 黃偉哲
 
 - [市民時報新聞 民進黨台南市長初選民調 黃偉哲勝出](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25232)
+- [互參訪取經　黃偉哲林義豐較勁意味濃 | 即時新聞 | 新聞 | 壹電視 NextTV](http://www.nexttv.com.tw/news/realtime/politics/12168828/%E4%BA%92%E5%8F%83%E8%A8%AA%E5%8F%96%E7%B6%93%E3%80%80%E9%BB%83%E5%81%89%E5%93%B2%E6%9E%97%E7%BE%A9%E8%B1%90%E8%BC%83%E5%8B%81%E6%84%8F%E5%91%B3%E6%BF%83)
 - [黃偉哲與林義豐互訪交流政見　共同建構君子競爭　推動優質市長選舉-政治| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=1&id=130219)
 
 ## 黃秀芳
@@ -229,6 +247,10 @@
 ## 姚嘉文,李登輝
 
 - [市民時報新聞 陳建仁副總統出席「台灣國家聯盟募款餐會」](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=26700)
+
+## 姚文智,柯文哲
+
+- [柯爸媽助選嗡嗡嗡　與姚文智同場未碰頭　 | 即時新聞 | 新聞 | 壹電視 NextTV](http://www.nexttv.com.tw/news/realtime/politics/12168914/%E6%9F%AF%E7%88%B8%E5%AA%BD%E5%8A%A9%E9%81%B8%E5%97%A1%E5%97%A1%E5%97%A1%E3%80%80%E8%88%87%E5%A7%9A%E6%96%87%E6%99%BA%E5%90%8C%E5%A0%B4%E6%9C%AA%E7%A2%B0%E9%A0%AD)
 
 ## 徐國勇,賴清德
 
@@ -283,6 +305,11 @@
 
 - [市民時報新聞 鄭文燦出席中壢區復興公園籃球場興建天幕開工典禮](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25641)
 
+## 陳其邁,韓國瑜
+
+- [逼哭北漂族！　韓國瑜競選廣告爆抄襲爭議 | 即時新聞 | 新聞 | 壹電視 NextTV](http://www.nexttv.com.tw/news/realtime/politics/12168827/%E9%80%BC%E5%93%AD%E5%8C%97%E6%BC%82%E6%97%8F%EF%BC%81%E3%80%80%E9%9F%93%E5%9C%8B%E7%91%9C%E7%AB%B6%E9%81%B8%E5%BB%A3%E5%91%8A%E7%88%86%E6%8A%84%E8%A5%B2%E7%88%AD%E8%AD%B0)
+- [韓國瑜推「幫我回家」短片　18萬點閱逼哭網友 | 即時新聞 | 新聞 | 壹電視 NextTV](http://www.nexttv.com.tw/news/realtime/politics/12168531/%E9%9F%93%E5%9C%8B%E7%91%9C%E6%8E%A8%E3%80%8C%E5%B9%AB%E6%88%91%E5%9B%9E%E5%AE%B6%E3%80%8D%E7%9F%AD%E7%89%87%E3%80%8018%E8%90%AC%E9%BB%9E%E9%96%B1%E9%80%BC%E5%93%AD%E7%B6%B2%E5%8F%8B)
+
 ## 陳文彬,魏明谷
 
 - [市民時報新聞 金鐘影帝莊凱勛擔任「2018彰化獨立電影節」影展大使](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25465)
@@ -324,9 +351,17 @@
 
 - [市民時報新聞 台中願景館試營運開幕 智慧敘事創新呈現台中之美](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25781)
 
+## 林佳龍,盧秀燕,蔡英文
+
+- [巧！龍燕競總都節約　都選歇業餐廳改裝　 | 即時新聞 | 新聞 | 壹電視 NextTV](http://www.nexttv.com.tw/news/realtime/local/12168843/%E5%B7%A7%EF%BC%81%E9%BE%8D%E7%87%95%E7%AB%B6%E7%B8%BD%E9%83%BD%E7%AF%80%E7%B4%84%E3%80%80%E9%83%BD%E9%81%B8%E6%AD%87%E6%A5%AD%E9%A4%90%E5%BB%B3%E6%94%B9%E8%A3%9D)
+
 ## 林明裕,王惠美,魏明谷
 
 - [市民時報新聞 林明裕出席彰化縣各界慶祝107年青年節表揚大會](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25548)
+
+## 涂醒哲,蔡英文,賴清德
+
+- [全國首創購買LED照明服務 亮10年、不花市庫半毛錢 - 熱門新訊 - 自由電子報](http://market.ltn.com.tw/article/4785)
 
 ## 蘇嘉全,陳金德,高建智
 
@@ -344,6 +379,10 @@
 ## 卓榮泰,宋楚瑜,徐國勇,賴清德
 
 - [市民時報新聞 陳建仁副總統：傳統產業與中小企業是台灣經濟發展重要支柱](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=25208)
+
+## 吳敦義,蔡英文,郁慕明,黃國昌
+
+- [「國慶日」 - 相關新聞 - 自由時報電子報](http://news.ltn.com.tw/topic/%E5%9C%8B%E6%85%B6%E6%97%A5)
 
 ## 周春米,潘孟安,莊瑞雄,蔡英文
 
