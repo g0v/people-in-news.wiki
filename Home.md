@@ -1419,6 +1419,10 @@
 
 - [一信相思情難了 白嘉莉送別摯愛黃雙安信公開 | 生活 | 新頭殼 Newtalk](https://newtalk.tw/news/view/2018-10-11/151297)
 
+## 林深,白玉如,白閔傑,翁金珠,蔡英文,許原龍,賴岸璋,賴清美,陳進丁,黃振彥,黃秀芳,黃育寬
+
+- [進香特色 - 2016彰化南瑤宮天上聖母 丙申年笨港進香新港會香](http://mazu2016.weebly.com/36914393212930533394.html)
+
 ## 林深,陳永昌
 
 - [白嘉莉盼再為夫讀詞 送別黃雙安信催淚 | 娛樂 | 中央社 CNA](http://www.cna.com.tw/news/amov/201810110222.aspx)
@@ -1980,6 +1984,7 @@
 - [首屆新南向大型區域對話「玉山論壇」登場  蔡英文強調互惠互利 | 台灣英文新聞](https://www.taiwannews.com.tw/ch/news/3271982)
 - [玉山論壇開幕　蔡英文：臺灣協助亞洲　亞洲協助臺灣 | 台灣英文新聞](https://www.taiwannews.com.tw/ch/news/3549926)
 - [臺亞基金會揭牌　蔡英文：結合民間能量推動新南向政策  | 台灣英文新聞](https://www.taiwannews.com.tw/ch/news/3501973)
+- [嗣漢張天師府-The Taoist Association of Celestial Master Chang](http://www.cts65.com/video.php)
 
 ## 蔡英文,蕭美琴
 
@@ -2230,6 +2235,7 @@
 - [車禍頻傳抓交替？彰市路祭普渡除煞 -- 前衛即時新聞 AGTV NEWS](http://www.liku.com.tw/list.php?id=6811)
 - [彰邑關帝廟重修完工在即　將隆重舉辦入火安座大典 -- 前衛即時新聞 AGTV NEWS](http://www.liku.com.tw/list.php?id=6806)
 - [彰市魔法森林「好咖野餐派對」　10/27登場　 | 台灣好新聞 TaiwanHot.net](https://www.taiwanhot.net/?p=640492)
+- [最新消息 - 2016彰化南瑤宮天上聖母 丙申年笨港進香新港會香](http://mazu2016.weebly.com/26368260322804024687.html)
 
 ## 邱志偉
 
