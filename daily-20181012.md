@@ -256,6 +256,10 @@
 
 - [臺灣時報](http://www.twtimes.com.tw/?page=news&nid=745166)
 
+## 吳敦義,柯志恩,韓國瑜,馬英九
+
+- [高雄》陳敏鳳：最後決戰！藍營兩大王牌 應南下拉韓國瑜一把 - 中時電子報](https://www.chinatimes.com/realtimenews/20181012000941-260407)
+
 ## 吳敦義,盧秀燕,賴清德
 
 - [盧秀燕、吳敦義的數學邏輯在哪裡？  –  新公民議會](http://newcongress.tw?p=14523)
@@ -372,6 +376,10 @@
 ## 康國民
 
 - [出國比賽看過來！體育署有更多的補助](https://www.msn.com/zh-tw/sports/sports-index/%e5%87%ba%e5%9c%8b%e6%af%94%e8%b3%bd%e7%9c%8b%e9%81%8e%e4%be%86%ef%bc%81%e9%ab%94%e8%82%b2%e7%bd%b2%e6%9c%89%e6%9b%b4%e5%a4%9a%e7%9a%84%e8%a3%9c%e5%8a%a9/ar-BBOeu0f)
+
+## 廖秋蓉,徐忠徹,李進勇,林文彬,鄭玲惠
+
+- [雲縣府用心照顧您 長照2.0成果亮眼-政治| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=1&id=130235)
 
 ## 張世賢,蔡育輝
 
@@ -512,6 +520,7 @@
 - [udn 讀書吧 ∣ 電子書、雜誌、報紙、小說立即看](http://reading.udn.com/v2/bookMain.do)
 - [udn 讀書吧 ∣ 電子書、雜誌、報紙、小說立即看](http://reading.udn.com/v2/bookMain.do)
 - [udn 讀書吧 ∣ 電子書、雜誌、報紙、小說立即看](http://reading.udn.com/v2/bookMain.do)
+- [udn 讀書吧 ∣ 電子書、雜誌、報紙、小說立即看](http://reading.udn.com/v2/bookMain.do?familybar_hide)
 
 ## 李永福,賴岸璋,魏明谷
 
@@ -700,6 +709,10 @@
 
 - [陳麗玲為藍軍開第一槍　臉書公開支持楊麗環 | 台灣好新聞 TaiwanHot.net](https://www.taiwanhot.net/?p=640664)
 
+## 楊麗環,蔡英文,許信良,鄭文燦,韓國瑜,黃煌雄
+
+- [桃園》許信良胞弟許國泰感嘆：民進黨正撕毀創黨理想！ - 中時電子報](https://www.chinatimes.com/realtimenews/20181012000970-260407)
+
 ## 沈英章,陳其邁
 
 - [民代 | 台灣民眾電子報](http://www.allnews.tw/?cat=191)
@@ -711,6 +724,11 @@
 ## 洪秀柱
 
 - [臺灣時報](http://www.twtimes.com.tw/index.php?page=news&ntype=72)
+
+## 涂醒哲
+
+- [客觀數據驗證　涂醒哲：嘉市經濟穩健發展-政治| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=1&id=130247)
+- [路平、燈亮、溝通、水清　嘉市工務處交出亮眼成果-政治| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=1&id=130190)
 
 ## 溫良恭
 
@@ -768,6 +786,10 @@
 ## 管碧玲,高文化
 
 - [傳接教長被陳芳明批「缺人才」 管媽舉修法成績反擊 - 政治 - 自由時報電子報](http://news.ltn.com.tw/news/politics/breakingnews/2483479)
+
+## 翁章梁
+
+- [嘉義縣長候選人翁章梁提出振興山海觀光政策-政治| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=1&id=130238)
 
 ## 莊嚴
 
@@ -927,6 +949,10 @@
 
 - [政治 | NOWnews 今日新聞](https://www.nownews.com/cat/politics/)
 
+## 蘇震清
+
+- [檳榔交易不夠透明　蘇震清要求公平會進行了解-政治| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=1&id=130189)
+
 ## 許崑源,韓國瑜
 
 - [前高雄市議長許崑源率服務團隊關懷弱勢慶祝團慶 | 台灣民眾電子報](http://www.allnews.tw/?p=37452)
@@ -957,6 +983,10 @@
 ## 賴清德,陳美玲
 
 - [臺灣時報](http://www.twtimes.com.tw/?page=news&nid=744804)
+
+## 賴燕雪,陳翰立
+
+- [賴燕雪議員焦慮公托政策與育兒津貼的不落實-政治| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=1&id=130236)
 
 ## 趙天麟
 
@@ -992,6 +1022,10 @@
 ## 鄭雅文
 
 - [愛遊世界 - 中天電視](http://www.ctitv.com.tw/channel39/follow-alana)
+
+## 鄭麗君
+
+- [亞太傳統藝術節登場！音樂、舞蹈、工藝不停歇 - 中時電子報](https://www.chinatimes.com/realtimenews/20181012000932-260405)
 
 ## 陳信宏
 
@@ -1111,6 +1145,8 @@
 
 - [來一場君子之爭　黃偉哲與林義豐互訪交流政見　 | 台灣好新聞 TaiwanHot.net](https://www.taiwanhot.net/?p=640446)
 - [黃偉哲的「台南特有種」攤車 每周主題茶迎客 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011004764-260405)
+- [黃偉哲與林義豐互訪交流政見　共同建構君子競爭　推動優質市長選舉-政治| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=1&id=130219)
+- [林義豐台南大躍進CEO全球首創競選新動力　政見概念館未來市政發展的新焦點-政治| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=1&id=130204)
 
 ## 黃健庭
 
