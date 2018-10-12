@@ -6,6 +6,10 @@
 
 - [環保署不環保？詹順貴請辭沒有感謝賴清德 | 台灣民眾電子報](http://www.allnews.tw/?p=37249)
 
+## Kolas Yotaka,柯文哲
+
+- [放言Fount Media ｜ 放言擂台](https://www.fountmedia.io/outspoken)
+
 ## Kolas Yotaka,賴清德
 
 - [遭目睹陳菊現身政院 府院同否認「和國安基金無關」 | 財經 | 新頭殼 Newtalk](https://newtalk.tw/news/view/2018-10-11/151420)
@@ -13,9 +17,17 @@
 ## 丁守中
 
 - [丁守中環保政策 公寓陽台水管改納汙水下水道 | 地方 | 中央社 CNA](http://www.cna.com.tw/news/aloc/201810120077.aspx)
+- [海軍承德艦士官長拷貝情報機密！女檢親自登艦搜查 | 政治 | 新頭殼 Newtalk](https://newtalk.tw/news/view/2018-10-12/151776)
+- [公布8項環保政策 丁守中主張一里一空氣盒子 | 政治 | 新頭殼 Newtalk](https://newtalk.tw/news/view/2018-10-12/151713)
+
+## 丁守中,侯友宜,吳敦義,張麗善,李退之,林明溱,楊長鎮,王惠美,王金平,盧秀燕,蔡英文,陳學聖,韓國瑜,馬英九,高思博
+
+- [專題 | NOWnews 今日新聞](https://www.nownews.com/cat/column/)
+- [政治 | NOWnews 今日新聞](https://www.nownews.com/cat/politics/)
 
 ## 丁守中,侯友宜,吳敦義,朱立倫,林佳龍,柯文哲,王金平,盧秀燕,蔡英文,蘇貞昌,謝長廷,賴清德,韓國瑜,馬英九,高思博,黃文玲
 
+- [名家論壇 | NOWnews 今日新聞](https://www.nownews.com/cat/forum-2/celebritycomment-forum-2/)
 - [名家論壇 | NOWnews 今日新聞](https://www.nownews.com/cat/forum-2/celebritycomment-forum-2/)
 - [名家論壇 | NOWnews 今日新聞](https://www.nownews.com/cat/forum-2/celebritycomment-forum-2/)
 
@@ -23,10 +35,18 @@
 
 - [名家論壇 | NOWnews 今日新聞](https://www.nownews.com/cat/forum-2/celebritycomment-forum-2/)
 
+## 丁守中,侯友宜,吳敦義,蔡英文,陳學聖,韓國瑜,馬英九,高思博
+
+- [台中》六都合體！國民黨14日台中大造勢 吳敦義、馬英九將出席 - 中時電子報](https://www.chinatimes.com/realtimenews/20181012002547-260407)
+
 ## 丁守中,侯友宜,吳秉叡,姚文智,姚立明,張天欽,徐榛蔚,柯文哲,蔡英文,賴清德,馬英九,黃偉哲,黃煌雄
 
 - [今日廣場 | NOWnews 今日新聞](https://www.nownews.com/cat/forum-2/usertalk/)
 - [今日廣場 | NOWnews 今日新聞](https://www.nownews.com/cat/forum-2/usertalk/)
+
+## 丁守中,侯友宜,姚文智,李登輝,李錫錕,柯文哲,蘇貞昌
+
+- [放言Fount Media ｜ 柯文哲不敢接受青年論壇辯論挑戰，是擔心「沒有暗椿」？！](https://www.fountmedia.io/article/1299)
 
 ## 丁守中,侯友宜,李應元,李敖,林昶佐,柯文哲,蔡英文,謝長廷,賴清德,鄭文燦,黃文玲
 
@@ -67,6 +87,7 @@
 - [放言Fount Media ｜ 搜尋](https://www.fountmedia.io/search?keyword=%E6%9F%AF%E6%96%87%E5%93%B2&page=2)
 - [放言Fount Media ｜ 搜尋](https://www.fountmedia.io/search?keyword=%E6%9F%AF%E6%96%87%E5%93%B2&page=8)
 - [放言Fount Media ｜ 搜尋](https://www.fountmedia.io/search?keyword=%E6%9F%AF%E6%96%87%E5%93%B2&page=11)
+- [公視新聞網](https://news.pts.org.tw/article/409464)
 
 ## 丁守中,姚文智,柯文哲,秦慧珠
 
@@ -198,6 +219,10 @@
 
 - [新新聞-估民調已拉近  蘇貞昌側翼全面攻侯](https://www.new7.com.tw/NewsView.aspx?t=&i=TXT201810031746436EX)
 
+## 侯友宜,張宏陸,柯文哲,蘇貞昌
+
+- [放言Fount Media ｜ 搜尋](https://www.fountmedia.io/search/keyword?q=%E4%BE%AF%E5%8F%8B%E5%AE%9C)
+
 ## 侯友宜,張宏陸,蔣萬安,蘇貞昌,賴清德,鄭世維
 
 - [放言Fount Media ｜ 【一夫當關】新北市長的戰局隨著深澳燃煤發電廠要不要興建，起了新的變化？](https://www.fountmedia.io/article/1284)
@@ -232,6 +257,7 @@
 ## 侯友宜,柯文哲,蘇貞昌
 
 - [蔡丁貴批候友宜是東廠 候辦：全台灣都知道是促轉會 | 2018九合一選舉](https://udn.com/vote2018/story/10958/3416158)
+- [放言Fount Media ｜ 搜尋](https://www.fountmedia.io/search/keyword?q=%E8%BE%AF%E8%AB%96)
 
 ## 侯友宜,盧秀燕,陳其邁,陳致中,韓國瑜
 
@@ -247,6 +273,10 @@
 - [「非常擔心民調」侯友宜：顯現我的一個危機 | 2018九合一選舉](https://udn.com/vote2018/story/10958/3415752)
 - [綠營要侯為死人連署道歉 侯反批：錯誤政策要立即撤回 | 2018九合一選舉](https://udn.com/vote2018/story/10958/3413941)
 - [蘇貞昌貼漁人碼頭照批變冷清 侯友宜：未來會根留淡水 | 2018九合一選舉](https://udn.com/vote2018/story/10958/3417466)
+
+## 侯友宜,蘇貞昌,賴清德
+
+- [深澳電廠停建 蘇辦籲侯友宜：現在起好好談市政 | 環保 | 新頭殼 Newtalk](https://newtalk.tw/news/view/2018-10-12/151790)
 
 ## 侯友宜,蘇貞昌,賴清德,鄭文燦
 
@@ -290,6 +320,10 @@
 
 - [翻盤有望 高市農會易幟 改挺韓國瑜 | 台灣民眾電子報](http://www.allnews.tw/?p=36682)
 
+## 劉世芳,陳其邁,韓國瑜
+
+- [擘劃高雄交通藍圖 陳其邁：帶動區域經濟發展 | 政治 | 新頭殼 Newtalk](https://newtalk.tw/news/view/2018-10-12/151731)
+
 ## 劉坤鱧,姚立明,李應元,柯文哲,許龍俊
 
 - [放言Fount Media ｜ 劉坤鱧揭柯文哲凹責任制工讀生當志工如血汗工不堪往事　年輕網民噓柯聲四起邱昱凱護柯引論戰](https://www.fountmedia.io/article/816)
@@ -314,6 +348,7 @@
 ## 劉曉玫,陳歐珀,黃偉哲
 
 - [民進黨組青年「次」客助選團 分享故事與政績](https://news.rti.org.tw/news/view/id/428028)
+- [民進黨組青年「次」客助選團 分享故事與政績](https://news.rti.org.tw/news/view/id/428028)
 
 ## 劉曾玉春,曾玉春,鄭文燦
 
@@ -330,6 +365,10 @@
 ## 劉玉秋
 
 - [為選戰加溫 民進黨規劃各縣市大型造勢](https://news.rti.org.tw/news/view/id/427937)
+
+## 劉米山,賴惠員,黃偉哲
+
+- [台南》行銷無毒食農 黃偉哲推溪北農業生態示範區 - 中時電子報](https://www.chinatimes.com/realtimenews/20181012002564-260407)
 
 ## 卓伯源,吳敦義,姚嘉文,張東正,李俊俋,李智,林滄敏,江昭儀,洪宗熠,王惠美,王金平,白鴻森,翁金珠,蔡英文,蕭景田,謝典霖,謝章捷,賴清德,鄭汝芬,阮剛猛,陳朝容,陳杰,陳素月,魏明谷,黃秀芳
 
@@ -354,14 +393,23 @@
 ## 吳宗憲
 
 - [小明星大跟班 - 中天電視](http://www.ctitv.com.tw/channel36/superfollowers)
+- [玩很大「波霸」特輯養眼！網：噴鼻血](https://www.msn.com/zh-tw/entertainment/news/%e7%8e%a9%e5%be%88%e5%a4%a7%e3%80%8c%e6%b3%a2%e9%9c%b8%e3%80%8d%e7%89%b9%e8%bc%af%e9%a4%8a%e7%9c%bc%ef%bc%81%e7%b6%b2%e5%99%b4%e9%bc%bb%e8%a1%80/ar-BBOgA6Q)
 
 ## 吳志揚,林正峰,賴清德,鄭文燦,陳學聖,陳根德,馬英九
 
 - [桃園升旗唱國歌　馬英九告訴陳學聖：「你沒有輸的權利」 | 台灣好新聞 TaiwanHot.net](https://www.taiwanhot.net/?p=640375)
 
+## 吳敦義
+
+- [放言Fount Media ｜ 搜尋](https://www.fountmedia.io/search?keyword=%E5%AE%9C%E8%98%AD&page=2)
+
 ## 吳敦義,吳清,吳清基,林益世,羅世雄,鍾紹和
 
 - [臺灣時報](http://www.twtimes.com.tw/index.php?page=news&ntype=52)
+
+## 吳敦義,周玉琴,蔡英文,蘇貞昌,鄭文燦,陳學聖
+
+- [深澳換觀塘　吳敦義：政府把桃園當作「軟柿子」 | 台灣好新聞 TaiwanHot.net](https://www.taiwanhot.net/?p=640917)
 
 ## 吳敦義,徐榛蔚,朱立倫,林姿妙,洪秀柱,連戰,饒慶鈴,馬英九
 
@@ -396,11 +444,16 @@
 - [兩岸 | NOWnews 今日新聞](https://www.nownews.com/cat/chinaindex/)
 - [陳建仁：尋求社會共識 逐步化解兩岸交流障礙](https://news.rti.org.tw/news/view/id/427888)
 - [兩岸 | NOWnews 今日新聞](https://www.nownews.com/cat/chinaindex/)
+- [兩岸 | NOWnews 今日新聞](https://www.nownews.com/cat/chinaindex/)
 
 ## 吳敦義,謝長廷,陳其邁,韓國瑜,馬英九
 
 - [洪耀福：韓聲勢來自藍軍集結 陳其邁支持度穩定](https://news.rti.org.tw/news/view/id/428017)
 - [洪耀福：韓聲勢來自藍軍集結 陳其邁支持度穩定](https://news.rti.org.tw/news/view/id/428017)
+
+## 吳敦義,陳學聖
+
+- [吳敦義：國民黨想重返執政 需2018先拚出好成績 | 政治 | 中央社 CNA](http://www.cna.com.tw/news/aipl/201810120097.aspx)
 
 ## 吳敦義,陳進興,馬英九
 
@@ -526,6 +579,7 @@
 - [放言Fount Media ｜ 【非常時齊】屠殺2014年沒失分 2018年再掀爭議風暴 為什麼？](https://www.fountmedia.io/article/1232)
 - [放言Fount Media ｜ 柯文哲民調領先支持度下滑中！鍾年晃：往藍營擴張版圖大打折扣 王時齊：柯簡直把人民當笨蛋](https://www.fountmedia.io/article/1066)
 - [放言Fount Media ｜ 【非常時齊】走出直播室的「真柯文哲」](https://www.fountmedia.io/article/940)
+- [姚文智批柯施政該被當掉  柯文哲澄清](https://news.rti.org.tw/news/view/id/428041)
 
 ## 姚文智,柯文哲,賴清德
 
@@ -550,6 +604,7 @@
 ## 孫明德
 
 - [放言Fount Media ｜ 全球鬧股災台股重挫！孫明德：漲多修正，何時休止很難說「比天災還難料」](https://www.fountmedia.io/article/1286)
+- [美股重挫 學者：無重大事件 過陣子可能回穩](https://news.rti.org.tw/news/view/id/428023)
 
 ## 宋楚瑜,李登輝,柯文哲,陳水扁
 
@@ -638,10 +693,15 @@
 
 - [從英特爾的情色事件說起  –  新公民議會](http://newcongress.tw?p=14412)
 - [About DIGITIMES](https://www.digitimes.com.tw/dtbrief/index.html#hr)
+- [張忠謀：半導體產值未來10年成長5%以上](https://news.rti.org.tw/news/view/id/423644)
 
 ## 張忠謀,林礽松
 
 - [建設與愛心不落人後　林祺軒攜3箭使命必達 | 台灣好新聞 TaiwanHot.net](https://www.taiwanhot.net/?p=640737)
+
+## 張忠謀,賴清德
+
+- [台IC發明60週年 概念股活蹦亂跳](https://news.rti.org.tw/news/view/id/423610)
 
 ## 張憲銘
 
@@ -676,9 +736,17 @@
 - [市民時報新聞 內政部長徐國勇出席台南市仁德特27號道路東段工程動土祈福典禮](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=39383)
 - [市民時報新聞 徐國勇視察高雄新市鎮 力促第二科學園區加速開發](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=39089)
 
+## 徐國勇,柯文哲,賴清德,賴瑞隆,趙天麟
+
+- [放言Fount Media ｜ 搜尋](https://www.fountmedia.io/search/keyword?q=%E9%81%B8%E6%88%B0)
+
 ## 徐國勇,蔡英文
 
 - [市民時報新聞 出席國家防災日演練蔡英文總統呼籲國人隨時做好防災準備](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=38115)
+
+## 徐國勇,賴清德
+
+- [賴清德拆解空汙炸彈 手寫紙條意外曝光 | 深澳電廠急喊卡 | 要聞 | 聯合新聞網](https://udn.com/news/story/12525/3417990)
 
 ## 徐定禎,柯文哲,郁慕明
 
@@ -695,6 +763,7 @@
 ## 徐永明,王定宇,蔡英文,陳水扁,馬英九
 
 - [放言Fount Media ｜ 蔡英文雙十演講「四不會」被評親美　時委徐永明：應主動出擊／綠委王定宇：小英是台灣現階段需要的領導人不戰的藍圖一直在走](https://www.fountmedia.io/article/1281)
+- [放言Fount Media ｜ 蔡英文雙十演講「四不會」被評親美　時委徐永明：應主動出擊／綠委王定宇：小英是台灣現階段需要的領導人不戰的藍圖一直在走](https://www.fountmedia.io/article/1281)
 
 ## 徐耀昌,曾銘宗,林佳龍,林明溱,盧秀燕,馬英九
 
@@ -707,15 +776,24 @@
 ## 施錦芳,莊婉均
 
 - [放言Fount Media ｜ 中影被認定中國國民黨附隨組織  施錦芳：郭台強經營的中影公司名下財產118億將被凍結](https://www.fountmedia.io/article/1277)
+- [放言Fount Media ｜ 中影被認定中國國民黨附隨組織  施錦芳：郭台強經營的中影公司名下財產118億將被凍結](https://www.fountmedia.io/article/1277)
 
 ## 曾俊
 
 - [曾俊欣配葛藍喬安娜默契佳 青奧網球混雙晉8強](https://news.rti.org.tw/news/view/id/427993)
 - [曾俊欣配葛藍喬安娜默契佳 青奧網球混雙晉8強 | 運動 | 中央社 CNA](http://www.cna.com.tw/news/aspt/201810120015.aspx)
 
+## 曾銘宗,柯志恩,王育敏,蔡英文,蘇貞昌,賴清德,陳宜民
+
+- [自立晚報 - �](http://www.idn-news.com/index.php)
+
 ## 曾銘宗,柯志恩,王育敏,蔡英文,賴清德,陳宜民
 
 - [【直播】「深澳電廠停建　詐騙式能源政策現形」記者會 -- 上報 / 影音](https://www.upmedia.mg/news_info.php?SerialNo=49810)
+
+## 曾銘宗,賴清德,顏寬恒,顧立雄
+
+- [台股回穩 財長：國安基金隨時備戰](https://news.rti.org.tw/news/view/id/428035)
 
 ## 曾銘宗,賴清德,顧立雄
 
@@ -798,6 +876,7 @@
 ## 李政憲,林錫山
 
 - [神明故事 | NOWnews 今日新聞](https://www.nownews.com/cat/culture/bobee/bobee_culture/)
+- [神明故事 | NOWnews 今日新聞](https://www.nownews.com/cat/culture/bobee/bobee_culture/)
 
 ## 李敖
 
@@ -807,6 +886,7 @@
 - [udn 讀書吧 ∣ 電子書、雜誌、報紙、小說立即看](http://reading.udn.com/v2/bookMain.do)
 - [udn 讀書吧 ∣ 電子書、雜誌、報紙、小說立即看](http://reading.udn.com/v2/bookMain.do?familybar_hide)
 - [udn 讀書吧 ∣ 電子書、雜誌、報紙、小說立即看](http://reading.udn.com/v2/bookMain.do)
+- [udn 讀書吧 ∣ 電子書、雜誌、報紙、小說立即看](http://reading.udn.com/v2/bookMain.do?familybar_hide)
 - [udn 讀書吧 ∣ 電子書、雜誌、報紙、小說立即看](http://reading.udn.com/v2/bookMain.do?familybar_hide)
 - [udn 讀書吧 ∣ 電子書、雜誌、報紙、小說立即看](http://reading.udn.com/v2/bookMain.do?familybar_hide)
 
@@ -842,6 +922,10 @@
 
 - [臺灣時報](http://www.twtimes.com.tw/index.php?page=news&ntype=53)
 
+## 李退之,楊長鎮,蔡英文
+
+- [NOWnews 今日新聞](https://www.nownews.com/#)
+
 ## 李錫錕
 
 - [「Power錕」關站內幕？ 前粉專小編爆：李錫錕拖欠薪水 - 政治 - 自由時報電子報](http://news.ltn.com.tw/news/politics/breakingnews/2482105)
@@ -860,11 +944,22 @@
 ## 林佳龍
 
 - [美環保署副助理署長訪台 玉山論壇發表演講](https://news.rti.org.tw/news/view/id/427878)
+- [林佳龍推線上「闖關遊戲」互動　選民讚「有趣」 | 即時新聞 | 新聞 | 壹電視 NextTV](http://www.nexttv.com.tw/news/realtime/politics/12169603/%E6%9E%97%E4%BD%B3%E9%BE%8D%E6%8E%A8%E7%B7%9A%E4%B8%8A%E3%80%8C%E9%97%96%E9%97%9C%E9%81%8A%E6%88%B2%E3%80%8D%E4%BA%92%E5%8B%95%E3%80%80%E9%81%B8%E6%B0%91%E8%AE%9A%E3%80%8C%E6%9C%89%E8%B6%A3%E3%80%8D)
 
 ## 林佳龍,柯文哲,鄭文燦
 
 - [網傳葛特曼見民進黨高層　柯文哲因這個原因5秒看出是假-風傳媒](https://www.storm.mg/article/534650)
 - [放言Fount Media ｜ 座位也要搞政治？ 洪耀福坐柯文哲旁，主辦單位：「那是六都市長和政黨領袖區市長僅柯一人來啊」](https://www.fountmedia.io/article/1285)
+- [放言Fount Media ｜ 座位也要搞政治？ 洪耀福坐柯文哲旁，主辦單位：「那是六都市長和政黨領袖區市長僅柯一人來啊」](https://www.fountmedia.io/article/1285)
+
+## 林佳龍,盧秀燕
+
+- [藍民調盧秀燕領先 林佳龍陣營：看看就好 | 2018九合一選舉](https://udn.com/vote2018/story/10958/3417987)
+- [盧秀燕拉開領先差距? 綠：巿民不會選造假欺騙者 | 選舉 | 新頭殼 Newtalk](https://newtalk.tw/news/view/2018-10-12/151745)
+
+## 林佳龍,盧秀燕,蔡英文,賴清德,顏寬恒
+
+- [中火燃煤機組退場備用？ 盧秀燕總部：賴清德玩弄文字遊戲 | 環保 | 新頭殼 Newtalk](https://newtalk.tw/news/view/2018-10-12/151770)
 
 ## 林佳龍,許淑華,韓國瑜
 
@@ -873,6 +968,10 @@
 ## 林俊憲,羅致政,鄭運鵬
 
 - [綠批藍公投案「大規模的組織造假」 | 2018九合一選舉](https://udn.com/vote2018/story/10958/3412092)
+
+## 林光義,林姿妙,江聰淵,蔡英文,賴清德,陳仁杰,陳定南,陳歐珀,陳金德
+
+- [放言Fount Media ｜ 《放眼看選舉》國慶晚會移師宜蘭為選舉？江聰淵：黨內完成整合選情越來越好](https://www.fountmedia.io/article/1248)
 
 ## 林右昌,莊榮欽,藍敏煌,陳明建
 
@@ -899,6 +998,10 @@
 
 - [以核養綠公投連署合格數27萬餘份 未達成案門檻 | 政治 | 重點新聞 | 中央社 CNA](http://www.cna.com.tw/news/firstnews/201810120044.aspx)
 - [綁大選9公投案啥內容?  挺同、反同就佔五案 | 政治 | 新頭殼 Newtalk](https://newtalk.tw/news/view/2018-10-12/151672)
+
+## 林德福,賴清德
+
+- [林德福：繼續推動反深澳電廠公投](https://news.rti.org.tw/news/view/id/428042)
 
 ## 林志聰,林慶鎮
 
@@ -964,6 +1067,7 @@
 ## 林深
 
 - [《企鵝公路》：從日常的奇幻愛戀，前往世界的盡頭 - The News Lens 關鍵評論網](https://www.thenewslens.com/feature/2018tiaf/105908)
+- [富尪突病逝！白嘉莉淚悼…相約天堂見](https://www.msn.com/zh-tw/entertainment/news/%e5%af%8c%e5%b0%aa%e7%aa%81%e7%97%85%e9%80%9d%ef%bc%81%e7%99%bd%e5%98%89%e8%8e%89%e6%b7%9a%e6%82%bc%e2%80%a6%e7%9b%b8%e7%b4%84%e5%a4%a9%e5%a0%82%e8%a6%8b/ar-BBOgCL4)
 
 ## 林玉芬
 
@@ -975,6 +1079,7 @@
 
 ## 林瑞圖,柯文哲,秦慧珠
 
+- [放言Fount Media ｜ 逐漸看不見白色與進步的「偽白色力量」](https://www.fountmedia.io/article/1288)
 - [放言Fount Media ｜ 逐漸看不見白色與進步的「偽白色力量」](https://www.fountmedia.io/article/1288)
 
 ## 林瑩蓉
@@ -1061,6 +1166,10 @@
 - [放言Fount Media ｜ 搜尋](https://www.fountmedia.io/search?keyword=%E6%9F%AF%E6%96%87%E5%93%B2&page=35)
 - [放言Fount Media ｜ 搜尋](https://www.fountmedia.io/search?keyword=%E6%9F%AF%E6%96%87%E5%93%B2&page=46)
 - [放言Fount Media ｜ 搜尋](https://www.fountmedia.io/search?keyword=%E6%9F%AF%E6%96%87%E5%93%B2&page=47)
+- [放言Fount Media ｜ 搜尋](https://www.fountmedia.io/search/keyword?q=%E9%9B%99%E5%8C%97%E5%B8%82%E9%95%B7%E5%80%99%E9%81%B8%E4%BA%BA%E9%9D%92%E5%B9%B4%E8%AB%96%E5%A3%87)
+- [放言Fount Media ｜ 搜尋](https://www.fountmedia.io/search/keyword?q=%E5%B1%A0%E6%AE%BA)
+- [放言Fount Media ｜ 搜尋](https://www.fountmedia.io/search/keyword?q=%E6%9F%AF%E6%96%87%E5%93%B2)
+- [放言Fount Media ｜ 搜尋](https://www.fountmedia.io/search/keyword?q=%E5%90%8C%E5%A9%9A)
 
 ## 柯文哲,梁文傑
 
@@ -1117,6 +1226,10 @@
 
 - [放言Fount Media ｜ 白色力量有在2014年台北市長選舉帶出一群新選民嗎？（下）](https://www.fountmedia.io/article/641)
 
+## 柯文哲,謝長廷,陳其邁,韓國瑜
+
+- [生活 | NOWnews 今日新聞](https://www.nownews.com/cat/life/)
+
 ## 柯文哲,賴怡均
 
 - [器捐案讓柯粉力挺「柯P同路人」　賴怡均：因抹黑讓民眾反感 -- 上報 / 調查](https://www.upmedia.mg/news_info.php?SerialNo=49464)
@@ -1124,6 +1237,10 @@
 ## 柯文哲,賴清德
 
 - [再打兩岸一家親　賴批柯：「台灣被迫接受一中」 | 即時新聞 | 新聞 | 壹電視 NextTV](http://www.nexttv.com.tw/news/realtime/politics/12168362/%E5%86%8D%E6%89%93%E5%85%A9%E5%B2%B8%E4%B8%80%E5%AE%B6%E8%A6%AA%E3%80%80%E8%B3%B4%E6%89%B9%E6%9F%AF%EF%BC%9A%E3%80%8C%E5%8F%B0%E7%81%A3%E8%A2%AB%E8%BF%AB%E6%8E%A5%E5%8F%97%E4%B8%80%E4%B8%AD%E3%80%8D)
+
+## 柯文哲,賴瑞隆,趙天麟
+
+- [放言Fount Media ｜ 放言獨家](https://www.fountmedia.io/scoop/1)
 
 ## 柯文哲,鄭文燦
 
@@ -1147,6 +1264,7 @@
 
 ## 柯文哲,韓國瑜
 
+- [放言Fount Media ｜ 【鳳陪到底】北漂族真的可以救國民黨高雄選情？](https://www.fountmedia.io/article/1292)
 - [放言Fount Media ｜ 【鳳陪到底】北漂族真的可以救國民黨高雄選情？](https://www.fountmedia.io/article/1292)
 
 ## 柯文哲,馬英九
@@ -1173,6 +1291,10 @@
 ## 楊秋興
 
 - [楊秋興談登革熱自曝其短 | 新公民議會](https://newcongresstw.wordpress.com/2014/11/11/yangqiuxing-talks-on-dengue-fever/)
+
+## 楊秋興,賴瑞隆,趙天麟,陳其邁,韓國瑜
+
+- [放言Fount Media ｜ 【放‧新聞】韓國瑜「空戰策略」奏效？ 趙天麟檢討「剛開始的確太輕敵」](https://www.fountmedia.io/article/1296)
 
 ## 楊秋興,陳其邁,韓國瑜
 
@@ -1205,6 +1327,18 @@
 - [賴揆：深澳電廠停止興建](https://news.rti.org.tw/news/view/id/428026)
 - [快訊》賴清德宣布深澳電廠停建 | 政治 | 新頭殼 Newtalk](https://newtalk.tw/news/view/2018-10-12/151673)
 - [震撼彈！　賴揆宣布停建深澳電廠 -- 上報 / 焦點](https://www.upmedia.mg/news_info.php?SerialNo=49803)
+- [公視新聞網](https://news.pts.org.tw/article/409454)
+- [賴清德：同意停建深澳電廠 | 政治 | 重點新聞 | 中央社 CNA](http://www.cna.com.tw/news/firstnews/201810125005.aspx)
+- [深澳電廠不蓋了 賴揆：支持經濟部的決定](https://news.rti.org.tw/news/view/id/428029)
+- [政策大轉彎　賴清德宣布：停止興建深澳電廠 | 台灣好新聞 TaiwanHot.net](https://www.taiwanhot.net/?p=640923)
+
+## 江聰淵,陳歐珀
+
+- [放言Fount Media ｜ 搜尋](https://www.fountmedia.io/search?keyword=%E5%AE%9C%E8%98%AD&page=1)
+
+## 江聰淵,陳歐珀,陳金德
+
+- [放言Fount Media ｜ 搜尋](https://www.fountmedia.io/search/keyword?q=%E5%AE%9C%E8%98%AD)
 
 ## 沈英章,陳其邁
 
@@ -1222,6 +1356,10 @@
 
 - [客觀數據驗證　涂醒哲：嘉市經濟穩健發展-政治| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=1&id=130247)
 - [路平、燈亮、溝通、水清　嘉市工務處交出亮眼成果-政治| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=1&id=130190)
+
+## 涂醒哲,蕭淑麗,黃敏惠
+
+- [縣市長選情觀察系列》嘉義市長三強纏鬥 軍師諸葛或豬頭定勝負 | 政治 | 新頭殼 Newtalk](https://newtalk.tw/news/view/2018-10-12/151746)
 
 ## 溫良恭
 
@@ -1311,6 +1449,7 @@
 
 - [新奇 | NOWnews 今日新聞](https://www.nownews.com/cat/novelty/)
 - [保庇 | NOWnews 今日新聞](https://www.nownews.com/cat/culture/bobee/)
+- [保庇 | NOWnews 今日新聞](https://www.nownews.com/cat/culture/bobee/)
 
 ## 莊婉均
 
@@ -1320,6 +1459,10 @@
 ## 葉香
 
 - [臺灣時報](http://www.twtimes.com.tw/index.php?page=news&ntype=70)
+
+## 蔡其昌,蔡英文
+
+- [訪視浪漫台3線計畫 總統：一定要成功 | 政治 | 中央社 CNA](http://www.cna.com.tw/news/aipl/201810120150.aspx)
 
 ## 蔡宗翰
 
@@ -1422,6 +1565,8 @@
 - [啟程訪梵 副總統：將邀教宗訪台 深化邦誼](https://news.rti.org.tw/news/view/id/427982)
 - [亞太聚焦 | NOWnews 今日新聞](https://www.nownews.com/cat/global/asia/)
 - [台護照、台胞證參訪聯合國遭拒，接下來可能發生的十件事 - The News Lens 關鍵評論網](https://www.thenewslens.com/article/105951)
+- [總統：打造台灣成為全球最佳半導體投資地點](https://news.rti.org.tw/news/view/id/423837)
+- [放言Fount Media ｜ 香港留學生的心聲：聽完蔡英文的國慶演說，其實我們也想要民主](https://www.fountmedia.io/article/1278)
 
 ## 蔡英文,蘇嘉全
 
@@ -1453,6 +1598,10 @@
 - [美對台軍售常態化激怒中國？國防部：捍衛國家安全不容質疑 | 政治 | 新頭殼 Newtalk](https://newtalk.tw/news/view/2018-10-12/151623)
 - [新新聞-【顧爾德專欄】民進黨該懂得珍惜「詹順貴們」](https://www.new7.com.tw/NewsView.aspx?i=TXT20181010150108CJN)
 
+## 蔡英文,連戰
+
+- [川普眼中最權威的「中國通」 白邦瑞：大陸應邀蔡英文訪北京 - 中時電子報](https://www.chinatimes.com/realtimenews/20181012002461-260408)
+
 ## 蔡英文,邱建富
 
 - [85℃事件 邱建富：中國打壓籲團結抵抗外侮 -- 前衛即時新聞 AGTV NEWS](http://www.liku.com.tw/list.php?id=6804)
@@ -1467,6 +1616,7 @@
 
 ## 蔡英文,陳水扁
 
+- [放言Fount Media ｜ 《中美貿易戰專輯》新冷戰正式開打「20」年 汪浩建議蔡總統帶動全民抵抗中國干涉、全面調查中國干預台灣政媒之金流、強硬處理居住證](https://www.fountmedia.io/article/1275)
 - [放言Fount Media ｜ 《中美貿易戰專輯》新冷戰正式開打「20」年 汪浩建議蔡總統帶動全民抵抗中國干涉、全面調查中國干預台灣政媒之金流、強硬處理居住證](https://www.fountmedia.io/article/1275)
 
 ## 蔡英文,陳水扁,馬英九
@@ -1532,6 +1682,10 @@
 - [市民時報新聞 潭美颱風直撲日本 謝長廷說話了](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=39365)
 - [放言Fount Media ｜ 承擔化解生前紛擾，蘇啟誠死諫匿名攻擊！台大教授蘇宏達仍趁勢發動政治鬥爭](https://www.fountmedia.io/article/1075)
 
+## 謝長廷,賴瑞隆,趙天麟,韓國瑜
+
+- [放言Fount Media ｜ 【放‧新聞】高雄進入膠著戰 花媽感到憤怒？ 趙天麟認為「是憤怒國民黨蹧蹋高雄」](https://www.fountmedia.io/article/1297)
+
 ## 谷辣斯．尤達卡
 
 - [台股暴跌　施俊吉：國安基金暫不進場，但會緊盯備戰-風傳媒](https://www.storm.mg/article/536947)
@@ -1544,6 +1698,10 @@
 
 - [迄今7公投成案 皆被告發死人連署 | 2018九合一選舉](https://udn.com/vote2018/story/12539/3413511)
 
+## 賴士葆,顧立雄
+
+- [股匯投資 | NOWnews 今日新聞](https://www.nownews.com/cat/finance/financial/)
+
 ## 賴清德
 
 - [台大校長遴選有問題 賴清德：教育部依法有權監督 - 政治 - 自由時報電子報](http://news.ltn.com.tw/news/politics/breakingnews/2510688)
@@ -1552,14 +1710,41 @@
 - [政治 | NOWnews 今日新聞](https://www.nownews.com/cat/politics/)
 - [NOWnews 今日新聞](https://www.nownews.com/?utm_source=chinapost&utm_medium=website&utm_campaign=banner-logo)
 - [救新北選情？賴神宣布停建深澳電廠](https://www.nextmag.com.tw/realtimenews/news/449480)
+- [環境生態 | 台灣英文新聞](https://www.taiwannews.com.tw/ch/cate/18)
+- [聯合新聞網：觸動未來 新識力](https://udn.com/news/index?familybar_hide)
+- [深澳燃煤電廠停建 環團：公民力量的勝利 - 中時電子報](https://www.chinatimes.com/realtimenews/20181012002521-260405)
+- [半導體射月計畫 打造台灣成AI大國](https://news.rti.org.tw/news/view/id/426355)
+- [新聞 - 自由新聞報新聞網](http://www.freedomnews.com.tw/modules/tadnews/index.php?ncsn=7)
+- [停建深澳電廠 經部：2025年補足百萬瓩供電沒問題 | 財經 | 新頭殼 Newtalk](https://newtalk.tw/news/view/2018-10-12/151767)
 
 ## 賴清德,陳美玲
 
 - [臺灣時報](http://www.twtimes.com.tw/?page=news&nid=744804)
 
+## 賴清德,顏寬恒,顧立雄
+
+- [台股反彈逾百點 財長：股市看來應該是回穩了 | 產經 | 新聞專題 | 中央社 CNA](http://www.cna.com.tw/news/aie/201810120133.aspx)
+
 ## 賴燕雪,陳翰立
 
 - [賴燕雪議員焦慮公托政策與育兒津貼的不落實-政治| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=1&id=130236)
+
+## 賴瑞隆
+
+- [放言Fount Media ｜ 搜尋](https://www.fountmedia.io/search/keyword?q=%E8%BD%89%E8%AE%8A)
+
+## 賴瑞隆,趙天麟,陳其邁,韓國瑜
+
+- [放言Fount Media ｜ 【放‧新聞】高雄成為光榮城市 賴瑞隆相信「高雄人會認同民進黨的努力」](https://www.fountmedia.io/article/1298)
+- [放言Fount Media ｜ 搜尋](https://www.fountmedia.io/search/keyword?q=%E9%AB%98%E9%9B%84)
+
+## 賴瑞隆,趙天麟,韓國瑜
+
+- [放言Fount Media ｜ 搜尋](https://www.fountmedia.io/search/keyword?q=%E9%9F%93%E5%9C%8B%E7%91%9C)
+
+## 賴瑞隆,陳其邁,韓國瑜
+
+- [放言Fount Media ｜ 搜尋](https://www.fountmedia.io/search/keyword?q=%E9%99%B3%E5%85%B6%E9%82%81)
 
 ## 賴瑞隆,陳其邁,韓國瑜,馬英九
 
@@ -1635,6 +1820,10 @@
 - [新北市 | 指傳媒 Fingermedia](http://www.fingermedia.tw/?cat=297)
 - [忠孝橋下堤防破洞孔　新北議員要求儘速改善 | 台灣好新聞 TaiwanHot.net](https://www.taiwanhot.net/?p=640691)
 
+## 陳天汶
+
+- [北區天津路服飾商圈「英廷服飾店」開幕賀客盈門 :: 新一代時報 | 平傳媒 - Fair Media](https://www.fairmedia.com.tw/%E5%8F%B0%E4%B8%AD/39578)
+
 ## 陳建年
 
 - [Taiwan Plus 東京文青市集　單日人潮破萬 | 台灣英文新聞](https://www.taiwannews.com.tw/ch/news/3537014)
@@ -1695,6 +1884,13 @@
 
 - [苗栗最大入口網站-TNN數位苗栗-苗栗旅遊 苗栗旅遊網](http://ml.tnn.tw/)
 
+## 陳金德
+
+- [地方 | 指傳媒 Fingermedia](http://www.fingermedia.tw/?cat=11)
+- [放言Fount Media ｜ 國慶晚會首次移師宜蘭  「2018藝氣風發．臺灣共好」熱情登場](https://www.fountmedia.io/article/1228)
+- [放言Fount Media ｜ 監院全數通過彈劾 陳金德 跨海聲明：「選前的敏感時刻通過彈劾，提案監委之針對性，昭然若揭！」](https://www.fountmedia.io/article/1105)
+- [放言Fount Media ｜ 搜尋](https://www.fountmedia.io/search?keyword=%E5%AE%9C%E8%98%AD&page=-1)
+
 ## 陳雙,陳雙全
 
 - [澎湖縣 | 指傳媒 Fingermedia](http://www.fingermedia.tw/?cat=6238)
@@ -1707,6 +1903,10 @@
 - [搶攻婦女支持者 韓國瑜成為「師奶殺手」 | 2018九合一選舉](https://udn.com/vote2018/story/10958/3417098)
 - [小黃司機挺韓國瑜 韓：小黃蕭條 城市經濟就動能不足 | 2018九合一選舉](https://udn.com/vote2018/story/10958/3415853)
 - [放言Fount Media ｜ 搜尋](https://www.fountmedia.io/search?keyword=%E5%8C%97%E6%BC%82%E6%97%8F&page=-1)
+
+## 韓國瑜,黃偉哲
+
+- [華視新聞網](https://news.cts.com.tw/)
 
 ## 顏曉菁
 
@@ -1771,6 +1971,10 @@
 ## 黃健庭
 
 - [自立生活旅遊網](http://www.idn-news.com/currect/content.php?catdid=7&artid=20170701abcd008)
+
+## 黃國書
+
+- [救護人員CPR不間斷  助心肌梗塞患者重生 | 生活 | 中央社 CNA](http://www.cna.com.tw/news/ahel/201810120112.aspx)
 
 ## 黃文玲
 
