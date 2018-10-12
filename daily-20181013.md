@@ -238,6 +238,10 @@
 
 - [嚴防彰化縣再度「綠化」　泛藍空前團結喊贏魏明谷10萬票 -- 上報 / 調查](https://www.upmedia.mg/news_info.php?SerialNo=49578)
 
+## 史強
+
+- [幸福、富裕、健康及深厚文化底蘊..信義鄉公所全球資訊網](http://www.shini.gov.tw/)
+
 ## 吳宏謀,楊曜,蔡英文,陳光,陳光復
 
 - [市民時報新聞 出席澎湖海灣嘉年華   蔡英文總統盼各國交換推動永續觀光的經驗](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=39281)
@@ -452,6 +456,10 @@
 
 - [動員9綠委圍攻 民進黨大陣仗「抬舉」韓國瑜 | 台灣民眾電子報](http://www.allnews.tw/?p=36032)
 
+## 張家麟
+
+- [中梵主教任命協議 學者：顯示教宗一大勝利](https://news.rti.org.tw/news/view/id/427242)
+
 ## 張廖萬堅,賴清德
 
 - [中火議題　賴揆：2023年2座燃氣機組若完成　中火4座燃煤機組退場 | 台灣好新聞 TaiwanHot.net](https://www.taiwanhot.net/?p=640984)
@@ -461,6 +469,8 @@
 - [從英特爾的情色事件說起  –  新公民議會](http://newcongress.tw?p=14412)
 - [是病毒，還是駭客，重要嗎？](https://www.digitimes.com.tw/col/article.asp?id=828)
 - [About DIGITIMES](https://www.digitimes.com.tw/dtbrief/index.asp)
+- [卑南/排灣族 來自大武山的男人 胡德夫 | PeoPo 公民新聞](https://www.peopo.org/news/378703)
+- [布農族歌聲征服全球 他感動落淚 | PeoPo 公民新聞](https://www.peopo.org/news/378625)
 
 ## 張榮志
 
@@ -518,6 +528,10 @@
 ## 曹啟鴻,潘孟安,莊瑞雄,蔡英文,蘇嘉全,蘇清泉,蘇貞昌,蘇震清,鍾佳濱,韓國瑜
 
 - [放言Fount Media ｜ 《放眼看選舉》高雄藍綠烽火燒不到屏東？潘孟安連任後，接班人壓力出現「破口」？](https://www.fountmedia.io/article/1302)
+
+## 曾俊
+
+- [曾俊欣配葛藍喬安娜默契佳 青奧網球混雙晉8強](https://news.rti.org.tw/news/view/id/427993)
 
 ## 曾銘宗,柯志恩,王育敏,蔡英文,賴清德,陳宜民
 
@@ -592,6 +606,7 @@
 ## 李敖
 
 - [udn 讀書吧 ∣ 電子書、雜誌、報紙、小說立即看](http://reading.udn.com/v2/bookMain.do?familybar_hide)
+- [udn 讀書吧 ∣ 電子書、雜誌、報紙、小說立即看](http://reading.udn.com/v2/bookMain.do)
 - [udn 讀書吧 ∣ 電子書、雜誌、報紙、小說立即看](http://reading.udn.com/v2/bookMain.do)
 - [udn 讀書吧 ∣ 電子書、雜誌、報紙、小說立即看](http://reading.udn.com/v2/bookMain.do)
 
@@ -982,6 +997,8 @@
 - [100 million計畫到台灣 沙提雅提明與學子座談](https://news.rti.org.tw/news/view/id/427955)
 - [出席玉山論壇 總統：台灣能幫亞洲 亞洲能幫台灣](https://news.rti.org.tw/news/view/id/427896)
 - [追求區域進步 總統：與理念相近國齊努力](https://news.rti.org.tw/news/view/id/427890)
+- [工商社論》一葉知秋，正視投資低迷的事實 - 中時電子報](https://www.chinatimes.com/newspapers/20181013000236-260202)
+- [教宗祝賀我國慶 外交部：台梵邦誼穩固](https://news.rti.org.tw/news/view/id/427090)
 
 ## 蔡英文,蘇嘉全
 
@@ -1067,6 +1084,8 @@
 - [深澳電廠停建　經濟部：新增機組2025年供電無虞 | 台灣英文新聞](https://www.taiwannews.com.tw/ch/news/3551152)
 - [賴清德院長宣布：同意停建深澳電廠 | 台灣英文新聞](https://www.taiwannews.com.tw/ch/news/3550830)
 - [賴清德：促轉會不因個別事件 改變公正角色 - 火線話題](https://news.rti.org.tw/hotLine/view/id/304)
+- [日報 - 中時電子報](https://www.chinatimes.com/newspapers/)
+- [「觀塘換深澳」成真... 賴揆說了算 深澳電廠不建了 - 中時電子報](https://www.chinatimes.com/newspapers/20181013000234-260202)
 
 ## 賴清德,鄭文燦,馬英九
 
