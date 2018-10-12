@@ -10,6 +10,10 @@
 
 - [遭目睹陳菊現身政院 府院同否認「和國安基金無關」 | 財經 | 新頭殼 Newtalk](https://newtalk.tw/news/view/2018-10-11/151420)
 
+## 丁守中,侯友宜,吳敦義,朱立倫,林佳龍,柯文哲,王金平,盧秀燕,蔡英文,蘇貞昌,謝長廷,賴清德,韓國瑜,馬英九,高思博,黃文玲
+
+- [名家論壇 | NOWnews 今日新聞](https://www.nownews.com/cat/forum-2/celebritycomment-forum-2/)
+
 ## 丁守中,侯友宜,吳敦義,朱立倫,林佳龍,柯文哲,王金平,盧秀燕,蔡英文,蘇貞昌,賴清德,韓國瑜,馬英九,高思博,黃文玲
 
 - [名家論壇 | NOWnews 今日新聞](https://www.nownews.com/cat/forum-2/celebritycomment-forum-2/)
@@ -120,6 +124,7 @@
 ## 侯友宜
 
 - [很怪！侯友宜民調不降反升？  專家提出3大疑點 - 政治 - 自由時報電子報](http://news.ltn.com.tw/news/politics/breakingnews/2470729)
+- [社評：中南部之生　環評制度之死 -- 上報 / 評論](https://www.upmedia.mg/news_info.php?SerialNo=49750)
 
 ## 侯友宜,劉哲彰,朱立倫
 
@@ -268,6 +273,7 @@
 
 - [兩岸 | NOWnews 今日新聞](https://www.nownews.com/cat/chinaindex/)
 - [陳建仁：尋求社會共識 逐步化解兩岸交流障礙](https://news.rti.org.tw/news/view/id/427888)
+- [兩岸 | NOWnews 今日新聞](https://www.nownews.com/cat/chinaindex/)
 
 ## 吳清,吳清基,馬英九
 
@@ -389,6 +395,14 @@
 
 - [新新聞-驚動蔡總統！中華電信爆綠營內戰](https://www.new7.com.tw/NewsView.aspx?i=TXT20181010151517YKV)
 
+## 張勝智,徐忠徹,蔡孟真,蔡岳儒
+
+- [巷弄長照站醫在劉厝　重陽敬老幸福笑CC | 台灣好新聞 TaiwanHot.net](https://www.taiwanhot.net/?p=640787)
+
+## 張勝智,李進勇,蔡岳儒,蘇治芬
+
+- [雲縣水林鄉、口湖鄉縣道路面改善　獲交通部4220萬補助 | 台灣好新聞 TaiwanHot.net](https://www.taiwanhot.net/?p=640769)
+
 ## 張博雅,蔡英文
 
 - [市民時報新聞 台巴兩國元首共同欣賞光雕展演 提前歡慶璀璨的國慶夜晚](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=39607)
@@ -456,6 +470,15 @@
 
 - [中影遭認定附隨組織銀行融資有疑慮　黨產會要求提營運計劃-風傳媒](https://www.storm.mg/article/536729)
 
+## 曾俊
+
+- [曾俊欣配葛藍喬安娜默契佳 青奧網球混雙晉8強](https://news.rti.org.tw/news/view/id/427993)
+- [曾俊欣配葛藍喬安娜默契佳 青奧網球混雙晉8強 | 運動 | 中央社 CNA](http://www.cna.com.tw/news/aspt/201810120015.aspx)
+
+## 曾銘宗,賴清德,顧立雄
+
+- [政院信心喊話 股民嗆害死散戶 - 中時電子報](https://www.chinatimes.com/newspapers/20181012000131-260301)
+
 ## 朱元宏,林佳龍,洪金福,陳瑩,馬耀‧谷木
 
 - [台中 | 原傳媒](http://www.aborigine.tw/?cat=32)
@@ -521,10 +544,15 @@
 - [udn 讀書吧 ∣ 電子書、雜誌、報紙、小說立即看](http://reading.udn.com/v2/bookMain.do)
 - [udn 讀書吧 ∣ 電子書、雜誌、報紙、小說立即看](http://reading.udn.com/v2/bookMain.do)
 - [udn 讀書吧 ∣ 電子書、雜誌、報紙、小說立即看](http://reading.udn.com/v2/bookMain.do?familybar_hide)
+- [udn 讀書吧 ∣ 電子書、雜誌、報紙、小說立即看](http://reading.udn.com/v2/bookMain.do)
 
 ## 李永福,賴岸璋,魏明谷
 
 - [市民時報新聞 金檔開花、金質結果 彰化縣檔案管理完勝紀錄 傲視全國](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=39408)
+
+## 李登輝,林洋港,蘇南成
+
+- [中華民國的命運就此改了 - 中時電子報](https://www.chinatimes.com/newspapers/20181012000249-260306)
 
 ## 李登輝,柯文哲,王世堅
 
@@ -663,6 +691,11 @@
 - [新聞 - 自由新聞報新聞網](http://www.freedomnews.com.tw/modules/tadnews/index.php?ncsn=7)
 - [男持槍朝「柯文哲」字樣假金牌猛射　 柯辦：勿激化社會間對立 -- 上報 / 焦點](https://www.upmedia.mg/news_info.php?SerialNo=49769)
 - [【市政零距離】上車就給問！　搶先看柯粉最質疑柯P什麼 -- 上報 / 調查](https://www.upmedia.mg/news_info.php?SerialNo=49687)
+- [台北市政府開放資料黑客松 | 網絡行動科技](https://netivism.com.tw/portfolio/hackathon.data.taipei)
+
+## 柯文哲,王世堅,蔡英文,韓國瑜,馬英九
+
+- [政治 | NOWnews 今日新聞](https://www.nownews.com/cat/politics/)
 
 ## 柯文哲,王世堅,韓國瑜,馬英九
 
@@ -750,6 +783,7 @@
 ## 王明
 
 - [自立生活旅遊網](http://www.idn-news.com/currect/content.php?catdid=3&artid=20140627sarlin001)
+- [【影片】從億萬股王到流浪漢，「街遊」走進「街友」的人生故事 - The News Lens 關鍵評論網](https://www.thenewslens.com/video/76893)
 
 ## 王金平,蔡英文,賴清德,馬英九
 
@@ -894,6 +928,7 @@
 - [出席玉山論壇 總統：台灣能幫亞洲 亞洲能幫台灣](https://news.rti.org.tw/news/view/id/427896)
 - [追求區域進步 總統：與理念相近國齊努力](https://news.rti.org.tw/news/view/id/427890)
 - [總統國慶演說　聚焦外交國家改革！ | 即時新聞 | 新聞 | 壹電視 NextTV](http://www.nexttv.com.tw/news/realtime/politics/12168599/%E7%B8%BD%E7%B5%B1%E5%9C%8B%E6%85%B6%E6%BC%94%E8%AA%AA%E3%80%80%E8%81%9A%E7%84%A6%E5%A4%96%E4%BA%A4%E5%9C%8B%E5%AE%B6%E6%94%B9%E9%9D%A9%EF%BC%81)
+- [國際 | NOWnews 今日新聞](https://www.nownews.com/cat/global/)
 
 ## 蔡英文,蘇嘉全
 
@@ -910,6 +945,10 @@
 
 - [2018國慶晚會在宜蘭　蔡英文：沒有任何挑戰是大家無法克服 | 台灣好新聞 TaiwanHot.net](https://www.taiwanhot.net/?p=640254)
 
+## 蔡英文,謝長廷,賴清德
+
+- [觀點 | NOWnews 今日新聞](https://www.nownews.com/cat/forum-2/)
+
 ## 蔡英文,賴清德
 
 - [自立晚報 - �](http://www.idn-news.com/index.php)
@@ -925,6 +964,7 @@
 ## 蔡英文,陳水扁,馬英九
 
 - [臺灣時報](http://www.twtimes.com.tw/index.php?page=news&ntype=62)
+- [國際經緯：中美統獨交匯下的蔡式國慶演說  -- 上報 / 評論](https://www.upmedia.mg/news_info.php?SerialNo=49771)
 
 ## 蔡英文,韓國瑜
 
@@ -940,6 +980,10 @@
 ## 蔣萬安
 
 - [公視新聞網](https://news.pts.org.tw/article/409397)
+
+## 蕭文龍
+
+- [11 | 十月 | 2018 | 指傳媒 Fingermedia](http://www.fingermedia.tw/?m=20181011)
 
 ## 蘇貞昌
 
@@ -1079,6 +1123,10 @@
 
 - [《被誤解的台灣古地圖》：一窺歐洲古地圖中〈臺灣創世紀〉的混沌亂象 - The News Lens 關鍵評論網](https://www.thenewslens.com/article/105465)
 
+## 陳永昌
+
+- [全球股災蔓延 分析師仍看好長期成長態勢 | 證券 | 新聞專題 | 中央社 CNA](http://www.cna.com.tw/news/asc/201810120018.aspx)
+
 ## 陳永福
 
 - [關切新店山上社區居民交通　新北議員：捷運接駁事前須規劃配套 | 台灣好新聞 TaiwanHot.net](https://www.taiwanhot.net/?p=640827)
@@ -1099,6 +1147,7 @@
 
 - [新新聞-專欄評論](https://www.new7.com.tw/talk/)
 - [「幫我回家」取材6影片！　綠轟韓國瑜切割 | 即時新聞 | 新聞 | 壹電視 NextTV](http://www.nexttv.com.tw/news/realtime/politics/12169022/%E3%80%8C%E5%B9%AB%E6%88%91%E5%9B%9E%E5%AE%B6%E3%80%8D%E5%8F%96%E6%9D%906%E5%BD%B1%E7%89%87%EF%BC%81%E3%80%80%E7%B6%A0%E8%BD%9F%E9%9F%93%E5%9C%8B%E7%91%9C%E5%88%87%E5%89%B2)
+- [韓國瑜直播第2彈　「爆炸頭」同框沈玉琳　 | 即時新聞 | 新聞 | 壹電視 NextTV](http://www.nexttv.com.tw/news/realtime/politics/12169443/%E9%9F%93%E5%9C%8B%E7%91%9C%E7%9B%B4%E6%92%AD%E7%AC%AC2%E5%BD%88%E3%80%80%E3%80%8C%E7%88%86%E7%82%B8%E9%A0%AD%E3%80%8D%E5%90%8C%E6%A1%86%E6%B2%88%E7%8E%89%E7%90%B3)
 
 ## 顏曉菁
 
@@ -1109,12 +1158,14 @@
 - [台股崩跌摜破萬點　顧立雄：投資人應慎選個股、逢低承接-風傳媒](https://www.storm.mg/article/536723)
 - [產業動態 | NOWnews 今日新聞](https://www.nownews.com/cat/finance/industry/)
 - [Taiwan stock market suffers largest one-... | Taiwan News](https://www.taiwannews.com.tw/en/news/3549815)
+- [股匯投資 | NOWnews 今日新聞](https://www.nownews.com/cat/finance/financial/)
 
 ## 馬英九
 
 - [臺灣時報](http://www.twtimes.com.tw/index.php?page=news&ntype=1)
 - [臺灣時報](http://www.twtimes.com.tw/?page=news&nid=744971)
 - [臺灣時報](http://www.twtimes.com.tw/?page=news&nid=745165)
+- [【沈春華關鍵秀】前行政院長張善政：我懷念「與民眾互動」，而非「政治」 - The News Lens 關鍵評論網](https://www.thenewslens.com/video/70799)
 
 ## 馬英九,黃馨,黃馨慧
 
