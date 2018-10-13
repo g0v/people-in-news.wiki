@@ -1,3 +1,7 @@
+## Kawlo．Iyun．Pacidal,Kolas Yotaka,Sra．Kacaw,Sufin．Siluko,Uliw．Qaljupayare,何欣純,余宛如,劉世芳,劉建國,劉櫂豪,吳志揚,吳思瑤,吳焜裕,吳玉琴,吳琪銘,吳秉叡,呂孫綾,呂玉玲,周春米,周陳秀霞,姚文智,孔文吉,尤美女,廖國棟,張宏陸,張廖萬堅,張麗善,徐志榮,徐榛蔚,徐永明,施義芳,曾銘宗,李俊俋,李彥秀,李昆澤,李鴻鈞,李麗芬,林俊憲,林岱樺,林德福,林昶佐,林淑芬,林為洲,林靜儀,林麗蟬,柯建銘,柯志恩,楊曜,楊鎮浯,段宜康,江啟臣,江永昌,洪宗熠,洪慈庸,王定宇,王惠美,王榮璋,王育敏,王金平,盧秀燕,管碧玲,簡東明,羅明才,羅致政,莊瑞雄,葉宜津,蔡其昌,蔡培慧,蔡易餘,蔡適應,蔣乃辛,蔣萬安,蕭美琴,蘇嘉全,蘇巧慧,蘇治芬,蘇震清,許智傑,許毓仁,許淑華,谷辣斯．尤達卡,費鴻泰,賴士葆,賴瑞隆,趙天麟,趙正宇,邱志偉,邱泰源,邱議瑩,郭正亮,鄭天財,鄭寶清,鄭運鵬,鍾佳濱,鍾孔炤,陳亭妃,陳其邁,陳學聖,陳宜民,陳怡潔,陳明文,陳曼麗,陳歐珀,陳瑩,陳秀霞,陳素月,陳賴素美,陳超明,陳雪生,顏寬恒,馬文君,高志鵬,高潞．以用．巴魕剌,高金素梅,黃偉哲,黃國昌,黃國書,黃昭順,黃秀芳
+
+- [【國會直播】透明國會　立院直播在《上報》 -- 上報 / 焦點](https://www.upmedia.mg/news_info.php?SerialNo=1191)
+
 ## Kolas Yotaka
 
 - [原點 | 原傳媒](http://www.aborigine.tw/?cat=2231)
@@ -230,6 +234,10 @@
 
 - [市民時報新聞 蔡英文總統訪視安捷飛航訓練中心](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=39148)
 
+## 劉良彬,張榮味,張麗善,徐榛蔚,林保光,林光榮,林滄敏,段宜康,蘇明輝,蘇有仁,許阿勇,趙一先,韓國瑜,顏清標,馬英九,魏明谷
+
+- [選前官司是福是禍？ 特別費沒扳倒馬英九 韓國瑜見招拆招 | 互動看政經 | 多媒體看時事 | 時事話題](https://theme.udn.com/theme/story/6773/3419315)
+
 ## 卓伯源,吳敦義,周清玉,朱立倫,林佳龍,林滄敏,林錫山,王惠美,王金平,盧秀燕,翁金珠,馬英九,魏明谷
 
 - [新新聞-決戰中台灣，綠占行政優勢、藍靠吳朱馬王黏合派系](https://www.new7.com.tw/NewsView.aspx?i=TXT201810101517362ZZ)
@@ -300,6 +308,7 @@
 - [兩岸 | NOWnews 今日新聞](https://www.nownews.com/cat/chinaindex/)
 - [臺灣時報](http://www.twtimes.com.tw/index.php?page=news&ntype=1)
 - [臺灣時報](http://www.twtimes.com.tw/index.php?page=news&ntype=1)
+- [臺灣時報](http://www.twtimes.com.tw/?page=news&nid=745308#)
 
 ## 吳敦義,陳其邁,韓國瑜
 
@@ -308,6 +317,10 @@
 ## 吳敦義,陳學聖
 
 - [吳敦義：國民黨想重返執政 需2018先拚出好成績 | 政治 | 中央社 CNA](http://www.cna.com.tw/news/aipl/201810120097.aspx)
+
+## 吳淑娟
+
+- [台灣隱形冠軍—舒耐潔 天然有機清潔劑外銷10國 | 天然清潔用品 | 天然環保洗潔劑 | 100%天然有機清潔劑 | 大紀元](http://www.epochtimes.com/b5/18/10/11/n10776388.htm)
 
 ## 吳清,吳清基,馬英九
 
@@ -367,6 +380,10 @@
 
 - [賴清德讚姚文智 能整治愛河就能解決大巨蛋 | 地方 | 中央社 CNA](http://www.cna.com.tw/news/aloc/201810120357.aspx)
 
+## 周清玉,姚嘉文,施義芳,洪宗熠,王惠美,蔡英文,賴清德,邱建富,魏明谷,黃振彥,黃文玲
+
+- [蔡英文今晚彰化鹿港輔選 警方首度不交通管制 | 法律前線 | 社會 | 聯合新聞網](https://udn.com/news/story/7321/3419413)
+
 ## 周錫瑋,朱立倫
 
 - [市民時報新聞 萬面國旗慶雙十 朱立倫與市民共同升旗](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=39657)
@@ -410,6 +427,10 @@
 ## 姚文智,蔡英文,高嘉瑜
 
 - [【內幕】姚人多救援姚文智　「不能打贏選戰，但至少不要被嘲笑」 -- 上報 / 調查](https://www.upmedia.mg/news_info.php?SerialNo=46148)
+
+## 孫大千,蔡英文,蘇貞昌,鄭文燦
+
+- [切割藻礁？孫大千：蔡政府上演「赤裸裸的背叛」 | 環評效力受質疑 | 要聞 | 聯合新聞網](https://udn.com/news/story/12545/3419412)
 
 ## 孫明德,蔡英文
 
@@ -463,6 +484,7 @@
 ## 張廖萬堅,賴清德
 
 - [中火議題　賴揆：2023年2座燃氣機組若完成　中火4座燃煤機組退場 | 台灣好新聞 TaiwanHot.net](https://www.taiwanhot.net/?p=640984)
+- [中火2023年改燒天然氣 賴揆：4部燃煤機組退場 | 賴清德 | 大紀元](http://www.epochtimes.com/b5/18/10/12/n10779241.htm)
 
 ## 張忠謀
 
@@ -488,6 +510,10 @@
 
 - [撇「偏袒」一說　張花冠祝福吳、拉抬翁戰縣長 | 即時新聞 | 新聞 | 壹電視 NextTV](http://www.nexttv.com.tw/news/realtime/politics/12169879/%E6%92%87%E3%80%8C%E5%81%8F%E8%A2%92%E3%80%8D%E4%B8%80%E8%AA%AA%E3%80%80%E5%BC%B5%E8%8A%B1%E5%86%A0%E7%A5%9D%E7%A6%8F%E5%90%B3%E3%80%81%E6%8B%89%E6%8A%AC%E7%BF%81%E6%88%B0%E7%B8%A3%E9%95%B7)
 
+## 張靜,蔡英文,蘇貞昌,賴清德,鄭文燦,饒慶鈴,饒穎奇,黃煌雄
+
+- [觀點 | NOWnews 今日新聞](https://www.nownews.com/cat/forum-2/)
+
 ## 張麗善,游振雄,翁章梁,蔡秋蘭,蘇煥智
 
 - [臺灣時報](http://www.twtimes.com.tw/index.php?page=news&ntype=14)
@@ -499,6 +525,10 @@
 - [市民時報新聞 內政部長徐國勇出席台南市仁德特27號道路東段工程動土祈福典禮](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=39383)
 - [市民時報新聞 徐國勇視察高雄新市鎮 力促第二科學園區加速開發](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=39089)
 - [自立生活旅遊網](http://www.idn-news.com/currect/content.php?catdid=1&artid=20181006li001)
+
+## 徐國勇,李應元,江永昌,賴清德
+
+- [賴清德宣布：停止興建深澳電廠 | 深澳電廠急喊卡 | 要聞 | 聯合新聞網](https://udn.com/news/story/12525/3417701)
 
 ## 徐國勇,蔡英文
 
@@ -521,6 +551,10 @@
 - [苗栗縣 | 指傳媒 Fingermedia](http://www.fingermedia.tw/?cat=1500)
 - [中彰投苗SBIR聯合成果展 聚焦創意與競爭力 | 台灣民眾電子報](http://www.allnews.tw/?p=37761)
 
+## 戴寧,涂醒哲,王美惠,蔡文旭
+
+- [雲嘉南首座共融式遊戲場12日正式啟用了 | 嘉義市文化公園 | 大紀元](http://www.epochtimes.com/b5/18/10/12/n10779124.htm)
+
 ## 曹啟鴻
 
 - [〈時評〉地熱發電併網備案   能源局卡關近三個月 | 台灣英文新聞](https://www.taiwannews.com.tw/ch/news/3515875)
@@ -532,6 +566,7 @@
 ## 曾俊
 
 - [曾俊欣配葛藍喬安娜默契佳 青奧網球混雙晉8強](https://news.rti.org.tw/news/view/id/427993)
+- [青奧／曾俊欣、葛藍喬安娜 網球混雙晉級 | 大紀元](http://www.epochtimes.com/b5/18/10/12/n10779294.htm)
 
 ## 曾銘宗,柯志恩,王育敏,蔡英文,賴清德,陳宜民
 
@@ -554,6 +589,7 @@
 - [市民時報新聞 睽違十五年重返台灣 新板希爾頓隆重開幕](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=39514)
 - [市民時報新聞 新北平溪天燈節熱鬧登場](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=39170)
 - [市民時報新聞 東北角打卡新景點 瑞芳運動公園明年七月完工](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=38125)
+- [入秋新北山藥豐收  雙溪美食饗宴10/21登場 | 朱立倫 | 大紀元](http://www.epochtimes.com/b5/18/10/12/n10779173.htm)
 
 ## 朱立倫,林奕華
 
@@ -609,10 +645,19 @@
 - [udn 讀書吧 ∣ 電子書、雜誌、報紙、小說立即看](http://reading.udn.com/v2/bookMain.do)
 - [udn 讀書吧 ∣ 電子書、雜誌、報紙、小說立即看](http://reading.udn.com/v2/bookMain.do)
 - [udn 讀書吧 ∣ 電子書、雜誌、報紙、小說立即看](http://reading.udn.com/v2/bookMain.do)
+- [udn 讀書吧 ∣ 電子書、雜誌、報紙、小說立即看](http://reading.udn.com/v2/bookMain.do?familybar_hide)
 
 ## 李明哲
 
 - [UN將審中國人權　採用台NGO示警「被失蹤」現象報告 -- 上報 / 調查](https://www.upmedia.mg/news_info.php?SerialNo=49847)
+
+## 李智
+
+- [關於我們 | 上報 Up Media](https://www.upmedia.mg/about.php)
+
+## 李智,洪雪文,蔡英文,郭琇琮,陳勤
+
+- [社評：台灣人其實不關心轉型正義 -- 上報 / 評論](https://www.upmedia.mg/news_info.php?SerialNo=49633)
 
 ## 李永福,賴岸璋,魏明谷
 
@@ -743,6 +788,10 @@
 
 - [市民時報新聞 賴清德出席新竹公園麗池園林暨玻工館啟用典禮](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=39362)
 
+## 林毅
+
+- [中共滲透國際組織：哪些領導被它推上台 | 孟宏偉 | 大紀元](http://www.epochtimes.com/b5/18/10/12/n10780076.htm)
+
 ## 林淑芬,王育敏,管碧玲,蔡正元,蔡英文,邱毅
 
 - [王育敏：這樣的不分區立委，你還要嗎？  –  新公民議會](http://newcongress.tw/?p=5724)
@@ -789,6 +838,10 @@
 
 - [宗教儀式 | NOWnews 今日新聞](https://www.nownews.com/cat/culture/bobee/bobee_religious_ceremony/)
 
+## 林長春
+
+- [歐美制裁中共「天網」 香港被列入禁運名單 | 人權問題 | 天網工程 | 監控 | 大紀元](http://www.epochtimes.com/b5/18/10/5/n10762347.htm)
+
 ## 林麗蟬,高建智
 
 - [市民時報新聞 世界留台校友聯總訪台 吳新興賀李子松當選總會長](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=39100)
@@ -812,6 +865,8 @@
 - [華爾街之狼 — 金錢是罪惡，還是德性？  –  新公民議會](http://newcongress.tw/?p=1136)
 - [牛津報告(一)：台灣內部的社群網戰，選戰及假新聞  –  新公民議會](http://newcongress.tw/?p=10925)
 - [台北市政府開放資料黑客松 | 網絡行動科技](https://netivism.com.tw/portfolio/hackathon.data.taipei)
+- [敬老金補助計程車費？ 柯文哲：還在評估 | 老人 | 大紀元](http://www.epochtimes.com/b5/18/10/12/n10779161.htm)
+- [柯文哲：其他人競選 都到處去收一大堆錢 | 九合一選戰焦點 | 要聞 | 聯合新聞網](https://udn.com/news/story/10958/3419410)
 
 ## 柯文哲,柯貞竹
 
@@ -999,12 +1054,27 @@
 - [追求區域進步 總統：與理念相近國齊努力](https://news.rti.org.tw/news/view/id/427890)
 - [工商社論》一葉知秋，正視投資低迷的事實 - 中時電子報](https://www.chinatimes.com/newspapers/20181013000236-260202)
 - [教宗祝賀我國慶 外交部：台梵邦誼穩固](https://news.rti.org.tw/news/view/id/427090)
+- [Indonesian envoy to Taiwan thanks government ... | Taiwan News](https://www.taiwannews.com.tw/en/news/3541619)
+- [Taiwan pledges to support Indonesia after Lom... | Taiwan News](https://www.taiwannews.com.tw/en/news/3501288)
+- [Taiwan donates to Guatemala volcano disaster ... | Taiwan News](https://www.taiwannews.com.tw/en/news/3450058)
+- [蔡英文國慶談話 美國務院引彭斯演說讚許台灣 | 國慶演說 | 大紀元](http://www.epochtimes.com/b5/18/10/11/n10775640.htm)
+- [網站導覽](https://www.president.gov.tw/Page/24)
+- [焦點議題>重要談話>總覽](https://www.president.gov.tw/Issue/138)
+- [焦點議題>司法改革>總覽](https://www.president.gov.tw/Issue/141)
+- [焦點議題>轉型正義>總覽](https://www.president.gov.tw/Issue/142)
+- [焦點議題>原民正義>總覽](https://www.president.gov.tw/Issue/143)
+- [焦點議題>人權>總覽](https://www.president.gov.tw/Issue/144)
+- [焦點議題>兩岸>總覽](https://www.president.gov.tw/Issue/145)
+- [焦點議題>外交>總覽](https://www.president.gov.tw/Issue/147)
+- [焦點議題>前瞻基礎建設>總覽](https://www.president.gov.tw/Issue/334)
+- [蔡英文總統](https://www.president.gov.tw/Page/40)
 
 ## 蔡英文,蘇嘉全
 
 - [花蓮縣 | 指傳媒 Fingermedia](http://www.fingermedia.tw/?cat=1435)
 - [市民時報新聞 軍禮歡迎聖露西亞總理　蔡英文總統：台露邦誼永固](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=39630)
 - [TWIMI | 獨立媒體](http://blog.twimi.net/)
+- [蔡英文：中共文攻武嚇 嚴重挑戰台海和平 | 國慶 | 國慶演說 | 國慶談話 | 大紀元](http://www.epochtimes.com/b5/18/10/10/n10773370.htm)
 
 ## 蔡英文,蘇貞昌,謝長廷,賴清德,鄭文燦,饒慶鈴,饒穎奇,黃煌雄
 
@@ -1027,6 +1097,10 @@
 
 - [民進黨要韓國瑜為北漂影片道歉 | 台灣民眾電子報](http://www.allnews.tw/?p=37762)
 
+## 蔡英文,陳家欽
+
+- [台駐美警官榮獲國際警察菁英領袖獎 | 林少凡 | 國際警察首長協會 | 大紀元](http://www.epochtimes.com/b5/18/10/12/n10779656.htm)
+
 ## 蔡英文,陳水扁,馬英九
 
 - [臺灣時報](http://www.twtimes.com.tw/index.php?page=news&ntype=62)
@@ -1035,6 +1109,7 @@
 
 - [選黨不選人時代已過　民進黨員潘金英公開力挺韓國瑜 -- 上報 / 焦點](https://www.upmedia.mg/news_info.php?SerialNo=49850)
 - [【幫我回家】自製影片挺韓國瑜　「北漂青年」心酸引熱議 -- 上報 / 焦點](https://www.upmedia.mg/news_info.php?SerialNo=49618)
+- [「窮到發慌」道盡青年心聲 何啟聖：確定韓可拿下高雄 | 九合一選戰焦點 | 要聞 | 聯合新聞網](https://udn.com/news/story/7327/3408377)
 
 ## 蔡英文,馬英九
 
@@ -1086,6 +1161,8 @@
 - [賴清德：促轉會不因個別事件 改變公正角色 - 火線話題](https://news.rti.org.tw/hotLine/view/id/304)
 - [日報 - 中時電子報](https://www.chinatimes.com/newspapers/)
 - [「觀塘換深澳」成真... 賴揆說了算 深澳電廠不建了 - 中時電子報](https://www.chinatimes.com/newspapers/20181013000234-260202)
+- [Shen'ao power plant plan shelved: premier | The China Post](https://chinapost.nownews.com/20181012-439084)
+- [觀塘上深澳下 學者：環評制度受重創 | 環評效力受質疑 | 要聞 | 聯合新聞網](https://udn.com/news/story/12545/3419415)
 
 ## 賴清德,鄭文燦,馬英九
 
@@ -1096,6 +1173,7 @@
 - [公視新聞網](https://news.pts.org.tw/article/409520)
 - [Activists applauds decision to scrap Shen'ao expansion plan | Society | FocusTaiwan Mobile - CNA English News](http://m.focustaiwan.tw/news/asoc/201810120017.aspx)
 - [深澳電廠停建 環署樂觀其成環團持續監督](https://news.rti.org.tw/news/view/id/428053)
+- [Activists applauds decision to scrap Shen'ao expansion plan | The China Post](https://chinapost.nownews.com/20181012-439096)
 
 ## 賴燕雪,陳翰立
 
@@ -1161,6 +1239,7 @@
 ## 陳其邁,韓國瑜
 
 - [黨產會保庇？高雄雙雄到底誰該斷奶 | 台灣民眾電子報](http://www.allnews.tw/?p=37514)
+- [斷國民黨奶水？ 韓國瑜：駐高1年多黨的奶水都沒吸到 | 九合一選戰焦點 | 要聞 | 聯合新聞網](https://udn.com/news/story/6656/3414751)
 
 ## 陳啟能
 
@@ -1253,6 +1332,10 @@
 ## 黃健庭
 
 - [自立生活旅遊網](http://www.idn-news.com/currect/content.php?catdid=7&artid=20170701abcd008)
+
+## 黃天
+
+- [【岳飛傳】收復建康 岳家軍首次大捷 | 千古神將岳飛傳 | 韓世忠 | 宋高宗 | 大紀元](http://www.epochtimes.com/b5/18/10/4/n10761106.htm)
 
 ## 黃文玲
 
