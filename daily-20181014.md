@@ -63,6 +63,10 @@
 
 - [放言Fount Media ｜ 《放眼看選舉》侯友宜為何不辯論？何博文：因為他沒有能源政策的想法！](https://www.fountmedia.io/article/1306)
 
+## 何博文,管碧玲,翁瑞珠,趙天麟,邱議瑩,陳其邁,黃秋
+
+- [黃秋英陳其邁設總部 攜手拚凍蒜 | 台灣民眾電子報](http://www.allnews.tw/?p=37507)
+
 ## 何敏誠,林佳龍,邱素貞,黃國書
 
 - [市民時報新聞 舊城新生博覽會首場台中火車站登場 民眾齊聚觀賞車站舊事](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=39551)
@@ -143,6 +147,14 @@
 
 - [翻盤有望 高市農會易幟 改挺韓國瑜 | 台灣民眾電子報](http://www.allnews.tw/?p=36682)
 
+## 劉世芳,邱志偉,邱議瑩,鍾孔炤,陳其邁,陳文川
+
+- [高雄臨時站16年功臣身退！ 上千鐵道迷歡送 - 中時電子報](https://www.chinatimes.com/realtimenews/20181013003159-260405)
+
+## 劉世芳,陳其邁
+
+- [陳其邁擘畫高雄未來十年路網 | 台灣民眾電子報](http://www.allnews.tw/?p=37787)
+
 ## 劉德林,朱挺玗,李眉蓁,童燕珍,邱于軒,陳其邁,陳美雅,陳麗娜,韓國瑜
 
 - [不抹黑就不會選舉？「賭」綠不敢出來「直球對決」說亮話 | 台灣民眾電子報](http://www.allnews.tw/?p=36113)
@@ -190,6 +202,7 @@
 ## 吳敦義,蔡英文,馬英九
 
 - [兩岸 | NOWnews 今日新聞](https://www.nownews.com/cat/chinaindex/)
+- [陳建仁：尋求社會共識 逐步化解兩岸交流障礙](https://news.rti.org.tw/news/view/id/427888)
 
 ## 吳敦義,陳其邁,韓國瑜
 
@@ -234,6 +247,10 @@
 ## 夷將．拔路兒,曾華德,蔡英文,雲天寶
 
 - [市民時報新聞 蔡英文總統主持總統府原住民族歷史正義與轉型正義委員會第7次委員會議](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=39305)
+
+## 姚文智,彭明敏,林右昌,蘇貞昌,陳亭妃,黃偉哲
+
+- [沃草國會無雙 | 沃草國會無雙](https://musou.tw/focuses/1515)
 
 ## 姚文智,林佳龍,林右昌,林智堅,林靜儀,柯文哲,蔡英文,謝長廷,賴清德,郭正亮,鄭文燦,鄭麗君,陳水扁,魏明谷
 
@@ -297,6 +314,10 @@
 
 - [動員9綠委圍攻 民進黨大陣仗「抬舉」韓國瑜 | 台灣民眾電子報](http://www.allnews.tw/?p=36032)
 
+## 張天欽,陳學聖,馬英九,黃煌雄
+
+- [政治 | NOWnews 今日新聞](https://www.nownews.com/cat/politics/)
+
 ## 張廖萬堅,賴清德
 
 - [中火議題　賴揆：2023年2座燃氣機組若完成　中火4座燃煤機組退場 | 台灣好新聞 TaiwanHot.net](https://www.taiwanhot.net/?p=640984)
@@ -306,6 +327,10 @@
 - [從英特爾的情色事件說起  –  新公民議會](http://newcongress.tw?p=14412)
 - [是病毒，還是駭客，重要嗎？](https://www.digitimes.com.tw/col/article.asp?id=828)
 - [About DIGITIMES](https://www.digitimes.com.tw/dtbrief/index.asp)
+
+## 張花冠
+
+- [嘉縣長青才藝與運動功夫展演觀摩會　展現「不老孩童」精神活力 | 台灣好新聞 TaiwanHot.net](https://www.taiwanhot.net/?p=641409)
 
 ## 張靜,蔡英文,蘇貞昌,賴清德,鄭文燦,饒慶鈴,饒穎奇,黃煌雄
 
@@ -332,6 +357,7 @@
 ## 徐耀昌
 
 - [苗栗縣 | 指傳媒 Fingermedia](http://www.fingermedia.tw/?cat=1500)
+- [流感疫苗10/15開打　徐耀昌籲苗栗鄉親及早施打 | 台灣好新聞 TaiwanHot.net](https://www.taiwanhot.net/?p=641394)
 
 ## 曹啟鴻,潘孟安,莊瑞雄,蔡英文,蘇嘉全,蘇清泉,蘇貞昌,蘇震清,鍾佳濱,韓國瑜
 
@@ -362,6 +388,7 @@
 ## 朱立倫,柯文哲,蔡英文,陳水扁
 
 - [上報UpMedia | 調查 相關的文章第1頁](https://www.upmedia.mg/news_list.php?Type=1)
+- [RSS全站訂閱 | 上報 Up Media](https://www.upmedia.mg/rss.php)
 
 ## 朱立倫,蘇貞昌,賴清德
 
@@ -415,6 +442,7 @@
 ## 李敖
 
 - [udn 讀書吧 ∣ 電子書、雜誌、報紙、小說立即看](http://reading.udn.com/v2/bookMain.do)
+- [udn 讀書吧 ∣ 電子書、雜誌、報紙、小說立即看](http://reading.udn.com/v2/bookMain.do)
 
 ## 李新,蔡英文
 
@@ -467,6 +495,10 @@
 
 - [新新聞-讓公投案出現大量死亡連署的原因竟是……](https://www.new7.com.tw/NewsView.aspx?t=TOP&i=TXT201810111416125OO)
 
+## 林佳龍,盧秀燕,賴清德,顏寬恒
+
+- [盧秀燕批賴揆玩文字遊戲 | 台灣民眾電子報](http://www.allnews.tw/?p=37791)
+
 ## 林俊傑
 
 - [Yahoo TV開台 同慶《佼心食堂》破3千萬瀏覽量 - 中時電子報](https://www.chinatimes.com/realtimenews/20160809015830-260404)
@@ -482,6 +514,10 @@
 ## 林右昌,陳惠敏
 
 - [沃草國會無雙 | 沃草國會無雙](https://musou.tw/focuses/1518)
+
+## 林姿妙,江聰淵,陳歐珀,陳金德
+
+- [地方 | 指傳媒 Fingermedia](http://www.fingermedia.tw/?cat=11)
 
 ## 林建隆
 
@@ -522,6 +558,10 @@
 ## 林瑞圖,柯文哲,秦慧珠
 
 - [放言Fount Media ｜ 逐漸看不見白色與進步的「偽白色力量」](https://www.fountmedia.io/article/1288)
+
+## 林瑩蓉
+
+- [林瑩蓉議員爭取左營高鐵站成為高雄新門戶  楠梓鐵路立體化解除「楠梓百慕達」迷航的危機 | 台灣民眾電子報](http://www.allnews.tw/?p=36793)
 
 ## 林生
 
@@ -584,6 +624,7 @@
 ## 柯文哲,韓國瑜
 
 - [放言Fount Media ｜ 【鳳陪到底】北漂族真的可以救國民黨高雄選情？](https://www.fountmedia.io/article/1292)
+- [藍白合作？傳替韓國瑜站台　柯：沒計畫 | 即時新聞 | 新聞 | 壹電視 NextTV](http://www.nexttv.com.tw/news/realtime/politics/12170089/%E8%97%8D%E7%99%BD%E5%90%88%E4%BD%9C%EF%BC%9F%E5%82%B3%E6%9B%BF%E9%9F%93%E5%9C%8B%E7%91%9C%E7%AB%99%E5%8F%B0%E3%80%80%E6%9F%AF%EF%BC%9A%E6%B2%92%E8%A8%88%E7%95%AB)
 
 ## 柯文哲,黃文玲
 
@@ -602,6 +643,7 @@
 
 - [政策大轉彎　賴清德宣布：停止興建深澳電廠 | 台灣好新聞 TaiwanHot.net](https://www.taiwanhot.net/?p=640923)
 - [放言Fount Media ｜ 深澳電廠爭議多時賴清德宣布：停止興建](https://www.fountmedia.io/article/1300)
+- [賴清德：同意停建深澳電廠 | 台灣民眾電子報](http://www.allnews.tw/?p=37794)
 
 ## 沈英章,陳其邁
 
@@ -614,6 +656,10 @@
 ## 潘孟安
 
 - [活動 | 原傳媒](http://www.aborigine.tw/?cat=51)
+- [推廣產銷履歷　屏縣辦千人種豆活動 | 台灣好新聞 TaiwanHot.net](https://www.taiwanhot.net/?p=641391)
+- [國慶花車遊行 屏東絢櫻揚帆 | 台灣民眾電子報](http://www.allnews.tw/?p=37235)
+- [屏東原住民族收穫節  千禧公園原汁登場 | PeoPo 公民新聞](https://www.peopo.org/news/374551)
+- [屏東好物推農產精品「鳳」凰「芋」飛 | PeoPo 公民新聞](https://www.peopo.org/news/366289)
 
 ## 王惠美,魏明谷,黃文玲
 
@@ -664,6 +710,10 @@
 
 - [華府傳真：那別在莫健與高碩泰西裝口袋的福花 -- 上報 / 評論](https://www.upmedia.mg/news_info.php?SerialNo=49856)
 
+## 蔡培慧
+
+- [副總統參加稻草工藝節 讚草鞋編織出類拔萃](https://news.rti.org.tw/news/view/id/427323)
+
 ## 蔡英文
 
 - [Weiwuying's opening symbolizes Taiwan's 'space democratization': Tsai | Culture | FocusTaiwan Mobile - CNA English News](http://m.focustaiwan.tw/news/aedu/201810130012.aspx)
@@ -703,6 +753,9 @@
 - [參訪聖本篤修道院  陳建仁：14日面邀教宗訪台 | 政治 | 重點新聞 | 中央社 CNA](http://www.cna.com.tw/news/firstnews/201810130199.aspx)
 - [Caochangqing.com](http://caochangqing.com/big5/index.php?dispmode=0)
 - [新新聞-馮世寬的國防院成候將直達車  小英搞軍中凱校？](https://www.new7.com.tw/NewsView.aspx?t=TOP&i=TXT20181011141828BAJ)
+- [Taiwan will not deport Chinese asylum seeking... | Taiwan News](https://www.taiwannews.com.tw/en/news/3551445)
+- [參訪聖本篤修道院 陳建仁：14日面邀教宗訪台](https://news.rti.org.tw/news/view/id/428168)
+- [啟程訪梵 副總統：將邀教宗訪台 深化邦誼](https://news.rti.org.tw/news/view/id/427982)
 
 ## 蔡英文,蘇嘉全
 
@@ -727,6 +780,10 @@
 ## 蔡英文,鄭麗君
 
 - [全球最大單一屋頂劇院高雄啓用！蔡英文：衛武營象徵文化平權、空間解嚴 | 台灣英文新聞](https://www.taiwannews.com.tw/ch/news/3551705)
+
+## 蔡英文,陳其邁,韓國瑜
+
+- [民進黨要韓國瑜為北漂影片道歉 | 台灣民眾電子報](http://www.allnews.tw/?p=37762)
 
 ## 蔡英文,韓國瑜
 
@@ -773,6 +830,10 @@
 - [Activists applauds decision to scrap Shen'ao expansion plan | Society | FocusTaiwan Mobile - CNA English News](http://m.focustaiwan.tw/news/asoc/201810120017.aspx)
 - [Activists applauds decision to scrap Shen'ao expansion plan | The China Post](https://chinapost.nownews.com/20181012-439096)
 
+## 趙天麟,陳其邁
+
+- [挺真的！陳其邁趙天麟與蔡鴻瑋拍宣傳照                         「相信高雄，邁向宏偉」有兩大咖加持聲勢再看漲！ | 台灣民眾電子報](http://www.allnews.tw/?p=36161)
+
 ## 連戰
 
 - [軍公教有三種！  –  新公民議會](http://newcongress.tw/?p=7445)
@@ -793,6 +854,8 @@
 ## 鄭文燦
 
 - [市民時報新聞 鄭文燦出席八德區2-1埤塘景觀美化工程啟用典禮](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=39411)
+- [桃園資源回收 繳出好成績 | 台灣民眾電子報](http://www.allnews.tw/?p=37846)
+- [桃園資源回收 繳出好成績 | 台灣民眾電子報](http://www.allnews.tw/?p=37846&variant=zh-hant)
 
 ## 鄭雅文
 
@@ -864,6 +927,10 @@
 
 - [華視新聞網](https://news.cts.com.tw/)
 
+## 顏曉菁
+
+- [顏曉菁議員要求補足道路養護經費改善「天坑」「天堂路」提升道路品質給市民安全的道路 | 台灣民眾電子報](http://www.allnews.tw/?p=36803)
+
 ## 高建智
 
 - [市民時報新聞 吳新興鼓勵北美台商使用並推廣僑胞卡](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=39295)
@@ -890,6 +957,11 @@
 ## 黃健庭
 
 - [自立生活旅遊網](http://www.idn-news.com/currect/content.php?catdid=7&artid=20170701abcd008)
+- [東縣黃縣長8日參觀南方以南－南迴藝術計劃 讚賞創作者理念並期加強指引標識 | PeoPo 公民新聞](https://www.peopo.org/news/372545)
+
+## 黃嫈珺
+
+- [嘉義》朴子市長選情震撼彈！民進黨里長力挺無黨籍參選人 - 中時電子報](https://www.chinatimes.com/realtimenews/20181013003017-260407)
 
 ## 黃文玲
 
