@@ -2,6 +2,10 @@
 
 - [【國會直播】透明國會　立院直播在《上報》 -- 上報 / 焦點](https://www.upmedia.mg/news_info.php?SerialNo=1191)
 
+## Kawlo．Iyun．Pacidal,Kolas Yotaka,Sra．Kacaw,Sufin．Siluko,Uliw．Qaljupayare,何欣純,余宛如,劉世芳,劉建國,劉櫂豪,吳志揚,吳思瑤,吳焜裕,吳玉琴,吳琪銘,吳秉叡,呂孫綾,呂玉玲,周春米,周陳秀霞,姚文智,孔文吉,尤美女,廖國棟,張宏陸,張廖萬堅,張麗善,徐志榮,徐榛蔚,徐永明,施義芳,曾銘宗,李俊俋,李彥秀,李昆澤,李鴻鈞,李麗芬,林俊憲,林岱樺,林德福,林昶佐,林淑芬,林為洲,林靜儀,林麗蟬,柯建銘,柯志恩,楊曜,楊鎮浯,段宜康,江啟臣,江永昌,洪宗熠,洪慈庸,王定宇,王惠美,王榮璋,王育敏,王金平,盧秀燕,管碧玲,簡東明,羅明才,羅致政,莊瑞雄,葉宜津,蔡其昌,蔡培慧,蔡易餘,蔡適應,蔣乃辛,蔣萬安,蕭美琴,蘇嘉全,蘇巧慧,蘇治芬,蘇震清,許智傑,許毓仁,許淑華,谷辣斯．尤達卡,費鴻泰,賴士葆,賴瑞隆,趙天麟,趙正宇,邱志偉,邱泰源,邱議瑩,郭正亮,鄭天財,鄭寶清,鄭運鵬,鍾佳濱,鍾孔炤,陳亭妃,陳其邁,陳學聖,陳宜民,陳怡潔,陳明文,陳曼麗,陳歐珀,陳瑩,陳秀霞,陳素月,陳賴素美,陳超明,陳雪生,顏寬恒,馬文君,高志鵬,高潞．以用．巴魕剌,高金素梅,黃偉哲,黃國昌,黃國書,黃昭順,黃秀芳
+
+- [【國會直播】透明國會　立院直播在《上報》 -- 上報 / 焦點](https://www.upmedia.mg/news_info.php?SerialNo=1191)
+
 ## Kolas Yotaka
 
 - [原點 | 原傳媒](http://www.aborigine.tw/?cat=2231)
@@ -38,6 +42,10 @@
 ## 丁守中,劉建國,李彥秀,柯文哲,蔣萬安,邱泰源
 
 - [市民時報新聞 簽AD、有保庇](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=39621)
+
+## 丁守中,吳世正,周錫瑋,李彥秀,柯文哲,王育敏,郝龍斌,闕枚莎
+
+- [藍營評估 丁還差7萬票才會贏 - 中時電子報](https://www.chinatimes.com/newspapers/20181014000432-260118)
 
 ## 丁守中,吳敦義,姚文智,柯文哲,王金平,蔡英文,郝龍斌,馬英九
 
@@ -83,6 +91,10 @@
 
 - [丁守中唱饒舌競選歌 網友酸"鼠來寶" - 華視新聞網](https://news.cts.com.tw/cts/politics/201810/201810091939368.html)
 
+## 何勝豐,余武龍,吳敦義,吳棋祥,廖志城,李增全,李登輝,王明,蔡英文,鄭文銅,陳採鳳,馬英九
+
+- [李氏新聞](http://www.newstaiwan.com/leenews/Index.asp?ID=348&ID2=4)
+
 ## 何勝豐,林明溱,莊文斌,許淑華,謝明謀,陳淑惠
 
 - [力拚連任縣長勝選　林明溱集集總部成立人氣旺 | 台灣好新聞 TaiwanHot.net](https://www.taiwanhot.net/?p=641479)
@@ -107,6 +119,14 @@
 
 - [雲林縣 | 指傳媒 Fingermedia](http://www.fingermedia.tw/?cat=938)
 - [黃金年代-華視](http://shows.cts.com.tw/shows_prog/variety/154.html)
+
+## 余政憲,吳宗憲,陳南宏
+
+- [第53屆電視金鐘獎今揭曉，完整入圍名單，亮點搶先看！ | PeoPo 公民新聞](https://www.peopo.org/news/380299)
+
+## 余武龍,吳敦義,柯賜海,王聰松,簡榮梁,蔡英文,賴清德,連戰,鄭文銅,陳志彬
+
+- [李氏新聞](http://www.newstaiwan.com/leenews/Index.asp?ID=346&ID2=4)
 
 ## 侯友宜
 
@@ -222,6 +242,7 @@
 ## 劉世芳,康裕成,管碧玲,邱議瑩,陳其邁
 
 - [Object moved](http://www.cna.com.tw/news/aall/201810140002-1.aspx)
+- [迎接鐵路地下化  鐵道迷揮別高雄臨時站 | 生活 | 重點新聞 | 中央社 CNA](http://www.cna.com.tw/news/firstnews/201810140002.aspx)
 
 ## 劉世芳,李俊俋,李昆澤,林靜儀,柯建銘,管碧玲,許智傑,賴瑞隆,趙天麟,鍾孔炤,陳其邁,韓國瑜
 
@@ -301,9 +322,17 @@
 
 - [深澳換觀塘　吳敦義：政府把桃園當作「軟柿子」 | 台灣好新聞 TaiwanHot.net](https://www.taiwanhot.net/?p=640917)
 
+## 吳敦義,朱立倫,李朝卿,林益世,王金平,胡志強,蕭裕正,郝龍斌,郭玟成,陳水扁,馬英九,黃昭星
+
+- [李氏新聞](http://www.newstaiwan.com/leenews/Index.asp?ID=337&ID2=4)
+
 ## 吳敦義,朱立倫,楊秋興,賴清德,陳其邁,韓國瑜,高思博,高育仁,黃偉哲
 
 - [新新聞-高雄綠或有驚無險  台南藍還輸「虧雞」](https://www.new7.com.tw/NewsView.aspx?t=&i=TXT2018100317472827O)
+
+## 吳敦義,李登輝,洪秀柱,蔡英文,鄭余鎮,鄭文銅,陳水扁,馬英九
+
+- [李氏新聞](http://www.newstaiwan.com/leenews/Index.asp?ID=344&ID2=4)
 
 ## 吳敦義,盧秀燕,賴清德
 
@@ -345,6 +374,14 @@
 ## 呂秀蓮,胡志強,謝長廷,陳文茜
 
 - [新聞深喉嚨 - 中天電視](http://www.ctitv.com.tw/channel52/deepthroat)
+
+## 周信利,李銀滄,李鎗富,林明溱
+
+- [李氏新聞 -- ●重陽的風雲際會●狹路相逢？縣長選戰冷開打](http://leenews.com.tw/km-master/front/bin/ptdetail.phtml?Part=20181010-01)
+
+## 周清玉,姚嘉文,王惠美,翁金珠,蔡英文,賴清德,魏明谷
+
+- [英賴同台 喊彰化建綠能首都 - 中時電子報](https://www.chinatimes.com/newspapers/20181014000433-260118)
 
 ## 周錫瑋,朱立倫
 
@@ -467,6 +504,10 @@
 - [是病毒，還是駭客，重要嗎？](https://www.digitimes.com.tw/col/article.asp?id=828)
 - [About DIGITIMES](https://www.digitimes.com.tw/dtbrief/index.asp)
 
+## 張忠謀,賴清德
+
+- [積體電路60周年系列「IC60 大師論壇」張忠謀 親點"晶"！  | PeoPo 公民新聞](https://www.peopo.org/news/378125)
+
 ## 張東正,曾世勇,林維浩,林茂明,溫國銘,白玉如,許原龍,賴岸璋,顧黃水花,黃育寬
 
 - [藍綠戰將換血 無黨異軍突起 - 中時電子報](https://www.chinatimes.com/newspapers/20181013000556-260107)
@@ -560,6 +601,7 @@
 ## 朱立倫,蔡英文,蘇貞昌,賴清德,馬英九
 
 - [深澳電廠髮夾彎 又是前朝的錯！新聞透視－蔡政府只會卸責 票太多了 - 中時電子報](https://www.chinatimes.com/newspapers/20181014000411-260118)
+- [深澳電廠髮夾彎 又是前朝的錯！新聞透視－蔡政府只會卸責 票太多了 - 中時電子報](https://www.chinatimes.com/newspapers/20181014000411-260118)
 
 ## 朱立倫,蘇煥智,高思博,黃偉哲
 
@@ -577,6 +619,10 @@
 ## 朱立倫,韓國瑜,黃昭順
 
 - [政治 | 台灣民眾電子報](http://www.allnews.tw/?cat=8)
+
+## 朱立倫,馬英九
+
+- [李氏新聞](http://www.newstaiwan.com/leenews/Index.asp?ID=343&ID2=4)
 
 ## 朱立倫,黃昭順
 
@@ -624,6 +670,7 @@
 - [udn 讀書吧 ∣ 電子書、雜誌、報紙、小說立即看](http://reading.udn.com/v2/bookMain.do)
 - [udn 讀書吧 ∣ 電子書、雜誌、報紙、小說立即看](http://reading.udn.com/v2/bookMain.do)
 - [udn 讀書吧 ∣ 電子書、雜誌、報紙、小說立即看](http://reading.udn.com/v2/bookMain.do)
+- [udn 讀書吧 ∣ 電子書、雜誌、報紙、小說立即看](http://reading.udn.com/v2/bookMain.do?familybar_hide)
 
 ## 李新,蔡英文
 
@@ -657,6 +704,10 @@
 
 - [公費流感疫苗及肺炎鏈球菌多醣體疫苗開打-政治| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=1&id=130278)
 
+## 李銀滄,林明溱,許世裕
+
+- [李氏新聞 -- 老人會用望春風　唱出七○人生](http://leenews.com.tw/km-master/front/bin/ptdetail.phtml?Part=20181010-04)
+
 ## 李錫錕
 
 - [「Power錕」關站內幕？ 前粉專小編爆：李錫錕拖欠薪水 - 政治 - 自由時報電子報](http://news.ltn.com.tw/news/politics/breakingnews/2482105)
@@ -664,6 +715,10 @@
 ## 李鴻章
 
 - [中共危在旦夕  –  新公民議會](http://newcongress.tw?p=14538)
+
+## 李麗珠
+
+- [第一屆台北時裝週Taipei Fashion Week今登場 | PeoPo 公民新聞](https://www.peopo.org/news/379625)
 
 ## 林佳龍
 
@@ -741,6 +796,10 @@
 ## 林明溱,許淑華
 
 - [大陸捐贈 南投武昌宮廊橋上樑 | 台灣民眾電子報](http://www.allnews.tw/?p=37890)
+
+## 林明溱,賴清德,陳以真,馬英九
+
+- [李氏新聞](http://www.newstaiwan.com/leenews/Index.asp?ID=338&ID2=4)
 
 ## 林昶佐,柯文哲
 
@@ -925,6 +984,10 @@
 
 - [接教育部長？ 管碧玲：還要再考慮 - 政治 - 自由時報電子報](http://news.ltn.com.tw/news/politics/breakingnews/2483038)
 
+## 管碧玲,陳水扁
+
+- [李氏新聞](http://www.newstaiwan.com/leenews/Index.asp?ID=336&ID2=4)
+
 ## 管碧玲,高文化
 
 - [傳接教長被陳芳明批「缺人才」 管媽舉修法成績反擊 - 政治 - 自由時報電子報](http://news.ltn.com.tw/news/politics/breakingnews/2483479)
@@ -1008,6 +1071,7 @@
 - [蔡總統偕巴拉圭總統 校閱地空演練 - 華視新聞網](https://news.cts.com.tw/cts/politics/201810/201810091939338.html)
 - [Pope Francis encourages Taiwan and its P... | Taiwan News](https://www.taiwannews.com.tw/en/news/3544615)
 - [Taiwan President congratulates Japanese Premi... | Taiwan News](https://www.taiwannews.com.tw/en/news/3534460)
+- [貿易戰火延燒 台灣必受波及！陸美零和 卜睿哲憂我遭誤擊 - 中時電子報](https://www.chinatimes.com/newspapers/20181014000466-260108)
 
 ## 蔡英文,蘇嘉全
 
@@ -1037,6 +1101,7 @@
 
 - [全球最大單一屋頂劇院高雄啓用！蔡英文：衛武營象徵文化平權、空間解嚴 | 台灣英文新聞](https://www.taiwannews.com.tw/ch/news/3551705)
 - [衛武營開幕 總統：高雄將成南部文化重鎮](https://news.rti.org.tw/news/view/id/428150)
+- [鄭問紀念展「千年一問」9月17日前搶看！ | PeoPo 公民新聞](https://www.peopo.org/news/377177)
 
 ## 蔡英文,陳其邁,韓國瑜
 
@@ -1051,6 +1116,7 @@
 
 - [社評：台灣民主為中國指路　 -- 上報 / 評論](https://www.upmedia.mg/news_info.php?SerialNo=49491)
 - [敲醒台商的中國夢  –  新公民議會](http://newcongress.tw/?p=7353)
+- [李氏新聞 -- 造油價假新聞　網路族憤怒](http://leenews.com.tw/km-master/front/bin/ptdetail.phtml?Part=20181010-02)
 
 ## 蔣萬安,賴清德,鄭文燦
 
@@ -1068,6 +1134,10 @@
 ## 褚春來,鄭文燦,陳學聖,馬英九
 
 - [馬英九七訪桃園　批民進黨政策翻來覆去 | 台灣好新聞 TaiwanHot.net](https://www.taiwanhot.net/?p=641454)
+
+## 許毓仁
+
+- [【獨家專訪】鬼才陳泰元：柯賓漢Q3即可獲利！ | PeoPo 公民新聞](https://www.peopo.org/news/373869)
 
 ## 許玉秀
 
@@ -1102,6 +1172,7 @@
 - [深澳停建 經濟部：2025能源配比變 電價影響1%](https://news.rti.org.tw/news/view/id/428057)
 - [日報 - 中時電子報](https://www.chinatimes.com/newspapers/)
 - [賴清德：促轉會不因個別事件 改變公正角色 - 火線話題](https://news.rti.org.tw/hotLine/view/id/304)
+- [印尼海嘯釀重災  勞動部籲雇主伸援手關心移工 | 台灣英文新聞](https://www.taiwannews.com.tw/ch/news/3551620)
 
 ## 賴清德,陳志強
 
@@ -1136,6 +1207,10 @@
 ## 郭清華
 
 - [《從神話到歷史》：從中國通史看「農耕」與「游牧」兩個文化軸 - The News Lens 關鍵評論網](https://www.thenewslens.com/article/105676)
+
+## 鄧家基,陳景峻
+
+- [第三屆臺北「Nuit Blanche 白晝之夜」活動全紀錄 | PeoPo 公民新聞](https://www.peopo.org/news/380347)
 
 ## 鄭文燦
 
@@ -1184,6 +1259,10 @@
 ## 陳文茜
 
 - [中國廣播公司全球資訊網](http://www.bcc.com.tw/news2_view2.asp?nid=19)
+
+## 陳景峻
+
+- [保安宮第一屆醫療奉獻獎今天頒獎 | PeoPo 公民新聞](https://www.peopo.org/news/371899)
 
 ## 陳根德
 
