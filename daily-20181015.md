@@ -22,6 +22,10 @@
 
 - [【國會直播】透明國會　立院直播在《上報》 -- 上報 / 焦點](https://www.upmedia.mg/news_info.php?SerialNo=1191)
 
+## Kawlo．Iyun．Pacidal,Kolas Yotaka,Sra．Kacaw,Sufin．Siluko,Uliw．Qaljupayare,何欣純,余宛如,劉世芳,劉建國,劉櫂豪,吳志揚,吳思瑤,吳焜裕,吳玉琴,吳琪銘,吳秉叡,呂孫綾,呂玉玲,周春米,周陳秀霞,姚文智,孔文吉,尤美女,廖國棟,張宏陸,張廖萬堅,張麗善,徐志榮,徐榛蔚,徐永明,施義芳,曾銘宗,李俊俋,李彥秀,李昆澤,李鴻鈞,李麗芬,林俊憲,林岱樺,林德福,林昶佐,林淑芬,林為洲,林靜儀,林麗蟬,柯建銘,柯志恩,楊曜,楊鎮浯,段宜康,江啟臣,江永昌,洪宗熠,洪慈庸,王定宇,王惠美,王榮璋,王育敏,王金平,盧秀燕,管碧玲,簡東明,羅明才,羅致政,莊瑞雄,葉宜津,蔡其昌,蔡培慧,蔡易餘,蔡適應,蔣乃辛,蔣萬安,蕭美琴,蘇嘉全,蘇巧慧,蘇治芬,蘇震清,許智傑,許毓仁,許淑華,谷辣斯．尤達卡,費鴻泰,賴士葆,賴瑞隆,趙天麟,趙正宇,邱志偉,邱泰源,邱議瑩,郭正亮,鄭天財,鄭寶清,鄭運鵬,鍾佳濱,鍾孔炤,陳亭妃,陳其邁,陳學聖,陳宜民,陳怡潔,陳明文,陳曼麗,陳歐珀,陳瑩,陳秀霞,陳素月,陳賴素美,陳超明,陳雪生,韓國瑜,顏寬恒,馬文君,高志鵬,高潞．以用．巴魕剌,高金素梅,黃偉哲,黃國昌,黃國書,黃昭順,黃秀芳
+
+- [【國會直播】透明國會　立院直播在《上報》 -- 上報 / 焦點](https://www.upmedia.mg/news_info.php?SerialNo=1191)
+
 ## Kolas Yotaka
 
 - [原點 | 原傳媒](http://www.aborigine.tw/?cat=2231)
@@ -38,6 +42,7 @@
 ## Kolas Yotaka,朱立倫,蘇貞昌,賴清德
 
 - [公視新聞網](https://news.pts.org.tw/article/409656)
+- [一方連夜秀公文 一方製表反擊！深澳誰拍板 政院槓新北 - 中時電子報](https://www.chinatimes.com/newspapers/20181014000405-260118)
 
 ## Kolas Yotaka,李應元,蔡英文,賴清德
 
@@ -54,6 +59,10 @@
 ## Kolas Yotaka,谷辣斯．尤達卡,陳福海
 
 - [金門引水典禮暫緩 政院重申供水期程依約進行](https://news.rti.org.tw/news/view/id/418916)
+
+## 丁守中,何文海,侯友宜,吳敦義,朱立倫,林佳龍,林祈烽,柯文哲,王金平,盧秀燕,胡志強,蔡英文,賴清德,韓國瑜,馬英九
+
+- [國民黨台中拚變天 - 中時電子報](https://www.chinatimes.com/newspapers/20181015000459-260118)
 
 ## 丁守中,侯友宜,吳敦義,張麗善,林佳龍,林明溱,王惠美,王金平,盧秀燕,鄭麗文,陳學聖,韓國瑜,馬英九,高思博
 
@@ -212,6 +221,10 @@
 
 - [新聞眼／短兵相接 藍綠像蒙眼的拳擊手… | 2018九合一選舉](https://udn.com/vote2018/story/12525/3420551)
 
+## 侯友宜,吳敦義,盧秀燕,胡志強,韓國瑜
+
+- [不受黨制約 國民黨選將殺出血路 - 中時電子報](https://www.chinatimes.com/newspapers/20181014000425-260118)
+
 ## 侯友宜,吳育昇,鄭戴麗香
 
 - [新竹市 | 指傳媒 Fingermedia](http://www.fingermedia.tw/?cat=2650)
@@ -259,6 +272,10 @@
 ## 侯友宜,林佳龍,蘇貞昌,賴清德,鄭文燦
 
 - [賴揆宣布停建深澳電廠 藍轟選舉考量 - 華視新聞網](https://news.cts.com.tw/cts/politics/201810/201810121939684.html)
+
+## 侯友宜,柯文哲,蘇貞昌,賴清德
+
+- [柯：為何過一晚上 電就夠了！侯炮轟政治算計 籲政府做3件事 - 中時電子報](https://www.chinatimes.com/newspapers/20181014000413-260118)
 
 ## 侯友宜,楊春妹,王建章,蘇貞昌
 
@@ -372,9 +389,17 @@
 
 - [民國1年出生　水上鄉兩位107歲人瑞跨世紀相見歡 | 台灣好新聞 TaiwanHot.net](https://www.taiwanhot.net/?p=641507)
 
+## 劉文雄
+
+- [旺視界》人物側寫 留美35載 行動派劉文雄最愛找答案 - 中時電子報](https://www.chinatimes.com/newspapers/20181015000511-260114)
+
 ## 劉曉玫,劉櫂豪,吳俊立,徐榛蔚,林姿妙,林聰賢,蔡英文,陳歐珀,饒慶鈴,馬英九
 
 - [新新聞-東台灣三縣只剩藍天無綠地？](https://www.new7.com.tw/NewsView.aspx?t=&i=TXT201810031747537QH)
+
+## 劉曉玫,劉櫂豪,徐佳青,涂醒哲,蔡英文,陳其邁,陳明文,陳歐珀,魏明谷,黃嘉光
+
+- [綠組軍師聯盟 下地方救選情 - 中時電子報](https://www.chinatimes.com/newspapers/20181014000420-260118)
 
 ## 劉曾玉春,曾玉春,鄭文燦
 
@@ -438,9 +463,14 @@
 
 - [高雄地下鐵路歷時10年通車！賴清德：陳其邁代理市長任內促成 | 政治 | 新頭殼 Newtalk](https://newtalk.tw/news/view/2018-10-14/152569)
 
+## 吳宏謀,蔡英文,賴清德,陳水扁,馬英九
+
+- [高雄鐵路地下化 上萬人擠爆 - 中時電子報](https://www.chinatimes.com/newspapers/20181015000527-260114)
+
 ## 吳宏謀,賴清德
 
 - [高雄鐵路地下化通車  賴揆陳菊見證蛻變 | 生活 | 新聞專題 | 中央社 CNA](http://www.cna.com.tw/news/ahel/201810140079.aspx)
+- [高雄鐵路地下化通車  賴揆陳菊見證蛻變](https://news.rti.org.tw/news/view/id/428215)
 
 ## 吳宗憲
 
@@ -479,6 +509,10 @@
 
 - [台北》柯黑大將王世堅成立競總 北市副市長鄧家基祝：高票當選 - 中時電子報](https://www.chinatimes.com/realtimenews/20181014001554-260407)
 - [賭柯P落選就剃頭？姚文智：一定贏不需賭 | 2018九合一選舉](https://udn.com/vote2018/story/10958/3420970)
+
+## 吳敦義,孫健萍,李雅靜,王義雄,蔡英文,許慧玉,陳其邁,韓國瑜,馬英九
+
+- [民進黨全力守高雄 - 中時電子報](https://www.chinatimes.com/newspapers/20181015000461-260118)
 
 ## 吳敦義,張清堂,朱立倫,王金平,盧秀燕,胡志強,顏清標,馬英九
 
@@ -907,6 +941,10 @@
 
 - [政治 | NOWnews 今日新聞](https://www.nownews.com/cat/politics/)
 
+## 朱立倫,蔡英文,蘇貞昌,賴清德,馬英九
+
+- [深澳電廠髮夾彎 又是前朝的錯！新聞透視－蔡政府只會卸責 票太多了 - 中時電子報](https://www.chinatimes.com/newspapers/20181014000411-260118)
+
 ## 朱立倫,蘇清泉
 
 - [蘇清泉提65歲以上免繳健保 屏縣府：錢從哪裡來？ | 2018九合一選舉](https://udn.com/vote2018/story/7327/3420175)
@@ -1106,6 +1144,12 @@
 
 - [盧秀燕批賴揆玩文字遊戲 | 台灣民眾電子報](http://www.allnews.tw/?p=37791)
 
+## 林佳龍,盧秀燕,陳其邁,韓國瑜
+
+- [【直播】盧秀燕萬人造勢活動　力拚林佳龍 -- 上報 / 影音](https://www.upmedia.mg/news_info.php?SerialNo=49930)
+- [【直播】台中市長選舉最新民調　盧秀燕40.1%林佳龍33.6% -- 上報 / 影音](https://www.upmedia.mg/news_info.php?SerialNo=49781)
+- [【決戰中台灣】藍營馬吳王大團結力挺　盧秀燕直球對決林佳龍 -- 上報 / 焦點](https://www.upmedia.mg/news_info.php?SerialNo=49911)
+
 ## 林佳龍,許淑華,韓國瑜
 
 - [韓國瑜「幫我回家」影片爆抄襲 許淑華：非團隊製作 | 九合一選戰焦點 | 要聞 | 聯合新聞網](https://udn.com/news/story/10958/3415715)
@@ -1222,6 +1266,10 @@
 ## 林淑芬,王育敏,管碧玲,蔡正元,蔡英文,邱毅
 
 - [王育敏：這樣的不分區立委，你還要嗎？  –  新公民議會](http://newcongress.tw/?p=5724)
+
+## 林滄敏,段宜康,王惠美,魏明谷,黃文玲
+
+- [彰化綠地恐變藍天！王惠美勝魏明谷8.9百分點 - 中時電子報](https://www.chinatimes.com/newspapers/20181015000446-260118)
 
 ## 林為洲,蔣萬安,許明財
 
@@ -1442,6 +1490,10 @@
 - [民代 | 台灣民眾電子報](http://www.allnews.tw/?cat=191)
 - [陳其邁疾呼支持江瑞鴻栽培仁武在地議員 「江瑞鴻準備好了」不再讓仁武鄉親飽受淹水之苦 | 台灣民眾電子報](http://www.allnews.tw/?p=37113)
 
+## 洪宗熠,王惠美,許淑華,陳素月,魏明谷
+
+- [綠委啟動打王 前瞻態度反覆 - 中時電子報](https://www.chinatimes.com/newspapers/20181015000465-260118)
+
 ## 涂醒哲
 
 - [日治舊酒廠變新園區　「銀河光遊」裝置藝術展免費參觀 | 台灣好新聞 TaiwanHot.net](https://www.taiwanhot.net/?p=641501)
@@ -1463,6 +1515,10 @@
 
 - [再釋政策利多！賴清德：高鐵延伸屏東  不久會聽到好消息 | 政治 | 新頭殼 Newtalk](https://newtalk.tw/news/view/2018-10-14/152578)
 - [賴清德：高鐵延伸屏東不久會聽到好消息 | 政治 | 中央社 CNA](http://www.cna.com.tw/news/aipl/201810140197.aspx)
+
+## 王惠美,魏明谷
+
+- [低調王惠美 鴨子划水 拉大差距 - 中時電子報](https://www.chinatimes.com/newspapers/20181015000463-260118)
 
 ## 王惠美,魏明谷,黃文玲
 
@@ -1496,9 +1552,17 @@
 
 - [應邀教育政見發表 高市4選將強調尊重教師專業 | 2018九合一選舉](https://udn.com/vote2018/story/10958/3420426)
 
+## 盧秀燕,胡志強,陳其邁,韓國瑜
+
+- [盧秀燕喊停止中電北送　綠委打臉：胡志強任內使用最高峰 -- 上報 / 焦點](https://www.upmedia.mg/news_info.php?SerialNo=43563)
+
 ## 盧秀燕,許淑華,韓國瑜
 
 - [〈偷拍檔案047〉南投神力女超人的驚世情　許淑華戀愛劇情超展開](https://www.nextmag.com.tw/realtimenews/news/449618)
+
+## 童仲彥
+
+- [逮離譜法官 砸百萬跟監80天 - 中時電子報](https://www.chinatimes.com/newspapers/20181015000454-260106)
 
 ## 管碧玲,蔡英文,賴清德
 
@@ -1791,6 +1855,8 @@
 - [Taiwan Premier encourages public to get flu v... | Taiwan News](https://www.taiwannews.com.tw/en/news/3550008)
 - [深澳停建 經濟部：2025能源配比變 電價影響1%](https://news.rti.org.tw/news/view/id/428057)
 - [賴清德：促轉會不因個別事件 改變公正角色 - 火線話題](https://news.rti.org.tw/hotLine/view/id/304)
+- [Taiwan Premier calls for preventive meas... | Taiwan News](https://www.taiwannews.com.tw/en/news/3463257)
+- [賴揆籲國人 配合施打公費流感疫苗 - 中時電子報](https://www.chinatimes.com/realtimenews/20181011002632-260407)
 
 ## 賴清德,陳志強
 
@@ -1872,6 +1938,40 @@
 - [韓國瑜"幫我回家" 再爆抄襲泰國廣告 - 華視新聞網](https://news.cts.com.tw/cts/politics/201810/201810111939563.html)
 - [館長嗆臉書被GG 陳其邁霸氣回「不是比肌肉」 - 華視新聞網](https://news.cts.com.tw/cts/politics/201810/201810111939538.html)
 - [爆料公社高雄市長選舉模擬投票 結果出爐 - 中時電子報](https://www.chinatimes.com/realtimenews/20181014002701-260407)
+- [RSS全站訂閱 | 上報 Up Media](https://www.upmedia.mg/rss.php)
+- [評論 | 上報 Up Media](https://www.upmedia.mg/comment_list.php?Type=2)
+- [上報UpMedia | 國際what's UP](https://www.upmedia.mg/international_list.php?Type=3)
+- [上報UpMedia | 調查 相關的文章第1頁](https://www.upmedia.mg/news_list.php?Type=1)
+- [上報UpMedia | 焦點 相關的文章第1頁](https://www.upmedia.mg/news_list.php?Type=24)
+- [生活 | 上報 Up Media](https://www.upmedia.mg/life_list.php?Type=5)
+- [影音分類頁面 | 上報 Up Media](https://www.upmedia.mg/media_list.php?Type=71)
+- [遊戲 | 上報 Up Media](https://www.upmedia.mg/game_list.php?Type=12)
+- [上報UpMedia | 人物 相關的文章第1頁](https://www.upmedia.mg/news_list.php?Type=82)
+- [大家論壇 | 上報 Up Media](https://www.upmedia.mg/comment_list.php?Type=130)
+- [上報UpMedia | 國際現場 相關的文章第1頁](https://www.upmedia.mg/news_list.php?Type=154)
+- [相聲大師吳兆南　洛杉磯家中安詳辭世享壽92歲 -- 上報 / 焦點](https://www.upmedia.mg/news_info.php?SerialNo=49935)
+- [【直播】民進黨固守高雄選情　府院黨再為陳其邁站台 -- 上報 / 影音](https://www.upmedia.mg/news_info.php?SerialNo=49919)
+- [搜尋結果 - 上報 Up Media](https://www.upmedia.mg/search.php?sh_keyword=%E6%A5%8A%E6%AF%85)
+- [【決戰中台灣】國民黨首場萬人造勢　高喊「1124滅東廠，起風變天」 -- 上報 / 焦點](https://www.upmedia.mg/news_info.php?SerialNo=49931)
+- [【採訪側記】韓國瑜人氣蔓延台中　造勢晚會後群眾追著跑高喊「選總統」 -- 上報 / 調查](https://www.upmedia.mg/news_info.php?SerialNo=49933)
+- [【直播】搶攻高雄票倉　韓國瑜為藍營新人站台 -- 上報 / 影音](https://www.upmedia.mg/news_info.php?SerialNo=49915)
+- [搜尋結果 - 上報 Up Media](https://www.upmedia.mg/search.php?sh_keyword=%E9%9F%93%E5%9C%8B%E7%91%9C)
+- [搜尋結果 - 上報 Up Media](https://www.upmedia.mg/search.php?sh_keyword=%E5%9C%8B%E6%B0%91%E9%BB%A8)
+- [搜尋結果 - 上報 Up Media](https://www.upmedia.mg/search.php?sh_keyword=%E5%8F%B0%E4%B8%AD%E5%B8%82%E9%95%B7)
+- [搜尋結果 - 上報 Up Media](https://www.upmedia.mg/search.php?sh_keyword=%E9%AB%98%E9%9B%84%E5%B8%82%E9%95%B7)
+- [搜尋結果 - 上報 Up Media](https://www.upmedia.mg/search.php?sh_keyword=%E9%99%B3%E5%85%B6%E9%82%81)
+- [日本2018美腳大賞得獎公布　有村架純獲20歲世代部門獎 -- 上報 / 生活](https://www.upmedia.mg/news_info.php?SerialNo=49794)
+- [【影片】底特律倒閉半年殯儀館遭舉發　天花板夾層搜出11具嬰屍 -- 上報 / 影音](https://www.upmedia.mg/news_info.php?SerialNo=49914)
+- [【直播】力拚高市勝選　「地表最強母雞」陳其邁到鳳山助選 -- 上報 / 影音](https://www.upmedia.mg/news_info.php?SerialNo=49916)
+- [國防部推感人動畫賀雙十　網友讚：有《你的名字》的風格 -- 上報 / 焦點](https://www.upmedia.mg/news_info.php?SerialNo=49677)
+- [【獨家】美將售台「火力偵察兵」艦載無人機　可滯空8小時偵測半徑110海里 -- 上報 / 調查](https://www.upmedia.mg/news_info.php?SerialNo=49852)
+- [【無償大愛】40醫合力救1嬰畫面催淚　網友感動：台灣活菩薩 -- 上報 / 焦點](https://www.upmedia.mg/news_info.php?SerialNo=49870)
+- [搜尋結果 - 上報 Up Media](https://www.upmedia.mg/search.php?sh_keyword=%E7%8E%8B%E6%80%A1%E8%93%81)
+- [意見回饋 | 上報 Up Media](https://www.upmedia.mg/feedback.php)
+- [搜尋結果 - 上報 Up Media](https://www.upmedia.mg/search.php?sh_keyword=%E7%9B%A7%E7%A7%80%E7%87%95)
+- [搜尋結果 - 上報 Up Media](https://www.upmedia.mg/search.php?sh_keyword=%E5%90%B3%E6%95%A6%E7%BE%A9)
+- [搜尋結果 - 上報 Up Media](https://www.upmedia.mg/search.php?sh_keyword=%E6%9E%97%E4%BD%B3%E9%BE%8D)
+- [搜尋結果 - 上報 Up Media](https://www.upmedia.mg/search.php?sh_keyword=%E9%A6%AC%E8%8B%B1%E4%B9%9D)
 
 ## 陳姵如
 
@@ -1880,6 +1980,10 @@
 ## 陳學聖,馬英九
 
 - [馬英九指能源政策反覆 民進黨批馬顛倒是非 | 政治 | 中央社 CNA](http://www.cna.com.tw/news/aipl/201810130195.aspx)
+
+## 陳定南
+
+- [政風狗仔隊 源自陳定南 - 中時電子報](https://www.chinatimes.com/newspapers/20181015000456-260106)
 
 ## 陳志峰
 
