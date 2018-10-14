@@ -47,6 +47,10 @@
 
 - [名人網紅 | NOWnews 今日新聞](https://www.nownews.com/cat/life/celebrity-life/)
 
+## Kolas Yotaka,谷辣斯．尤達卡,陳福海
+
+- [金門引水典禮暫緩 政院重申供水期程依約進行](https://news.rti.org.tw/news/view/id/418916)
+
 ## 丁守中,侯友宜,吳敦義,張麗善,林佳龍,林明溱,王惠美,王金平,盧秀燕,鄭麗文,陳學聖,韓國瑜,馬英九,高思博
 
 - [王金平開場、馬英九壓軸 藍明六都會師「決戰中台灣」 | 2018九合一選舉](https://udn.com/vote2018/story/10958/3420389)
@@ -143,6 +147,11 @@
 
 - [市民時報新聞 舊城新生博覽會首場台中火車站登場 民眾齊聚觀賞車站舊事](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=39551)
 
+## 何文海,林佳龍
+
+- [林佳龍忙輔選  籲別讓空污議題成選舉口水](https://news.rti.org.tw/news/view/id/428237)
+- [林佳龍忙輔選  籲別讓空污議題成選舉口水](https://news.rti.org.tw/news/view/id/428237#page-top)
+
 ## 余天
 
 - [雲林縣 | 指傳媒 Fingermedia](http://www.fingermedia.tw/?cat=938)
@@ -203,6 +212,10 @@
 
 - [新竹市 | 指傳媒 Fingermedia](http://www.fingermedia.tw/?cat=2650)
 
+## 侯友宜,姚文智,林佳龍,盧秀燕,蘇貞昌,賴清德,韓國瑜,高金素梅
+
+- [高金：深澳果然假議題 政策只是一聲屁 - 中時電子報](https://www.chinatimes.com/realtimenews/20181015000002-260407)
+
 ## 侯友宜,張天欽,徐榛蔚,蔡英文,賴清德,黃煌雄
 
 - [今日廣場 | NOWnews 今日新聞](https://www.nownews.com/cat/forum-2/usertalk/)
@@ -223,9 +236,17 @@
 
 - [新北》4年前朱立倫差點翻船 侯友宜籲選民風雨無阻投票 - 中時電子報](https://www.chinatimes.com/realtimenews/20181014001799-260407)
 
+## 侯友宜,朱立倫,蘇貞昌
+
+- [侯友宜新莊萬人造勢　朱抬轎呼籲「要投票」　 | 即時新聞 | 新聞 | 壹電視 NextTV](http://www.nexttv.com.tw/news/realtime/politics/12170868/%E4%BE%AF%E5%8F%8B%E5%AE%9C%E6%96%B0%E8%8E%8A%E8%90%AC%E4%BA%BA%E9%80%A0%E5%8B%A2%E3%80%80%E6%9C%B1%E6%8A%AC%E8%BD%8E%E5%91%BC%E7%B1%B2%E3%80%8C%E8%A6%81%E6%8A%95%E7%A5%A8%E3%80%8D)
+- [侯友宜新莊萬人造勢　朱抬轎呼籲「要投票」　 | 即時新聞 | 新聞 | 壹電視 NextTV](http://www.nexttv.com.tw/news/realtime/politics/12170868/%E4%BE%AF%E5%8F%8B%E5%AE%9C%E6%96%B0%E8%8E%8A%E8%90%AC%E4%BA%BA%E9%80%A0%E5%8B%A2%E3%80%80%E6%9C%B1%E6%8A%AC%E8%BD%8E%E5%91%BC%E7%B1%B2%E3%80%8C%E8%A6%81%E6%8A%95%E7%A5%A8%E3%80%8D#)
+- [侯友宜新莊萬人造勢　朱抬轎呼籲「要投票」　 | 即時新聞 | 新聞 | 壹電視 NextTV](http://www.nexttv.com.tw/news/realtime/politics/12170868/privacy)
+- [侯友宜新莊萬人造勢　朱抬轎呼籲「要投票」　 | 即時新聞 | 新聞 | 壹電視 NextTV](http://www.nexttv.com.tw/news/realtime/politics/12170868/privacy#)
+
 ## 侯友宜,朱立倫,蘇貞昌,賴清德
 
 - [侯友宜質疑停建深澳打假球 蘇貞昌籲勿再消費](https://news.rti.org.tw/news/view/id/428202)
+- [停建深澳 侯友宜質疑打假球 蘇貞昌籲勿再消費](https://news.rti.org.tw/news/view/id/428222)
 
 ## 侯友宜,朱立倫,蘇貞昌,賴清德,陳其邁,韓國瑜
 
@@ -314,6 +335,10 @@
 
 - [綠委批中國介入 韓國瑜：可能說有火星人介入 | 2018九合一選舉](https://udn.com/vote2018/story/10958/3420430)
 
+## 劉國興
+
+- [韓雙十國慶聯歡會 唐殿文與僑界歡聚 | 國際 | 中央社 CNA](http://www.cna.com.tw/news/aopl/201810140212.aspx)
+
 ## 劉宏基
 
 - [中市客家戲曲欣賞　展現客庄戲曲藝術之美 | 台灣好新聞 TaiwanHot.net](https://www.taiwanhot.net/?p=641668)
@@ -358,6 +383,7 @@
 ## 劉櫂豪,蔡英文
 
 - [市民時報新聞 蔡英文總統訪視安捷飛航訓練中心](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=39148)
+- [民進黨行動中常會17日前進台東 聚焦原住民政策](https://news.rti.org.tw/news/view/id/428223)
 
 ## 劉添梧,林姿妙,陳歐珀,陳金德,黃定和
 
@@ -420,6 +446,10 @@
 
 - [楊梅趴趴走運動嘉年華　7000人走出戶外 | 台灣好新聞 TaiwanHot.net](https://www.taiwanhot.net/?p=641707)
 
+## 吳成典,陳福海
+
+- [金門縣府如期通水 陸委會：沒有「典禮」問題](https://news.rti.org.tw/news/view/id/418990)
+
 ## 吳敦義,周玉琴,張天欽,蔡英文,鄭文燦,陳學聖,馬英九
 
 - [為陳學聖站台　吳敦義：「不守信」已經成蔡英文的標籤 | 台灣好新聞 TaiwanHot.net](https://www.taiwanhot.net/?p=640934)
@@ -440,6 +470,10 @@
 
 - [台北》柯黑大將王世堅成立競總 北市副市長鄧家基祝：高票當選 - 中時電子報](https://www.chinatimes.com/realtimenews/20181014001554-260407)
 - [賭柯P落選就剃頭？姚文智：一定贏不需賭 | 2018九合一選舉](https://udn.com/vote2018/story/10958/3420970)
+
+## 吳敦義,張清堂,朱立倫,王金平,盧秀燕,胡志強,顏清標,馬英九
+
+- [馬立強吳敦義台中同框加持 晚間六都聯合造勢](https://news.rti.org.tw/news/view/id/428232)
 
 ## 吳敦義,曾永權,李智,林佳龍,王鴻薇,盧秀燕
 
@@ -472,6 +506,14 @@
 ## 吳敦義,朱立倫,王金平,盧秀燕,胡志強,馬英九
 
 - [台中》盧秀燕競選總部成立大會 KMT史上最團結同框！ - 中時電子報](https://www.chinatimes.com/realtimenews/20181014001099-260407)
+
+## 吳敦義,朱立倫,王金平,盧秀燕,蔡英文,馬英九
+
+- [《中時晚間快報》流感公費疫苗 明起全面開打 - 中時電子報](https://www.chinatimes.com/realtimenews/20181014002174-260405)
+
+## 吳敦義,李登輝,洪秀柱,蔡英文,鄭余鎮,鄭文銅,陳水扁,馬英九
+
+- [李氏新聞](http://www.newstaiwan.com/leenews/Index.asp?ID=344&ID2=4)
 
 ## 吳敦義,林佳龍,盧秀燕,馬英九
 
@@ -606,6 +648,10 @@
 - [北市里長成立競選總部 柯P爸媽站台 - 華視新聞網](https://news.cts.com.tw/cts/politics/201810/201810101939469.html)
 - [張學友高雄3場秒殺 環球音樂宣布…](https://www.msn.com/zh-tw/entertainment/news/%e5%bc%b5%e5%ad%b8%e5%8f%8b%e9%ab%98%e9%9b%843%e5%a0%b4%e7%a7%92%e6%ae%ba-%e7%92%b0%e7%90%83%e9%9f%b3%e6%a8%82%e5%ae%a3%e5%b8%83%e2%80%a6/ar-BBOlUAY)
 
+## 姚文智,柯文哲,蔡英文,高嘉瑜
+
+- [台北》為姚文智站台 高嘉瑜表情惹網民大笑 - 中時電子報](https://www.chinatimes.com/realtimenews/20181015000703-260407)
+
 ## 姚文智,柯文哲,藍世聰,邱瓊玉
 
 - [綠營分裂 謝俊洲：人民非狗 我挺柯文哲 | 2018九合一選舉](https://udn.com/vote2018/story/10958/3421296)
@@ -617,6 +663,13 @@
 - [影音平台 | 2018九合一選舉](https://udn.com/vote2018/videolist#choosing)
 - [影音平台 | 2018九合一選舉](https://udn.com/vote2018/videolist#qqa)
 - [影音平台 | 2018九合一選舉](https://udn.com/vote2018/videolist#live)
+
+## 姚文智,蔡英文,賴清德,高嘉瑜
+
+- [小英4度挺姚文智造勢　高嘉瑜低頭「放空」 | 即時新聞 | 新聞 | 壹電視 NextTV](http://www.nexttv.com.tw/news/realtime/politics/12170861/privacy)
+- [小英4度挺姚文智造勢　高嘉瑜低頭「放空」 | 即時新聞 | 新聞 | 壹電視 NextTV](http://www.nexttv.com.tw/news/realtime/politics/12170861/%E5%B0%8F%E8%8B%B14%E5%BA%A6%E6%8C%BA%E5%A7%9A%E6%96%87%E6%99%BA%E9%80%A0%E5%8B%A2%E3%80%80%E9%AB%98%E5%98%89%E7%91%9C%E4%BD%8E%E9%A0%AD%E3%80%8C%E6%94%BE%E7%A9%BA%E3%80%8D)
+- [小英4度挺姚文智造勢　高嘉瑜低頭「放空」 | 即時新聞 | 新聞 | 壹電視 NextTV](http://www.nexttv.com.tw/news/realtime/politics/12170861/privacy#)
+- [小英4度挺姚文智造勢　高嘉瑜低頭「放空」 | 即時新聞 | 新聞 | 壹電視 NextTV](http://www.nexttv.com.tw/news/realtime/politics/12170861/%E5%B0%8F%E8%8B%B14%E5%BA%A6%E6%8C%BA%E5%A7%9A%E6%96%87%E6%99%BA%E9%80%A0%E5%8B%A2%E3%80%80%E9%AB%98%E5%98%89%E7%91%9C%E4%BD%8E%E9%A0%AD%E3%80%8C%E6%94%BE%E7%A9%BA%E3%80%8D#)
 
 ## 姚文智,蔡英文,高嘉瑜
 
@@ -716,6 +769,10 @@
 - [是病毒，還是駭客，重要嗎？](https://www.digitimes.com.tw/col/article.asp?id=828)
 - [About DIGITIMES](https://www.digitimes.com.tw/dtbrief/index.asp#hr)
 
+## 張花冠
+
+- [「愛情鳥」來定居　荷苞嶼濕地成婚攝景點 | 台灣好新聞 TaiwanHot.net](https://www.taiwanhot.net/?p=641509)
+
 ## 張靜,蔡英文,蘇貞昌,謝長廷,賴清德,鄭文燦,黃煌雄
 
 - [名家論壇 | NOWnews 今日新聞](https://www.nownews.com/cat/forum-2/celebritycomment-forum-2/)
@@ -749,6 +806,7 @@
 - [自立生活旅遊網](http://www.idn-news.com/currect/content.php?catdid=1&artid=20181006li001)
 - [徐國勇：不容許黑幫假借政治團體介入選舉](https://news.rti.org.tw/news/view/id/419093)
 - [小三通持續成長 徐國勇：很好的訊號 | 政治 | 中央社 CNA](http://www.cna.com.tw/news/aipl/201810130202.aspx)
+- [陸客小三通金門旅遊成長18% 徐國勇今視察慰勉](https://news.rti.org.tw/news/view/id/428158)
 
 ## 徐國勇,蔡英文
 
@@ -781,10 +839,15 @@
 
 - [苗栗縣 | 指傳媒 Fingermedia](http://www.fingermedia.tw/?cat=1500)
 - [為期23天 中台灣農業博覽會圓滿落幕 - 中時電子報](https://www.chinatimes.com/realtimenews/20181014002246-260405)
+- [流感疫苗10/15開打　徐耀昌籲苗栗鄉親及早施打 | 台灣好新聞 TaiwanHot.net](https://www.taiwanhot.net/?p=641394)
 
 ## 施錦芳
 
 - [黨產會人事異動 許有為與沈伯洋任委員 | 政治 | 中央社 CNA](http://www.cna.com.tw/news/aipl/201810140188.aspx)
+
+## 曹啟鴻
+
+- [〈時評〉地熱發電併網備案   能源局卡關近三個月 | 台灣英文新聞](https://www.taiwannews.com.tw/ch/news/3515875)
 
 ## 曹啟鴻,潘孟安,莊瑞雄,蔡英文,蘇嘉全,蘇清泉,蘇貞昌,蘇震清,鍾佳濱,韓國瑜
 
@@ -889,6 +952,10 @@
 
 - [切割藻礁觀塘換深澳 鄭文燦的選情有受影響嗎？ | 2018九合一選舉](https://udn.com/vote2018/story/12525/3416073)
 
+## 李應元,蔡英文
+
+- [總統：空污修法非要消滅老車 盼澄清假消息](https://news.rti.org.tw/news/view/id/427314)
+
 ## 李應元,蔡英文,賴清德
 
 - [市民時報新聞 環保署副署長詹順貴臉書發表請辭聲明 辭呈待政院審核](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=39588)
@@ -901,6 +968,10 @@
 
 - [新新聞-深澳換觀塘，賴揆的「過度期待」實現，詹順貴掛冠](https://www.new7.com.tw/NewsView.aspx?t=TOP&i=TXT20181010151445MA7)
 
+## 李應元,賴清德,陳歐珀
+
+- [〈時評〉再論地熱國家隊應投入協和及深澳電廠改建工作 | 台灣英文新聞](https://www.taiwannews.com.tw/ch/news/3394308)
+
 ## 李政憲,林錫山
 
 - [神明故事 | NOWnews 今日新聞](https://www.nownews.com/cat/culture/bobee/bobee_culture/)
@@ -909,6 +980,10 @@
 
 - [udn 讀書吧 ∣ 電子書、雜誌、報紙、小說立即看](http://reading.udn.com/v2/bookMain.do?familybar_hide)
 - [udn 讀書吧 ∣ 電子書、雜誌、報紙、小說立即看](http://reading.udn.com/v2/bookMain.do)
+
+## 李新,莊嚴,蔡英文,鄭麗君
+
+- [TWIMI | 獨立媒體](http://blog.twimi.net/)
 
 ## 李新,蔡英文
 
@@ -991,6 +1066,11 @@
 - [Nobel laureate praises young Taiwanese volunteers for their altruism | Culture | FocusTaiwan Mobile - CNA English News](http://m.focustaiwan.tw/news/aedu/201810120026.aspx)
 - [散播愛的種子！中市府安排弱勢兒少搶先遊花博 - 中時電子報](https://www.chinatimes.com/realtimenews/20181014002308-260405)
 - [唐氏症基金會承辦台中首座公托附設親子館開幕 | PeoPo 公民新聞](https://www.peopo.org/news/380635)
+- [為兒藝教育扎根　中市纖維工藝博物館10/17揭幕 | 台灣好新聞 TaiwanHot.net](https://www.taiwanhot.net/?p=641378)
+
+## 林佳龍,楊瓊瓔,江啟臣,江肇國,盧秀燕,陳世凱,顏寬恒
+
+- [台中選戰白熱化 兩陣營各出招](https://news.rti.org.tw/news/view/id/427644)
 
 ## 林佳龍,盧秀燕
 
@@ -1217,6 +1297,7 @@
 - [邀已故齊柏林當顧問 耿葳道歉了! - 華視新聞網](https://news.cts.com.tw/cts/politics/201810/201810121939639.html)
 - [民眾徹夜瘋搶這款 網拍賣價差逾10倍 - 華視新聞網](https://news.cts.com.tw/cts/politics/201810/201810101939448.html)
 - [歷經12年 台灣新文化運動紀念館開館](https://news.rti.org.tw/news/view/id/428214)
+- [台灣新文化運動館開館 柯文哲遭突襲抗議](https://news.rti.org.tw/news/view/id/428228)
 
 ## 柯文哲,梁文傑,韓國瑜
 
@@ -1521,6 +1602,7 @@
 - [美前國務卿萊斯:中國應給台灣更多空間　承認台灣為「特殊實體」 | 台灣英文新聞](https://www.taiwannews.com.tw/ch/news/3549184)
 - [Taipei Times](http://www.taipeitimes.com/)
 - [【聖誼專案】陳建仁出席封聖典禮　教宗兩次問候蔡總統 -- 上報 / 焦點](https://www.upmedia.mg/news_info.php?SerialNo=49934)
+- [關西機場事件滿月 日媒揭中國造假新聞企圖動搖台灣內部](https://news.rti.org.tw/news/view/id/427172)
 
 ## 蔡英文,蘇嘉全
 
@@ -1610,6 +1692,8 @@
 - [敲醒台商的中國夢  –  新公民議會](http://newcongress.tw/?p=7353)
 - [金廈通水 陸委會:不因政黨輪替改變 | 台灣民眾電子報](http://www.allnews.tw/?p=38011)
 - [李氏新聞 -- 造油價假新聞　網路族憤怒](http://leenews.com.tw/km-master/front/bin/ptdetail.phtml?Part=20181010-02)
+- [金門用水政策  陸委會：不因政黨輪替改變](https://news.rti.org.tw/news/view/id/428240)
+- [金門用水政策  陸委會：不因政黨輪替改變](https://news.rti.org.tw/news/view/id/428240#page-top)
 
 ## 蔡英文,魏明谷
 
@@ -1681,6 +1765,7 @@
 - [非核家園不變! 賴揆:停建深澳電廠 - 華視新聞網](https://news.cts.com.tw/cts/politics/201810/201810121939631.html)
 - [高雄鐵路地下化通車　賴清德：辛苦會過去，美麗會留下 | 台灣好新聞 TaiwanHot.net](https://www.taiwanhot.net/?p=641643)
 - [Taiwan Premier encourages public to get flu v... | Taiwan News](https://www.taiwannews.com.tw/en/news/3550008)
+- [深澳停建 經濟部：2025能源配比變 電價影響1%](https://news.rti.org.tw/news/view/id/428057)
 
 ## 賴清德,陳志強
 
@@ -1786,6 +1871,10 @@
 
 - [學生團體拉贊助為何觸法？  –  新公民議會](http://newcongress.tw/?p=11689)
 
+## 陳水扁
+
+- [中選會告發反空污公投 蔡清祥：平常心處理](https://news.rti.org.tw/news/view/id/426973)
+
 ## 陳水扁,陳致中
 
 - [新新聞-高層出缺引發人力荒  法務部淪為「操人部」](https://www.new7.com.tw/NewsView.aspx?t=TOP&i=TXT201810111417434OK)
@@ -1795,6 +1884,11 @@
 ## 陳水扁,馬英九
 
 - [陳水扁打臉洪耀福　看衰綠營年底選戰「最慘剩5席」 -- 上報 / 焦點](https://www.upmedia.mg/news_info.php?SerialNo=49891)
+
+## 陳福海
+
+- [陸委會：新三通仍需評估 操之在我部分優先](https://news.rti.org.tw/news/view/id/419878)
+- [先通水後典禮 金門盼中央協助與陸溝通](https://news.rti.org.tw/news/view/id/418894)
 
 ## 陳聰明
 
@@ -1865,6 +1959,7 @@
 ## 黃仁
 
 - [地緣政治紛擾 中油：國際油價將在75~85美元盤整 - 中時電子報](https://www.chinatimes.com/realtimenews/20181014001447-260410)
+- [國內汽油3日起調漲0.4元　95無鉛創3個月新高 | 台灣英文新聞](https://www.taiwannews.com.tw/ch/news/3520901)
 
 ## 黃偉哲
 
