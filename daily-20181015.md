@@ -47,6 +47,10 @@
 
 - [名人網紅 | NOWnews 今日新聞](https://www.nownews.com/cat/life/celebrity-life/)
 
+## Kolas Yotaka,谷辣斯．尤達卡,賴清德,黃煌雄
+
+- [促轉會新任主委 政院：不排除找人代理 - 火線話題](https://news.rti.org.tw/hotLine/view/id/307)
+
 ## Kolas Yotaka,谷辣斯．尤達卡,陳福海
 
 - [金門引水典禮暫緩 政院重申供水期程依約進行](https://news.rti.org.tw/news/view/id/418916)
@@ -410,6 +414,10 @@
 
 - [嚴防彰化縣再度「綠化」　泛藍空前團結喊贏魏明谷10萬票 -- 上報 / 調查](https://www.upmedia.mg/news_info.php?SerialNo=49578)
 
+## 卓榮泰,吳思瑤,吳敦義,姚文智,李俊俋,李建昌,李明哲,林智堅,柯文哲,江志銘,王孝維,簡余晏,蔡英文,謝長廷,鄭文燦,陳正德,高嘉瑜
+
+- [TWIMI | 獨立媒體](http://blog.twimi.net/)
+
 ## 卓榮泰,姚文智,李建昌,江志銘,王孝維,蔡英文,高嘉瑜
 
 - [姚文智：願為台灣民主挺身而出 | 地方 | 中央社 CNA](http://www.cna.com.tw/news/aloc/201810140150.aspx)
@@ -437,6 +445,7 @@
 ## 吳宗憲
 
 - [小明星大跟班 - 中天電視](http://www.ctitv.com.tw/channel36/superfollowers)
+- [金鐘53／「花甲」奪4獎 盧廣仲、黃姵嘉登視帝后 - 火線話題](https://news.rti.org.tw/hotLine/view/id/308)
 
 ## 吳志揚,吳敦義,張清堂,曾銘宗,朱立倫,李中,李麗華,林德福,江啟臣,王育敏,王金平,盧秀燕,胡志強,蔡英文,蔣乃辛,蘇柏興,許毓仁,陳宜民,顏寬恒,顏清標,顏莉敏,馬英九,黃仲生
 
@@ -1068,6 +1077,13 @@
 - [唐氏症基金會承辦台中首座公托附設親子館開幕 | PeoPo 公民新聞](https://www.peopo.org/news/380635)
 - [為兒藝教育扎根　中市纖維工藝博物館10/17揭幕 | 台灣好新聞 TaiwanHot.net](https://www.taiwanhot.net/?p=641378)
 
+## 林佳龍,林祈烽
+
+- [趕場當母雞！　林佳龍拚「中議會綠過半」　 | 即時新聞 | 新聞 | 壹電視 NextTV](http://www.nexttv.com.tw/news/realtime/politics/12170860/%E8%B6%95%E5%A0%B4%E7%95%B6%E6%AF%8D%E9%9B%9E%EF%BC%81%E3%80%80%E6%9E%97%E4%BD%B3%E9%BE%8D%E6%8B%9A%E3%80%8C%E4%B8%AD%E8%AD%B0%E6%9C%83%E7%B6%A0%E9%81%8E%E5%8D%8A%E3%80%8D)
+- [趕場當母雞！　林佳龍拚「中議會綠過半」　 | 即時新聞 | 新聞 | 壹電視 NextTV](http://www.nexttv.com.tw/news/realtime/politics/12170860/%E8%B6%95%E5%A0%B4%E7%95%B6%E6%AF%8D%E9%9B%9E%EF%BC%81%E3%80%80%E6%9E%97%E4%BD%B3%E9%BE%8D%E6%8B%9A%E3%80%8C%E4%B8%AD%E8%AD%B0%E6%9C%83%E7%B6%A0%E9%81%8E%E5%8D%8A%E3%80%8D#)
+- [趕場當母雞！　林佳龍拚「中議會綠過半」　 | 即時新聞 | 新聞 | 壹電視 NextTV](http://www.nexttv.com.tw/news/realtime/politics/12170860/privacy)
+- [趕場當母雞！　林佳龍拚「中議會綠過半」　 | 即時新聞 | 新聞 | 壹電視 NextTV](http://www.nexttv.com.tw/news/realtime/politics/12170860/privacy#)
+
 ## 林佳龍,楊瓊瓔,江啟臣,江肇國,盧秀燕,陳世凱,顏寬恒
 
 - [台中選戰白熱化 兩陣營各出招](https://news.rti.org.tw/news/view/id/427644)
@@ -1380,6 +1396,7 @@
 - [放言Fount Media ｜ 【鳳陪到底】北漂族真的可以救國民黨高雄選情？](https://www.fountmedia.io/article/1292)
 - [藍白合作？傳替韓國瑜站台　柯：沒計畫 | 即時新聞 | 新聞 | 壹電視 NextTV](http://www.nexttv.com.tw/news/realtime/politics/12170089/%E8%97%8D%E7%99%BD%E5%90%88%E4%BD%9C%EF%BC%9F%E5%82%B3%E6%9B%BF%E9%9F%93%E5%9C%8B%E7%91%9C%E7%AB%99%E5%8F%B0%E3%80%80%E6%9F%AF%EF%BC%9A%E6%B2%92%E8%A8%88%E7%95%AB)
 - [【阿北vs.禿頭菜販】政治網紅換人做　韓國瑜網路熱潮超車柯文哲 -- 上報 / 調查](https://www.upmedia.mg/news_info.php?SerialNo=49844)
+- [韓國瑜氣勢如虹 黃創夏：國民黨全台選情卻岌岌可危 - 中時電子報](https://www.chinatimes.com/realtimenews/20181014002571-260407)
 
 ## 柯文哲,黃文玲
 
@@ -1603,6 +1620,9 @@
 - [Taipei Times](http://www.taipeitimes.com/)
 - [【聖誼專案】陳建仁出席封聖典禮　教宗兩次問候蔡總統 -- 上報 / 焦點](https://www.upmedia.mg/news_info.php?SerialNo=49934)
 - [關西機場事件滿月 日媒揭中國造假新聞企圖動搖台灣內部](https://news.rti.org.tw/news/view/id/427172)
+- [堅持做這3件事 胡幼偉：民進黨應該是完了！ - 中時電子報](https://www.chinatimes.com/realtimenews/20181014002386-260407)
+- [100 million計畫到台灣 沙提雅提明與學子座談](https://news.rti.org.tw/news/view/id/427955)
+- [駐星代表處慶雙十 力推新南向深化合作](https://news.rti.org.tw/news/view/id/427778)
 
 ## 蔡英文,蘇嘉全
 
@@ -1699,6 +1719,10 @@
 
 - [魏明谷造势晚会 英德联袂站台 | 台湾民众电子报](http://www.allnews.tw/?p=38022&variant=zh-hans)
 
+## 蔣萬安,賴清德,鄭文燦
+
+- [天然氣供電評估何時出爐 賴揆：越快越好 - 火線話題](https://news.rti.org.tw/hotLine/view/id/309)
+
 ## 蕭淑麗
 
 - [愛心慈善獻唱　明日之星團隊熱挺蕭淑麗-政治| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=1&id=130338)
@@ -1766,6 +1790,7 @@
 - [高雄鐵路地下化通車　賴清德：辛苦會過去，美麗會留下 | 台灣好新聞 TaiwanHot.net](https://www.taiwanhot.net/?p=641643)
 - [Taiwan Premier encourages public to get flu v... | Taiwan News](https://www.taiwannews.com.tw/en/news/3550008)
 - [深澳停建 經濟部：2025能源配比變 電價影響1%](https://news.rti.org.tw/news/view/id/428057)
+- [賴清德：促轉會不因個別事件 改變公正角色 - 火線話題](https://news.rti.org.tw/hotLine/view/id/304)
 
 ## 賴清德,陳志強
 
@@ -1846,6 +1871,7 @@
 - [與韓國瑜直播臉書GG了! 館長怒譙「不然陳其邁來嘛」 - 華視新聞網](https://news.cts.com.tw/cts/politics/201810/201810111939534.html)
 - [韓國瑜"幫我回家" 再爆抄襲泰國廣告 - 華視新聞網](https://news.cts.com.tw/cts/politics/201810/201810111939563.html)
 - [館長嗆臉書被GG 陳其邁霸氣回「不是比肌肉」 - 華視新聞網](https://news.cts.com.tw/cts/politics/201810/201810111939538.html)
+- [爆料公社高雄市長選舉模擬投票 結果出爐 - 中時電子報](https://www.chinatimes.com/realtimenews/20181014002701-260407)
 
 ## 陳姵如
 
@@ -1929,6 +1955,7 @@
 
 - [差了2326份 "以核養綠"公投闖關失敗 - 華視新聞網](https://news.cts.com.tw/cts/politics/201810/201810121939644.html)
 - [以核養綠公投沒過 中選會：差2326份 - 華視新聞網](https://news.cts.com.tw/cts/politics/201810/201810121939614.html)
+- [馬英九建議觀塘案採浮動裝置 中油：不適用台灣](https://news.rti.org.tw/news/view/id/428160)
 
 ## 馬英九,高思博
 
