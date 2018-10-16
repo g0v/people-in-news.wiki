@@ -18,6 +18,10 @@
 
 - [賴清德核定 楊翠出任促轉會代理主委 | 政治 | 重點新聞 | 中央社 CNA](https://www.cna.com.tw/news/firstnews/201810165003.aspx)
 
+## Kolas Yotaka,徐榛蔚,李俊俋,林麗蟬,洪宗熠,莊瑞雄,葉宜津,賴瑞隆,鄭麗君,陳其邁,顧立雄,高志鵬,黃昭順
+
+- [沃草國會無雙 | 沃草國會無雙](https://musou.tw/focuses/1159)
+
 ## Kolas Yotaka,李俊俋,段宜康,蔡易餘
 
 - [沃草國會無雙 | 沃草國會無雙](https://musou.tw/focuses/1476)
@@ -229,6 +233,14 @@
 
 - [民進黨代表高喊韓國瑜凍蒜　坦言對陳菊失望 | 蘋果日報](https://tw.appledaily.com/new/realtime/20181016/1448695/)
 
+## 劉宏文
+
+- [梅山鄉立圖書館閱讀達人排行榜頒獎-學習| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=9&id=40053)
+
+## 劉建國,林淑芬,黃秀芳
+
+- [沃草國會無雙 | 沃草國會無雙](https://musou.tw/focuses/1444)
+
 ## 劉曉玫
 
 - [傅崐萁政績「營養午餐」 蔡碧仲：不會停 | 2018九合一選舉](https://udn.com/vote2018/story/7328/3425701)
@@ -293,6 +305,10 @@
 ## 吳寶玉,宋楚瑜,李慶安,楊烈,盧秀燕
 
 - [華視簡介 - 關於華視](https://www.cts.com.tw/about/cts/aboutcts.htm#)
+
+## 吳志揚
+
+- [中職／桃猿重大消息宣布　聯盟會長、秘書長都不知情 | ETtoday運動雲 | ETtoday新聞雲](https://sports.ettoday.net/news/1283005)
 
 ## 吳志揚,吳敦義,朱立倫,林士昌,楊正中,王金平,胡志強,蔡英文,謝典霖,馬英九
 
@@ -405,6 +421,10 @@
 
 - [北市預算明政黨協商 柯文哲二備金成焦點 | 2018九合一選舉](https://udn.com/vote2018/story/7323/3425344)
 
+## 周錫瑋,蔡秋敏
+
+- [早期療育服務照顧國際研討會-政治| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=1&id=434)
+
 ## 夷將．拔路兒
 
 - [原民傳統領域通過 首波出爐 | | 聯合新聞網 | 原傳媒](http://www.aborigine.tw/?p=554400#)
@@ -431,6 +451,10 @@
 - [姚文智麵線攤開記者會 端天母地區政見牛肉 | 2018九合一選舉](https://udn.com/vote2018/story/10958/3424642)
 - [姚文智拜票「假」到爆 他PO一張圖笑翻：放棄治療了 - 中時電子報](https://www.chinatimes.com/realtimenews/20181017000020-260407)
 - [姚文智麵線攤開記者會  端天母地區政見牛肉 | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/201810160157.aspx)
+
+## 姚文智,李俊俋,林昶佐,莊瑞雄,賴瑞隆,鄭麗君,陳其邁,高志鵬
+
+- [沃草國會無雙 | 沃草國會無雙](https://musou.tw/focuses/1161)
 
 ## 姚文智,林濁水,柯文哲,賴清德
 
@@ -482,6 +506,14 @@
 ## 宋楚瑜,柯文哲,蔡英文,連戰,陳其邁,陳水扁,韓國瑜,馬英九
 
 - [放言Fount Media ｜ 【情有獨鍾】今年選舉很假](https://www.fountmedia.io/article/1317)
+
+## 尤美女,李昆澤,林淑芬,王定宇,管碧玲,葉宜津,蔡英文,費鴻泰,鄭麗君,陳亭妃,高志鵬
+
+- [沃草國會無雙 | 沃草國會無雙](https://musou.tw/focuses/1435)
+
+## 尤美女,柯文哲,趙天麟,陳怡潔,黃昭順
+
+- [沃草國會無雙 | 沃草國會無雙](https://musou.tw/focuses/1448)
 
 ## 康裕成,許崑源,謝龍介,陳菊,韓國瑜
 
@@ -722,6 +754,7 @@
 ## 曹啟鴻,鍾佳濱
 
 - [阿猴盃全國中小學跆拳道錦標賽-校園| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=6&id=17052)
+- [2010國小單車畢業典禮-校園| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=6&id=17035)
 
 ## 曹明正,蔡英文,陳其邁,陳菊
 
@@ -1077,6 +1110,10 @@
 
 - [影／北農總經理吳音寧：未做什麼去質疑柯市長 | 吳音寧爭議未完 | 要聞 | 聯合新聞網](https://udn.com/news/story/12471/3350205)
 
+## 林郁方,蔡英文
+
+- [國安局前局長：美中兩強競爭下 台灣永遠是一顆棋子 | 政治 | 要聞 | 聯合新聞網](https://udn.com/news/story/6656/3424857?from=udn-hotnews_ch2)
+
 ## 林長春
 
 - [問題疫苗　長生生物公司被處罰91億人民幣｜即時新聞｜兩岸｜on.cc東網](http://hk.on.cc/hk/bkn/cnt/cnnews/20181016/bkn-20181016183618974-1016_00952_001.html)
@@ -1086,6 +1123,10 @@
 ## 林長生
 
 - [無綫新聞 - 兩岸 - 長生生物生產問題疫苗遭罰款 接種致死最高可獲賠65萬 - tvb.com](http://news.tvb.com/greaterchina/5bc600ede603830049e49cf8)
+
+## 林靜儀,王育敏,賴清德,黃國昌
+
+- [沃草國會無雙 | 沃草國會無雙](https://musou.tw/focuses/1489)
 
 ## 林麗蟬,許毓仁
 
@@ -1162,6 +1203,10 @@
 ## 楊雅淳
 
 - [藝術家駐村十鼓文創  譜釋百年糖廠新價值 | PeoPo 公民新聞](https://www.peopo.org/news/345079)
+
+## 江永昌,蔡英文,賴清德
+
+- [沃草國會無雙 | 沃草國會無雙](https://musou.tw/focuses/1461)
 
 ## 江永昌,賴清德
 
@@ -1282,6 +1327,10 @@
 
 - [胡志強要與韓國瑜比一比 「誰才是最清秀的禿頭」 | 2018九合一選舉](https://udn.com/vote2018/story/10958/3422101)
 
+## 胡志強,黃仲生
+
+- [馬來西亞國際食品展開幕-美食| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=3&id=4357)
+
 ## 范坤松,邱鏡淳
 
 - [范坤松關切勞工、交通議題 | 台灣民眾電子報](http://www.allnews.tw/?p=38310)
@@ -1321,6 +1370,7 @@
 - [移師台東國慶煙火 首度施放24吋巨大焰火 -- 前衛即時新聞 AGTV NEWS](http://www.liku.com.tw/list.php?id=6669)
 - [亞泥案三方會談要求真相、安全與環境永續 | 地球公民基金會](https://www.cet-taiwan.org/publication/issue/content/3285)
 - [暴虎馮河、一廂情願的「喜樂島幫主」  –  新公民議會](http://newcongress.tw/?p=14580?shared=email&msg=fail)
+- [北京學者：川普任內 台海沒有戰爭風險 | 兩岸 | 中央社 CNA](https://www.cna.com.tw/news/acn/201810160301.aspx)
 
 ## 蔡英文,賴清德
 
@@ -1420,6 +1470,8 @@
 
 - [無綫新聞 - 港澳 - 中大副教授許金山謀殺妻女罪成 向高院提上訴 - tvb.com](http://news.tvb.com/local/5bc614e9e603831e4de49cf3)
 - [無綫新聞 - 法庭 - 中大副教授許金山謀殺妻女罪成 向高院提上訴 - tvb.com](http://news.tvb.com/parliament/5bc614e9e603831e4de49cf3)
+- [無綫新聞 - 港澳 - 中大副教授許金山謀殺妻女罪成 提出上訴 - tvb.com](http://news.tvb.com/local/5bc64df1e603838d24e49cf7)
+- [無綫新聞 - 法庭 - 中大副教授許金山謀殺妻女罪成 提出上訴 - tvb.com](http://news.tvb.com/parliament/5bc64df1e603838d24e49cf7)
 
 ## 詹江村
 
@@ -1478,6 +1530,7 @@
 - [油價凍漲 戴謙：考量全民生計 無關選舉](https://news.rti.org.tw/news/view/id/428398)
 - [防深澳死灰復燃 賴揆要求後續作業選前完成](https://news.rti.org.tw/news/view/id/428385)
 - [訊息 | 地球公民基金會](https://www.cet-taiwan.org/info?page=7)
+- [找議題 | 沃草國會無雙  | 沃草國會無雙](https://musou.tw/topics/23)
 
 ## 賴清德,賴瑞隆
 
@@ -1641,6 +1694,10 @@
 
 - [【微視蘋】驕傲做自己　我是男同志｜蘋果微視蘋｜火線話題｜蘋果日報｜Apple Daily](https://tw.appledaily.com/column/article/686/rnews/20181006/1441742)
 
+## 陳玉珍
+
+- [高院斥女貪檢：出賣檢察權最深層價值 | 法律前線 | 社會 | 聯合新聞網](https://udn.com/news/story/7321/3425749)
+
 ## 陳生
 
 - [超級英雄即刻救援  助聽障朋友穩定就業揪感心! -- 前衛即時新聞 AGTV NEWS](http://www.liku.com.tw/list.php?id=6452)
@@ -1726,6 +1783,10 @@
 - [解密「黑貓中隊」的背叛與愛情　馬英九周美青也好奇 | 娛樂 | NOWnews 今日新聞](https://www.nownews.com/news/20181016/3017980/)
 - [老黑貓歸隊揭密歷史記憶　馬英九、周美青也來了 - 鏡週刊](https://www.mirrormedia.mg/story/20181016ent030/)
 
+## 馬英九,黃仲生
+
+- [縣府萬人免費保腸篩檢計畫-健康| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=8&id=4382)
+
 ## 馬躍‧比吼
 
 - [政經 | 原傳媒](http://www.aborigine.tw/?cat=2)
@@ -1739,6 +1800,10 @@
 
 - [投資印尼傳捷報 中油：可帶動中下游供應鏈 | 財經 | 新頭殼 Newtalk](https://newtalk.tw/news/view/2018-10-16/153570)
 - [可麗餅餐車傳愛 感化受刑人 | 台灣民眾電子報](http://www.allnews.tw/?p=38247)
+
+## 黃仲生
+
+- [臺灣自行車日臺中清泉崗大會師-旅遊| 數位台灣地方新聞](http://news.tnn.tw/news.html?c=4&id=4292)
 
 ## 黃國昌
 
