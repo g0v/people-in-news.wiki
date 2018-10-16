@@ -1,3 +1,7 @@
+## 丁守中,姚文智,曾永權,柯文哲
+
+- [【藍估選情】丁守中會險勝？ 曾永權算給你看](https://www.msn.com/zh-tw/news/election2018/%e3%80%90%e8%97%8d%e4%bc%b0%e9%81%b8%e6%83%85%e3%80%91%e4%b8%81%e5%ae%88%e4%b8%ad%e6%9c%83%e9%9a%aa%e5%8b%9d%ef%bc%9f-%e6%9b%be%e6%b0%b8%e6%ac%8a%e7%ae%97%e7%b5%a6%e4%bd%a0%e7%9c%8b/ar-BBOqZhC?li=BBqiNIb)
+
 ## 丁守中,姚文智,柯文哲
 
 - [公園申辦園遊會、柯辦宣揚競總活動 北市局處：管不到 | 大台北 | 地方 | 聯合新聞網](https://udn.com/news/story/7323/3425696?from=udn_mobile_indexrecommend)
@@ -6,9 +10,17 @@
 
 - [這個縣市花最多錢 道路卻最不平 | 資訊圖表 | 2018九合一選舉](https://udn.com/vote2018/graphics/topicfive)
 
+## 何博文
+
+- [市民時報新聞 新北市議員何博文祝福鄉親中秋節愉快](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=39087)
+
 ## 何博文,侯友宜,張宏陸,張瑞山,林秀惠,江永昌,王淑慧,羅致政,蘇貞昌,黃俊哲
 
 - [政績才是王道 蘇貞昌市場拜票凍蒜聲不斷 | 2018九合一選舉](https://udn.com/vote2018/story/10958/3425363)
+
+## 何文海,張雅旻,林佳龍,林祈烽,蔡耀頡
+
+- [自立晚報 - �](http://www.idn.com.tw/news/article_search.php?query=%A5x%A4%A4%A5%AB&x=31&y=11)
 
 ## 余天,蔡英文,陳歐珀,黃素琴
 
@@ -21,6 +33,7 @@
 ## 侯友宜,蘇貞昌
 
 - [學生論壇辦不成 蘇貞昌批侯友宜推責任 | 2018九合一選舉](https://udn.com/vote2018/story/10958/3425554)
+- [侯友宜未表態辯論 只剩蘇貞昌1人 「青年論壇」新北場取消](https://www.msn.com/zh-tw/news/election2018/%e4%be%af%e5%8f%8b%e5%ae%9c%e6%9c%aa%e8%a1%a8%e6%85%8b%e8%be%af%e8%ab%96-%e5%8f%aa%e5%89%a9%e8%98%87%e8%b2%9e%e6%98%8c1%e4%ba%ba-%e3%80%8c%e9%9d%92%e5%b9%b4%e8%ab%96%e5%a3%87%e3%80%8d%e6%96%b0%e5%8c%97%e5%a0%b4%e5%8f%96%e6%b6%88/ar-BBOpLgj?li=BBqiNIb)
 
 ## 劉世芳,姚嘉文,蔡同榮,蔡英文,陳其邁,陳菊
 
@@ -29,6 +42,14 @@
 ## 劉世芳,沈英章,陳其邁,陳菊,韓國瑜
 
 - [民進黨代表高喊韓國瑜凍蒜　坦言對陳菊失望 | 蘋果日報](https://tw.appledaily.com/new/realtime/20181016/1448695/)
+
+## 劉曾玉春,曾玉春,梁為超,葉明月,邱奕勝,鄭文燦,魯明哲
+
+- [市民時報新聞 鄭文燦出席中壢區水尾市民活動中心完工啟用典禮](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=39727)
+
+## 吳志揚,呂玉玲,孔文吉,曾銘宗,林德福,蔡英文,蔣乃辛,許毓仁,費鴻泰,賴士葆,賴清德,陳菊,黃昭順
+
+- [自立晚報 - 鼻孔可以發電       藍打蛇隨棍上](http://www.idn.com.tw/news/news_content.php?catid=1&catsid=2&catdid=0&artid=20181016abcd005)
 
 ## 吳敦義,孔文吉,賴清德
 
@@ -55,6 +76,7 @@
 - [借場地遭打槍　姚文智陣營批「雙重標準」：只准柯文哲辦競選活動-風傳媒](https://www.storm.mg/article/545452)
 - [「台北市確實有沈默螺旋」　人渣文本：反對姚文智的綠營人士不敢表態-風傳媒](https://www.storm.mg/article/544789)
 - [沒時間辯論有時間唱RAP 柯P：這個國家需要辯論嗎? | 2018九合一選舉](https://udn.com/vote2018/story/10958/3424916)
+- [不是菁英嗎？柯P一句話讓網友爆淚](https://www.msn.com/zh-tw/news/national/%e4%b8%8d%e6%98%af%e8%8f%81%e8%8b%b1%e5%97%8e%ef%bc%9f%e6%9f%afp%e4%b8%80%e5%8f%a5%e8%a9%b1%e8%ae%93%e7%b6%b2%e5%8f%8b%e7%88%86%e6%b7%9a/ar-BBOrWdu?li=BBqiNIb)
 
 ## 姚文智,蔡英文,陳建仁
 
@@ -76,9 +98,14 @@
 
 - [新新聞](https://www.new7.com.tw/)
 
+## 曾銘宗
+
+- [公視新聞網](https://news.pts.org.tw/article/409979)
+
 ## 朱立倫
 
 - [傳朱立倫平日請假輔選？ 市府高層：暫無規畫 | 2018九合一選舉](https://udn.com/vote2018/story/10958/3425532)
+- [《市民時報》搜尋引擎](http://citytimes.tw/CategorySearch.aspx?category=%E6%96%B0%E8%81%9E%E9%A0%BB%E9%81%93)
 
 ## 李新,柯文哲
 
@@ -88,9 +115,17 @@
 
 - [油價凍漲到年底 經長：將吸收80億](https://news.rti.org.tw/news/view/id/428447)
 
+## 林文彬
+
+- [九八新聞台](http://www.news98.com.tw/news6_view.asp?nid=737)
+
 ## 林生
 
 - [亞洲U23擊劍錦標賽 陳致傑鈍劍摘銅](https://news.rti.org.tw/news/view/id/428491)
+
+## 柯文哲
+
+- [市民時報新聞 公費流感疫苗今開打 柯文哲:有打有保佑，籲符合接種資格民眾儘速施打](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=39708)
 
 ## 柯文哲,盧逸峰
 
@@ -99,6 +134,10 @@
 ## 柯文哲,陳其邁,韓國瑜
 
 - [韓國瑜小編遭蒐證 柯P：綠營打我也很用力 | 2018九合一選舉](https://udn.com/vote2018/story/10958/3424902)
+
+## 楊貴妃,葉香
+
+- [唐詩背後的故事：為你寫詩的李商隱，未成正果的兩段情 - The News Lens 關鍵評論網](https://www.thenewslens.com/article/105831)
 
 ## 潘孟安
 
@@ -111,6 +150,10 @@
 - [RSS | 蘋果日報](https://tw.appledaily.com/rss)
 - [網站導覽 | 蘋果日報](https://tw.appledaily.com/index/sitemap)
 - [訂閱蘋果 | 蘋果日報](https://tw.appledaily.com/index/subscribe)
+
+## 王春
+
+- [美國FBI已盯上中國「千人計劃」，台灣傳出有33位專家在內 - The News Lens 關鍵評論網](https://www.thenewslens.com/article/106055?utm_source=2016IndexHot&utm_medium=internal&utm_campaign=hot_post)
 
 ## 蔡英文
 
@@ -149,10 +192,19 @@
 - [不是在機場上車！謝長廷當柯南揭中國大阪領事館接駁真相-風傳媒](https://www.storm.mg/article/545451)
 - [關西機場事件 謝長廷追查真相](https://news.rti.org.tw/news/view/id/428493)
 
+## 謝龍介
+
+- [公視新聞網](https://news.pts.org.tw/article/409997)
+
 ## 賴清德
 
 - [環評史上最黑暗！一分鐘看觀塘環評案到底在吵什麼？ | 觀塘案環評過關 | 要聞 | 聯合新聞網](https://udn.com/news/story/12525/3411584)
 - [慘! 無薪假人數暴增至3500人 近3年新高　單一企業通報逾2000人 無薪假人數暴增 - 台視新聞](https://www.ttv.com.tw/news/view/10710160035000N/575)
+- [公視新聞網](https://news.pts.org.tw/article/409983)
+
+## 賴清德,賴瑞隆
+
+- [市民時報新聞 插鼻孔來電言論惹議 沈榮津鞠躬道歉](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=39734)
 
 ## 趙天麟,陳其邁,韓國瑜
 
@@ -165,6 +217,11 @@
 ## 陳其邁,韓國瑜
 
 - [鳥松11名民進黨員挺韓國瑜 明邀韓參加社區敬老千人宴 | 2018九合一選舉](https://udn.com/vote2018/story/10958/3425343)
+- [陳其邁將提告「暗黑軍團」 韓國瑜動怒：我是吃素的嗎？](https://www.msn.com/zh-tw/news/election2018/%e9%99%b3%e5%85%b6%e9%82%81%e5%b0%87%e6%8f%90%e5%91%8a%e3%80%8c%e6%9a%97%e9%bb%91%e8%bb%8d%e5%9c%98%e3%80%8d-%e9%9f%93%e5%9c%8b%e7%91%9c%e5%8b%95%e6%80%92%e6%88%91%e6%98%af%e5%90%83%e7%b4%a0%e7%9a%84%e5%97%8e%ef%bc%9f/ar-BBOrQpy?li=BBqiNIb)
+
+## 陳建仁
+
+- [市民時報新聞 陳建仁副總統發表聖誼專案返國談話](http://citytimes.tw/Newsletter/News.aspx?Iinfo=4&iNumber=39715)
 
 ## 陳文昌
 
