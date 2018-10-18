@@ -34,6 +34,10 @@
 - [公視新聞網](https://news.pts.org.tw/article/403494)
 - [賴揆：台灣經濟基本面佳  會越來越進步 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/201810180195.aspx)
 
+## 丁守中
+
+- [丁守中將設2據點 台北未來館及競選總部 | 九合一選戰焦點 | 要聞 | 聯合新聞網](https://udn.com/news/story/10958/3388863)
+
 ## 丁守中,侯友宜,侯清河,劉增應,劉曉玫,劉櫂豪,劉良彬,吳富彤,吳昌運,姚文智,張天明,張麗善,彭權國,徐定禎,徐榛蔚,徐欣瑩,徐耀昌,朱梅,朱泰平,李承龍,李進勇,李錫錕,林佳瑜,林佳龍,林右昌,林國龍,林姿妙,林明溱,林智堅,林錦坤,柯文哲,楊鎮浯,楊麗環,涂醒哲,潘孟安,王惠美,王麗萍,璩美鳳,盧秀燕,翁章梁,蕭淑麗,蘇明輝,蘇清泉,蘇煥智,蘇盈貴,蘇貞昌,許明財,謝宜璋,謝希誠,謝文進,賴峰偉,趙一先,鄭文燦,鄭清發,陳光,陳光復,陳其邁,陳學聖,陳歐珀,陳永和,陳福海,陳習珍,韓國瑜,饒慶鈴,高思博,魏明谷,魏耀乾,黃偉哲,黃敏惠,黃文玲,黃源甫,黃玉燕
 
 - [準備抽號次！93人挑戰縣市長資格全過關　15議員參選人被刷掉 | ETtoday政治 | ETtoday新聞雲](https://www.ettoday.net/news/20181018/1284374.htm)
@@ -85,6 +89,10 @@
 ## 丁守中,侯友宜,姚文智,朱立倫,林濁水,蔡英文,蘇貞昌,賴清德,陳其邁,韓國瑜
 
 - [劉家昌表態挺韓國瑜　批丁守中唱RAP把票唱跑了 | 蘋果日報](https://tw.appledaily.com/new/realtime/20181017/1449169)
+
+## 丁守中,侯友宜,曾永權,林右昌,林姿妙,林德福,蔡英文,鄭文燦,陳學聖
+
+- [齊聲反深澳燃媒 藍北北基桃宜5縣市長參選人今合體連線 | 政治 | 新頭殼 Newtalk](https://newtalk.tw/news/view/2018-07-31/133583)
 
 ## 丁守中,侯友宜,柯文哲,盧秀燕,蔡英文,賴清德,鄭文燦,陳學聖,陳菊,韓國瑜
 
@@ -211,6 +219,7 @@
 
 - [海軍斥資4.9億籌購無人遙控靶機　監察院：國防部招標規格審查均有違失 | ETtoday政治 | ETtoday新聞雲](https://www.ettoday.net/news/20181018/1284567.htm)
 - [海軍採購靶機成冤大頭？監察院糾正國防部 | 軍事 | 要聞 | 聯合新聞網](https://udn.com/news/story/10930/3429338)
+- [海軍花5億買到研發中靶機 監院糾正國防部 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/201810180322.aspx)
 
 ## 何子凡
 
@@ -300,6 +309,10 @@
 ## 侯友宜,周春米,張天欽,李俊俋,李彥秀,林昶佐,林為洲,段宜康,黃煌雄
 
 - [沃草國會無雙 | 沃草國會無雙](https://musou.tw/focuses/1484)
+
+## 侯友宜,周錫瑋,姚文智,朱立倫,蘇貞昌,陳志明,黃國昌
+
+- [沃草國會無雙 | 沃草國會無雙](https://musou.tw/focuses/1530)
 
 ## 侯友宜,周錫瑋,朱立倫,謝長廷,鄭文燦,黃煌雄
 
@@ -410,6 +423,8 @@
 
 - [詹秀齡：展覽越來越少　蘇貞昌：未來要讓藝術家有好舞台 | 九合一選戰 | NOWnews 今日新聞](https://www.nownews.com/news/20181017/3019788/)
 - [赴樹林忠興宮拜票 侯蘇再度同場不同台　高喊凍蒜! 侯友宜入廟祈福 支持群眾嗨翻 - 台視新聞](https://www.ttv.com.tw/news/view/10710170035000N/575)
+- [侯友宜回收車宣傳戰車 尬蘇貞昌新宣傳車 | 九合一選戰焦點 | 要聞 | 聯合新聞網](https://udn.com/news/story/10958/3429450)
+- [侯友宜回收車宣傳戰車 尬蘇貞昌新宣傳車 | 2018九合一選舉](https://udn.com/vote2018/story/10958/3429450)
 
 ## 侯友宜,蘇貞昌,賴清德
 
@@ -465,6 +480,10 @@
 ## 傅學鵬,劉政鴻,吳富彤,徐定禎,徐志榮,徐耀昌,朱梅,楊麗環,鄭文燦,陳學聖,陳超明
 
 - [新聞 - 自由新聞報新聞網](http://www.freedomnews.com.tw/modules/tadnews/index.php?ncsn=7&g2p=2&loadtime=1539790010)
+
+## 傅崑萁,朱信強,鍾紹和
+
+- [前立委鍾紹和：遭判刑是「傅崑萁案翻版 」 | 法律前線 | 社會 | 聯合新聞網](https://udn.com/news/story/7321/3429543)
 
 ## 凌子楚,涂醒哲,蕭淑麗,黃敏惠
 
@@ -541,6 +560,11 @@
 - [高雄白派動員農會挺韓國瑜 劉世芳：多數農會挺陳其邁 | 2018九合一選舉](https://udn.com/vote2018/story/7327/3429323)
 - [高雄白派動員農會挺韓國瑜 劉世芳：多數農會挺陳其邁 | 高屏離島 | 地方 | 聯合新聞網](https://udn.com/news/story/7327/3429323)
 
+## 劉世芳,蕭漢俊,陳其邁,韓國瑜
+
+- [高市農會動員支持韓國瑜 劉世芳：誰只會噴口水大家很清楚 | 政治 | 新頭殼 Newtalk](https://newtalk.tw/news/view/2018-10-18/154636)
+- [韓國瑜徵監票志工  陳其邁指國民黨有作票前科 | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/201810180350.aspx)
+
 ## 劉世芳,陳其邁
 
 - [臺灣時報](http://www.twtimes.com.tw/index.php?page=news&nid=745589)
@@ -557,9 +581,21 @@
 
 - [市議員劉士州爭取筏子溪自行車專用道已動工 :: 新一代時報 | 平傳媒 - Fair Media](https://www.fairmedia.com.tw/%E8%A6%81%E8%81%9E/39889)
 
+## 劉士州,張耀中,林佳龍,邱素貞
+
+- [Merry Christmas 中市府廣場大改造 | 原傳媒](http://www.aborigine.tw/?p=354197)
+
+## 劉建國,管碧玲
+
+- [沃草國會無雙 | 沃草國會無雙](https://musou.tw/focuses/322)
+
 ## 劉建國,蔣萬安
 
 - [衛福部：一個不漏 7年後消除C肝 | 生活新聞 | 生活 | 聯合新聞網](https://udn.com/news/story/7266/3427941)
+
+## 劉政鴻,吳敦義,徐定禎,徐耀昌,羅雪珠,詹坤金,陳永賢,韓茂賢
+
+- [黃道吉日競總遍地開花 徐耀昌、劉政鴻「王不見王」 | 九合一選戰焦點 | 要聞 | 聯合新聞網](https://udn.com/news/story/10958/3408765)
 
 ## 劉政鴻,吳敦義,蔡培慧
 
@@ -572,6 +608,7 @@
 ## 劉曉玫
 
 - [劉曉玫潮T心標誌 要找回花蓮青年熱情 | 2018九合一選舉](https://udn.com/vote2018/story/10958/3429311)
+- [劉曉玫潮T心標誌 要找回花蓮青年熱情 | 九合一選戰焦點 | 要聞 | 聯合新聞網](https://udn.com/news/story/10958/3429311)
 
 ## 劉曉玫,吳志揚,吳敦義,徐榛蔚,馬英九,高金素梅
 
@@ -585,6 +622,10 @@
 
 - [「宜花更需公車」 參選人訴求便捷 | 2018九合一選舉](https://udn.com/vote2018/story/10958/3427895)
 
+## 劉月娥
+
+- [良緣未遂 《彩樓記》呂蒙正故事   林珀姬教授講南管 四之四 | PeoPo 公民新聞](https://www.peopo.org/news/374727)
+
 ## 劉櫂漳,劉櫂豪,蔡英文,陳明文,饒慶鈴,饒穎奇
 
 - [聲勢看漲 民進黨喊台東可能翻盤 - 中時電子報](https://www.chinatimes.com/newspapers/20181018000565-260118)
@@ -592,6 +633,10 @@
 ## 劉櫂漳,劉櫂豪,饒慶鈴,饒穎奇
 
 - [遭批「饒家族在台東盤據30年」 饒慶鈴：洪耀福可能有一點幻想症](https://www.msn.com/zh-tw/news/national/%e9%81%ad%e6%89%b9%e3%80%8c%e9%a5%92%e5%ae%b6%e6%97%8f%e5%9c%a8%e5%8f%b0%e6%9d%b1%e7%9b%a4%e6%93%9a30%e5%b9%b4%e3%80%8d-%e9%a5%92%e6%85%b6%e9%88%b4%e6%b4%aa%e8%80%80%e7%a6%8f%e5%8f%af%e8%83%bd%e6%9c%89%e4%b8%80%e9%bb%9e%e5%b9%bb%e6%83%b3%e7%97%87/ar-BBOuUCp?li=BBqj0iS)
+
+## 劉櫂豪
+
+- [暖！十餘店家生意不做　冒雨救壓車底女學生 | 蘋果日報](https://tw.appledaily.com/local/realtime/20181018/1450026)
 
 ## 劉櫂豪,劉玉秋,蔡英文
 
@@ -617,6 +662,7 @@
 ## 劉櫂豪,蔡英文,饒慶鈴
 
 - [劉櫂豪打造台東為南島首都 饒慶鈴提經濟創能 | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/201810180287.aspx)
+- [劉櫂豪打造台東為南島首都 饒慶鈴提經濟創能 | 2018九合一選舉](https://udn.com/vote2018/story/10958/3429463)
 
 ## 劉櫂豪,饒慶鈴,黃健庭
 
@@ -686,6 +732,18 @@
 
 - [九八新聞台](http://www.news98.com.tw/print.asp?pid=1&nid=474)
 
+## 吳宗憲,徐其萬,歐炳辰,游吾和,蔡美英,郭蔡美英
+
+- [桃園沿海選情不熱鬧 宣傳車鄉間廣播增選味 | 桃竹苗 | 地方 | 聯合新聞網](https://udn.com/news/story/7324/3429670)
+
+## 吳建德
+
+- [雙子座流星雨即將登場 大雪山追星去 | 原傳媒](http://www.aborigine.tw/?p=343995)
+
+## 吳建德,蕭家亮
+
+- [選前敏感時機 彰化刑事警官大風吹 | 法律前線 | 社會 | 聯合新聞網](https://udn.com/news/story/7321/3429678)
+
 ## 吳志揚
 
 - [中職／王柏融開旅外競標先例 中職當參考再訂制度 | 棒球 | 運動 | 聯合新聞網](https://udn.com/news/story/7001/3427582)
@@ -729,6 +787,10 @@
 ## 吳敏,蘇煥智,韓國瑜,高思博,黃偉哲
 
 - [電影「蕃薯簽」開鏡 台南選將聚焦經濟 | 2018九合一選舉](https://udn.com/vote2018/story/10958/3427799)
+
+## 吳敏,馬英九
+
+- [沃草國會無雙 | 沃草國會無雙](https://musou.tw/focuses/267)
 
 ## 吳敦義
 
@@ -874,6 +936,10 @@
 
 - [沃草國會無雙 | 沃草國會無雙](https://musou.tw/live_streams/123)
 
+## 吳育昇,呂學樟,李俊俋,段宜康,邱議瑩,陳其邁
+
+- [沃草國會無雙 | 沃草國會無雙](https://musou.tw/focuses/846)
+
 ## 吳育昇,姚文智
 
 - [沃草國會無雙 | 沃草國會無雙](https://musou.tw/focuses/812)
@@ -885,6 +951,10 @@
 ## 吳茂昆,洪慈庸,蔡英文
 
 - [否認性騷女學生還爽退　前校長：放棄高額月退金 | 蘋果日報](https://tw.appledaily.com/new/realtime/20181018/1449798)
+
+## 呂學樟
+
+- [沃草國會無雙 | 沃草國會無雙](https://musou.tw/videos/659)
 
 ## 呂志明
 
@@ -911,6 +981,10 @@
 ## 周倪安,柯文哲,蔡英文
 
 - [[轉] 政府只會說「不在暴力下低頭」嗎？  –  新公民議會](http://newcongress.tw?p=13408)
+
+## 周典論,周錫瑋,廖婉汝,潘孟安,蘇清泉
+
+- [潘孟安為周典論站台 民進黨部：他用縣長身分 | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/201810180326.aspx)
 
 ## 周典論,廖文賢
 
@@ -950,6 +1024,10 @@
 
 - [自嘲「我書讀得少」　議員逆勢宣傳獲好評 | 九合一選戰 | NOWnews 今日新聞](https://www.nownews.com/news/20181018/3020989/)
 
+## 夏林清
+
+- [《性平法》修法　不配合調查、亂設單位都要罰 | 蘋果日報](https://tw.appledaily.com/new/realtime/20181018/1450041)
+
 ## 姚文智
 
 - [FOCUS TAIWAN](http://focustaiwan.tw/photos/20181017/enp0004m.aspx)
@@ -967,6 +1045,8 @@
 - [台北市長參選人：當選第一天就禁絕五星旗 | 姚文智 | 台北市長選舉 | 台灣選舉 | 大紀元](http://www.epochtimes.com/b5/18/10/18/n10791958.htm)
 - [禁五星旗牴觸言論自由 陸委會尊重法務部](https://news.rti.org.tw/news/view/id/428729)
 - [北市》姚文智太太現身 回憶白色恐怖過去激動落淚](https://www.msn.com/zh-tw/news/election2018/%e5%8c%97%e5%b8%82%e3%80%8b%e5%a7%9a%e6%96%87%e6%99%ba%e5%a4%aa%e5%a4%aa%e7%8f%be%e8%ba%ab-%e5%9b%9e%e6%86%b6%e7%99%bd%e8%89%b2%e6%81%90%e6%80%96%e9%81%8e%e5%8e%bb%e6%bf%80%e5%8b%95%e8%90%bd%e6%b7%9a/ar-BBOxNTW?li=BBqiNIb)
+- [白色恐怖受難團體後援會 姚文智太太潘瓊琪現身 | 2018九合一選舉](https://udn.com/vote2018/story/10958/3429461)
+- [端出「國際招商」政策牛肉　姚文智：當選後要當「招商市長」-風傳媒](https://www.storm.mg/article/550320)
 
 ## 姚文智,朱立倫,柯文哲,蔡英文,郁慕明,陳水扁,韓國瑜,馬英九
 
@@ -983,6 +1063,10 @@
 ## 姚文智,李登輝,柯文哲,潘孟安,蔡英文,謝長廷,賴清德,陳其邁,韓國瑜,馬英九
 
 - [吳典蓉專欄：不罵中國就不會選-風傳媒](https://www.storm.mg/article/548445)
+
+## 姚文智,林世宗,柯文哲,蔡英文,陳明仁
+
+- [和議員不熟？聯合造勢海報　姚文智辦公室竟漏掉1議員-風傳媒](https://www.storm.mg/article/550551)
 
 ## 姚文智,林佳龍,賴清德
 
@@ -1007,6 +1091,10 @@
 
 - [影／昨批小英今改口 姚文智:感謝總統多次協助 | 2018九合一選舉](https://udn.com/vote2018/story/10958/3429417)
 
+## 姚文智,林姿妙,王世堅,陳亭妃,陳歐珀,陳永來,陳致中,韓國瑜
+
+- [【宜蘭選戰】林姿妙兒女遭起底　經營礦業公司曾越界開採被裁罰 | 蘋果日報](https://tw.appledaily.com/politics/realtime/20181018/1449998)
+
 ## 姚文智,林濁水
 
 - [登廣告禁掛五星旗 姚文智：我不同意法務部說這是言論自由 | 政治 | 新頭殼 Newtalk](https://newtalk.tw/news/view/2018-10-18/154363)
@@ -1026,6 +1114,10 @@
 
 - [姚文智批柯P閃躲辯論 柯媽反嗆：秤秤自己斤兩 | 2018九合一選舉](https://udn.com/vote2018/story/10958/3426243)
 - [姚文智批柯文哲躲辯論 柯媽回嗆「沒路用」 | 2018九合一選舉](https://udn.com/vote2018/story/10958/3427882)
+
+## 姚文智,柯文哲,王世堅,蔡英文
+
+- [談轉型正義 姚文智兩度cue年輕人：這不是被意識形態綁架 | 政治 | 新頭殼 Newtalk](https://newtalk.tw/news/view/2018-10-18/154622)
 
 ## 姚文智,柯文哲,王世堅,蔡英文,賴清德
 
@@ -1071,6 +1163,8 @@
 - [影／「站台力道可再強一點」姚暗指蔡總統批柯太少 | 2018九合一選舉](https://udn.com/vote2018/story/10958/3428970)
 - [台北》為何民調這麼低 姚文智的新藉口讓大家都跪了](https://www.msn.com/zh-tw/news/election2018/%e5%8f%b0%e5%8c%97%e3%80%8b%e7%82%ba%e4%bd%95%e6%b0%91%e8%aa%bf%e9%80%99%e9%ba%bc%e4%bd%8e-%e5%a7%9a%e6%96%87%e6%99%ba%e7%9a%84%e6%96%b0%e8%97%89%e5%8f%a3%e8%ae%93%e5%a4%a7%e5%ae%b6%e9%83%bd%e8%b7%aa%e4%ba%86/ar-BBOxdet?li=BBqj0iS)
 - [葛特曼再度指控 柯文哲：典型恩將仇報](https://news.rti.org.tw/news/view/id/428716)
+- [昨說蔡英文力道不夠 姚文智今又「提問」求釐清 | 2018九合一選舉](https://udn.com/vote2018/story/10958/3429539)
+- [白色恐怖受難團體成立後援會 姚文智偕妻出席 | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/201810180338.aspx)
 
 ## 姚文智,柯文哲,蔡英文,蘇貞昌
 
@@ -1093,6 +1187,7 @@
 - [台北》繼賴清德之後 姚文智槓上蔡英文總統？ 網：瘋了吧 - 中時電子報](https://www.chinatimes.com/realtimenews/20181018002053-260407)
 - [姚文智稱蔡英文「打柯」力道不足　柯文哲：她考量反作用力 -- 上報 / 焦點](https://www.upmedia.mg/news_info.php?SerialNo=50178)
 - [姚怨蔡總統批柯太少 柯:小心反作用力　柯媽槓姚沒路用 柯:因為姚的指控不實 - 台視新聞](https://www.ttv.com.tw/news/view/10710180015100N/575)
+- [姚文智新一波宣傳活動 25日辦台北光復節 | 九合一選戰焦點 | 要聞 | 聯合新聞網](https://udn.com/news/story/10958/3427569)
 
 ## 姚文智,柯文哲,費鴻泰,陳彥伯
 
@@ -1126,6 +1221,10 @@
 
 - [沃草國會無雙 | 沃草國會無雙](https://musou.tw/live_streams/155)
 
+## 孫素娥,徐耀昌,黎旭欽
+
+- [首都客運買泓赫地發展電動車 徐耀昌保證泓赫絕不設廠 | 2018九合一選舉](https://udn.com/vote2018/story/7324/3429452)
+
 ## 宋楚瑜
 
 - [新聞 - 自由新聞報新聞網](http://www.freedomnews.com.tw/modules/tadnews/index.php?ncsn=9&g2p=6&loadtime=1539821795)
@@ -1150,6 +1249,7 @@
 ## 尤美女
 
 - [借鏡公投大國瑞士　台灣為何衝突連連？ | 名家 | 三立新聞網  SETN.COM](https://www.setn.com/News.aspx?NewsID=444110)
+- [借鏡公投大國瑞士 台灣為何衝突連連？](https://today.line.me/tw/pc/article/%E5%80%9F%E9%8F%A1%E5%85%AC%E6%8A%95%E5%A4%A7%E5%9C%8B%E7%91%9E%E5%A3%AB+%E5%8F%B0%E7%81%A3%E7%82%BA%E4%BD%95%E8%A1%9D%E7%AA%81%E9%80%A3%E9%80%A3%EF%BC%9F-qyVBKW)
 
 ## 尤美女,廖正井,張志誠,林淑芬,陳根德
 
@@ -1162,6 +1262,10 @@
 ## 尤美女,林昶佐,顧立雄
 
 - [沃草國會無雙 | 沃草國會無雙](https://musou.tw/focuses/1129)
+
+## 尤美女,柯建銘,段宜康
+
+- [沃草國會無雙 | 沃草國會無雙](https://musou.tw/live_streams/639?state=forecast)
 
 ## 尤美女,柯建銘,蔡英文,許毓仁
 
@@ -1203,6 +1307,14 @@
 ## 康裕成,陳其邁
 
 - [推動消防改革 陳其邁允推動勤務專責化 | 2018九合一選舉](https://udn.com/vote2018/story/10958/3429422)
+
+## 廖國棟,羅淑蕾,葉宜津
+
+- [沃草國會無雙 | 沃草國會無雙](https://musou.tw/focuses/723)
+
+## 廖正井,林淑芬,江惠貞,盧秀燕,費鴻泰,馬英九
+
+- [沃草國會無雙 | 沃草國會無雙](https://musou.tw/focuses/309)
 
 ## 張世傑
 
@@ -1260,9 +1372,17 @@
 
 - [中西區市議員候選人張彥彤競總成立 千名支持者喊凍蒜 :: 新一代時報 | 平傳媒 - Fair Media](https://www.fairmedia.com.tw/%E8%A6%81%E8%81%9E/39845)
 
+## 張宏銘,林慧如
+
+- [影／林慧如建構老人醫療宅配通　照護鄉里老人 | 九合一選戰 | NOWnews 今日新聞](https://www.nownews.com/news/20181018/3020258/)
+
 ## 張宏陸
 
 - [岸裡一百年優秀校友回娘家 :: 新一代時報 | 平傳媒 - Fair Media](https://www.fairmedia.com.tw/%E6%95%99%E8%82%B2/39936)
+
+## 張宏陸,葉金鳳,賴瑞隆,陳其邁
+
+- [沃草國會無雙 | 沃草國會無雙](https://musou.tw/focuses/1447)
 
 ## 張家興,陳宜民,韓國瑜
 
@@ -1275,6 +1395,10 @@
 ## 張廖萬堅
 
 - [楊坤賜創新用心永續建設福林里 :: 新一代時報 | 平傳媒 - Fair Media](https://www.fairmedia.com.tw/%E8%A6%81%E8%81%9E/39906)
+
+## 張建榮,文祖湘,林成功
+
+- [宜蘭縣五合一選舉「5位博士」參選為歷次選舉之最 選民素質也會提昇嗎？ – 指傳媒 Fingermedia](http://www.fingermedia.tw/?p=655474)
 
 ## 張志誠
 
@@ -1300,6 +1424,10 @@
 ## 張忠謀,翁章梁
 
 - [翁章梁吳芳銘提假牙補助　吳育仁轟無差別買票 | 蘋果日報](https://tw.appledaily.com/new/realtime/20181016/1448465/)
+
+## 張忠謀,蔡英文
+
+- [China's 'little tricks' won't hamper Taiwan in APEC: foreign minister | Politics | FOCUS TAIWAN - CNA ENGLISH NEWS](http://focustaiwan.tw/news/aipl/201810040015.aspx)
 
 ## 張慶忠,徐永明
 
@@ -1418,6 +1546,7 @@
 - [Taiwan opens e-Gate clearance program for Australians | Politics | FOCUS TAIWAN - CNA ENGLISH NEWS](http://focustaiwan.tw/news/aipl/201810040006.aspx)
 - [內政部推宗教團體法立法 徐國勇盼宗教界支持](https://news.rti.org.tw/news/view/id/428721)
 - [徐國勇：科技讓國境管理與通關便利獲平衡](https://news.rti.org.tw/news/view/id/427093)
+- [徐國勇視察高雄新市鎮 力促第二科學園區加速開發 | 一零一傳媒](https://www.101newsmedia.com/news/48933)
 
 ## 徐國勇,李俊俋,李昆澤,林俊憲,王定宇,高志鵬
 
@@ -1471,6 +1600,10 @@
 
 - [國民黨宜花東3選將同台 推「黃金廊帶」共同政見](https://news.rti.org.tw/news/view/id/428569)
 
+## 徐欣瑩
+
+- [徐欣瑩抹黑影片上電視牆 團隊今提告 | 2018九合一選舉](https://udn.com/vote2018/story/10958/3429628)
+
 ## 徐欣瑩,柯文哲,邱鏡淳,鄭永金
 
 - [鄭朝方重陽節提恢復發老人年金     要讓長輩幸福有感 – 指傳媒 Fingermedia](http://www.fingermedia.tw/?p=655283)
@@ -1495,6 +1628,11 @@
 
 - [時力：66名非藍綠議員參選人 涉賄選、貪污、殺人... | 2018九合一選舉](https://udn.com/vote2018/story/10958/3428443)
 - [時代力量公布無黨籍涉案名單　網驚：殺人判無期還可參選？ | 政治 | 三立新聞網  SETN.COM](https://www.setn.com/News.aspx?NewsID=444112)
+- [殺人、恐嚇取財都上榜！時代力量公布藍綠兩黨外議員候選人涉案名單-風傳媒](https://www.storm.mg/article/550319)
+
+## 徐耀昌
+
+- [泓赫熔融爐撤案 首都電動巴士研發進駐苗栗 | 地方 | 中央社 CNA](https://www.cna.com.tw/news/aloc/201810180344.aspx)
 
 ## 徐耀昌,曾美露
 
@@ -1577,6 +1715,10 @@
 
 - [以核養綠補件敗部復活　藍委要中選會道歉 - 鏡週刊](https://www.mirrormedia.mg/story/20181018edi005/)
 
+## 曾銘宗,朱立倫,蔡正元,蔡英文
+
+- [布局2018縣市長選舉？　藍營首要目標守住新北！ | 一零一傳媒](https://www.101newsmedia.com/news/27909)
+
 ## 曾銘宗,李俊俋,林聰賢,柯文哲
 
 - [公視新聞網](https://news.pts.org.tw/article/402256)
@@ -1620,6 +1762,10 @@
 ## 朱立倫,柯文哲
 
 - [沃草國會無雙 | 沃草國會無雙](https://musou.tw/focuses/249)
+
+## 朱立倫,王世堅,蔡英文,韓國瑜
+
+- [每賭必輸的男人 王世堅三賭三輸又下注　藍八仙過海就跳海 成海裡回來的男人 - 台視新聞](https://www.ttv.com.tw/news/view/10710180025300N/575)
 
 ## 朱立倫,陳菊
 
@@ -1679,6 +1825,11 @@
 - [妙齡女上吊亡　舊愛找新歡算帳！衝殯儀館開8槍2傷 | 蘋果日報](https://tw.appledaily.com/new/realtime/20181017/1448919/)
 - [離奇！結婚1天就離婚　女忽送醫冒出放符養小鬼說 | 蘋果日報](https://tw.appledaily.com/new/realtime/20181018/1449625/)
 - [離奇！結婚1天就離婚　女恍神送醫扯出「放符養小鬼」 | 蘋果日報](https://tw.appledaily.com/local/realtime/20181018/1449625)
+- [吳鳳科大參加馬來西亞廚藝賽　勇奪托盤團體特金 | 蘋果日報](https://tw.appledaily.com/new/realtime/20181018/1450034)
+
+## 李建興
+
+- [應注意而未注意？7旬爺穿越馬路遭撞死　騎士過失致死送辦 | 社會 | 三立新聞網  SETN.COM](https://www.setn.com/News.aspx?NewsID=444364)
 
 ## 李建興,江聰淵
 
@@ -1791,6 +1942,14 @@
 - [李朝卿因案被停職後低調當志工 修補馬路 | 中彰投 | 地方 | 聯合新聞網](https://udn.com/news/story/7325/3429479?from=udn-ch1_breaknews-1-0-news)
 - [前南投縣長李朝卿貪污案判決定讞 8個貪污罪刑度加總98年](https://www.msn.com/zh-tw/news/national/%e5%89%8d%e5%8d%97%e6%8a%95%e7%b8%a3%e9%95%b7%e6%9d%8e%e6%9c%9d%e5%8d%bf%e8%b2%aa%e6%b1%a1%e6%a1%88%e5%88%a4%e6%b1%ba%e5%ae%9a%e8%ae%9e-8%e5%80%8b%e8%b2%aa%e6%b1%a1%e7%bd%aa%e5%88%91%e5%ba%a6%e5%8a%a0%e7%b8%bd98%e5%b9%b4/ar-BBOxNe0?li=BBqiNIb)
 - [貪汙重判！茶葉罐藏30萬現金　前南投縣長李朝卿確定入獄 | 政治 | NOWnews 今日新聞](https://www.nownews.com/news/20181018/3021587/)
+- [前南投縣長李朝卿　8貪汙罪重判「98年」　 | 即時新聞 | 新聞 | 壹電視 NextTV](http://www.nexttv.com.tw/news/realtime/politics/12173188/%E5%89%8D%E5%8D%97%E6%8A%95%E7%B8%A3%E9%95%B7%E6%9D%8E%E6%9C%9D%E5%8D%BF%E3%80%808%E8%B2%AA%E6%B1%99%E7%BD%AA%E9%87%8D%E5%88%A4%E3%80%8C98%E5%B9%B4%E3%80%8D)
+- [收賄判刑98年將入監　李朝卿驚呼：「怎麼會這樣」 | 蘋果日報](https://tw.appledaily.com/politics/realtime/20181018/1449993)
+- [連風災救命錢都要A　前南投縣長李朝卿遭判98年定讞 - 鏡週刊](https://www.mirrormedia.mg/story/20181018inv004/)
+- [涉8件貪污罪被重判　前南投縣長李朝卿確定要坐牢-風傳媒](https://www.storm.mg/article/550321)
+
+## 李朝卿,柯文哲,王世堅,韓國瑜
+
+- [NOW晚報／韓國瑜若當選　王世堅：我真的又要去跳海了 | 政治 | NOWnews 今日新聞](https://www.nownews.com/news/20181018/3021953/)
 
 ## 李朝卿,王世堅
 
@@ -1803,6 +1962,7 @@
 ## 李朝卿,邱議瑩,鍾紹和,黃健庭
 
 - [前立委鍾紹和收賄300萬 判刑7年6月須入監 | 司法 | 新頭殼 Newtalk](https://newtalk.tw/news/view/2018-10-18/154567)
+- [前立委鍾紹和收賄300萬 判刑7年6月須入監](https://today.line.me/tw/pc/article/%E5%89%8D%E7%AB%8B%E5%A7%94%E9%8D%BE%E7%B4%B9%E5%92%8C%E6%94%B6%E8%B3%84300%E8%90%AC+%E5%88%A4%E5%88%917%E5%B9%B46%E6%9C%88%E9%A0%88%E5%85%A5%E7%9B%A3-Xn0kgZ)
 
 ## 李朝卿,鍾紹和
 
@@ -1811,6 +1971,7 @@
 ## 李朝卿,黃健庭
 
 - [牢飯吃定了！ 李朝卿貪污案8罪齊發各判12至14年定讞 | 司法 | 新頭殼 Newtalk](https://newtalk.tw/news/view/2018-10-18/154538)
+- [公視新聞網](https://news.pts.org.tw/article/410240)
 
 ## 李榮宗
 
@@ -1827,6 +1988,10 @@
 ## 李武龍
 
 - [推廣台南水產 南縣區漁會：打折打到骨折了 | 雲嘉南 | 地方 | 聯合新聞網](https://udn.com/news/story/7326/3428146)
+
+## 李淑華,李逸洋
+
+- [公務員請假改以時計  考試院盼速上路 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/201810180334.aspx)
 
 ## 李淑華,黃慶章
 
@@ -1912,6 +2077,12 @@
 - [1028花現愛---讓愛再出發　即將熱鬧展開活動 :: 新一代時報 | 平傳媒 - Fair Media](https://www.fairmedia.com.tw/%E8%A6%81%E8%81%9E/39931)
 - [林佳龍稱住台灣卻想長江黃河很錯亂國台辦批「鬼邏輯」 - 港澳台 - RFI](http://trad.cn.rfi.fr/%E6%B8%AF%E6%BE%B3%E5%8F%B0/20181018-%E6%9E%97%E4%BD%B3%E9%BE%8D%E7%A8%B1%E4%BD%8F%E5%8F%B0%E7%81%A3%E5%8D%BB%E6%83%B3%E9%95%B7%E6%B1%9F%E9%BB%83%E6%B2%B3%E5%BE%88%E9%8C%AF%E4%BA%82%E5%9C%8B%E5%8F%B0%E8%BE%A6%E6%89%B9%E9%AC%BC%E9%82%8F%E8%BC%AF)
 - [中市再添59位社工   林佳龍：社會安全網更綿密](http://www.bcc.com.tw/newsView.3138854)
+- [10月24日《未來市長講》來賓：林佳龍](https://today.line.me/tw/pc/article/10%E6%9C%8824%E6%97%A5%E3%80%8A%E6%9C%AA%E4%BE%86%E5%B8%82%E9%95%B7%E8%AC%9B%E3%80%8B%E4%BE%86%E8%B3%93%EF%BC%9A%E6%9E%97%E4%BD%B3%E9%BE%8D-80gPPE)
+
+## 林佳龍,林建堂
+
+- [中市長夫人關懷平等、梨山偏鄉教育 | 原傳媒](http://www.aborigine.tw/?p=356027)
+- [和平東崎路山溝完成清淤  建設局受好評 | 原傳媒](http://www.aborigine.tw/?p=343884)
 
 ## 林佳龍,林昶佐
 
@@ -1938,6 +2109,10 @@
 ## 林佳龍,江啟臣,盧秀燕,蔡英文,賴清德,陳幸枝,馬英九,黃偉哲
 
 - [新新聞-1615-16期目錄](https://www.new7.com.tw/NewsView.aspx?t=10&i=TXT20180214175730T8A)
+
+## 林佳龍,江肇國
+
+- [台中電競節》8/1洲際迷你蛋登場   吹冷氣欣賞電競高手競技（影） | 電競 | 新頭殼 Newtalk](https://newtalk.tw/news/view/2018-07-30/133314)
 
 ## 林佳龍,王俊傑
 
@@ -2016,6 +2191,10 @@
 
 - [宜蘭拚場…林姿妙邀韓國瑜 陳歐珀請蔡英文 | 九合一選戰焦點 | 要聞 | 聯合新聞網](https://udn.com/news/story/10958/3427884)
 
+## 林家輝
+
+- [公屋儲物室多空置　測量學會斥房署離譜｜即時新聞｜港澳｜on.cc東網](http://hk.on.cc/hk/bkn/cnt/news/20181018/bkn-20181018175104475-1018_00822_001.html)
+
 ## 林岱樺,莊瑞雄
 
 - [公視新聞網](https://news.pts.org.tw/article/410179)
@@ -2035,6 +2214,10 @@
 ## 林幼,鄭麗君
 
 - [臺灣文化日175館所免費參觀　鄭麗君邀大家「說臺灣的故事」 | 台灣英文新聞](https://www.taiwannews.com.tw/ch/news/3554103)
+
+## 林建堂
+
+- [和平區中47線東崎路拓寬工程動工 | 原傳媒](http://www.aborigine.tw/?p=353281)
 
 ## 林建榮
 
@@ -2087,6 +2270,7 @@
 ## 林昶佐,柯文哲
 
 - [林昶佐 - 最新文章  - The News Lens 關鍵評論網](https://www.thenewslens.com/tag/%E6%9E%97%E6%98%B6%E4%BD%90)
+- [我想通了  台灣男兒要出征。。。 | PeoPo 公民新聞](https://www.peopo.org/news/375499)
 
 ## 林昶佐,王榮璋
 
@@ -2100,6 +2284,7 @@
 
 - [專訪／不被路過！米缸沒米　林智堅從臨時上陣到力拼重建 | ETtoday政治 | ETtoday新聞雲](https://www.ettoday.net/news/20180905/1251270.htm)
 - [「童趣方城市」獲熱烈好評 鄭朝方決定加辦場次 | 2018九合一選舉](https://udn.com/vote2018/story/7324/3428882)
+- [睽違4季SBL重回風城 HBL將首度登場](https://www.msn.com/zh-tw/sports/sports-index/%e7%9d%bd%e9%81%954%e5%ad%a3sbl%e9%87%8d%e5%9b%9e%e9%a2%a8%e5%9f%8e-hbl%e5%b0%87%e9%a6%96%e5%ba%a6%e7%99%bb%e5%a0%b4/ar-BBOxOYN)
 
 ## 林智堅,許修睿
 
@@ -2124,6 +2309,14 @@
 - [國會/政策 | 地球公民基金會](https://www.cet-taiwan.org/category/112?page=7)
 - [公投數鈔票方式開票？　林淑芬：恐導致台灣動亂 - 鏡週刊](https://www.mirrormedia.mg/story/20181016inv011/)
 
+## 林淑芬,江惠貞
+
+- [沃草國會無雙 | 沃草國會無雙](https://musou.tw/focuses/319)
+
+## 林淑芬,王育敏
+
+- [沃草國會無雙 | 沃草國會無雙](https://musou.tw/focuses/729)
+
 ## 林滄敏,王惠美,魏明谷
 
 - [專訪／處理台化就是堅持　魏明谷用風光迎接彰化建縣300年 | ETtoday政治 | ETtoday新聞雲](https://www.ettoday.net/news/20180719/1215679.htm)
@@ -2139,6 +2332,10 @@
 ## 林澤民,盧秀燕
 
 - [中選會需要逐一點算連署書，才能確定公投是否成案嗎？ - The News Lens 關鍵評論網](https://www.thenewslens.com/article/106327)
+
+## 林為洲,楊鎮浯,陳超明,顧立雄
+
+- [沃草國會無雙 | 沃草國會無雙](https://musou.tw/videos/1303)
 
 ## 林燕祝,蔡旺詮,高思博,黃偉哲
 
@@ -2244,6 +2441,7 @@
 ## 柯志恩
 
 - [國小生對師生性騷比大專多 教長：還在學習接觸 | 生活 | 中央社 CNA](https://www.cna.com.tw/news/ahel/201810180171.aspx)
+- [貴賓住宿費比選手高 體育署說明白](https://www.msn.com/zh-tw/sports/sports-index/%e8%b2%b4%e8%b3%93%e4%bd%8f%e5%ae%bf%e8%b2%bb%e6%af%94%e9%81%b8%e6%89%8b%e9%ab%98-%e9%ab%94%e8%82%b2%e7%bd%b2%e8%aa%aa%e6%98%8e%e7%99%bd/ar-BBOxClE)
 
 ## 柯文哲
 
@@ -2289,6 +2487,8 @@
 - [兩岸一家親 - 最新文章  - The News Lens 關鍵評論網](https://www.thenewslens.com/tag/%E5%85%A9%E5%B2%B8%E4%B8%80%E5%AE%B6%E8%A6%AA)
 - [北市選委會明抽籤　柯Ｐ將請總幹事小野代抽 | 蘋果日報](https://tw.appledaily.com/new/realtime/20181018/1449936/)
 - [新新聞-葛特曼提電郵為憑  柯指選戰打太低級](https://www.new7.com.tw/NewsView.aspx?t=03&i=TXT20181011141412PHI)
+- [【獨家專訪】蘇上豪：以葛特曼「引蛇出洞」　逼柯Ｐ回應無心跳器捐 | 蘋果日報](https://tw.appledaily.com/life/realtime/20181018/1449610)
+- [用字卡代替落落長的文字 | PeoPo 公民新聞](https://www.peopo.org/news/380295)
 
 ## 柯文哲,楊秋興,王世堅,蔡英文,陳其邁,陳菊,韓國瑜,高嘉瑜
 
@@ -2363,6 +2563,8 @@
 - [不押高雄勝負了！王世堅只賭柯文哲落選剃光頭](https://today.line.me/tw/pc/article/%E4%B8%8D%E8%B7%B3%E6%B5%B7%E4%BA%86%EF%BC%81%E7%8E%8B%E4%B8%96%E5%A0%85%E5%8F%AA%E8%B3%AD%E6%9F%AF%E6%96%87%E5%93%B2%E8%90%BD%E9%81%B8%E5%89%83%E5%85%89%E9%A0%AD-wg2GrE)
 - [「跳海」說最新進度！ 陳其邁：我當選王世堅可跟我一起跳海](https://today.line.me/tw/pc/article/%E3%80%8C%E8%B7%B3%E6%B5%B7%E3%80%8D%E8%AA%AA%E6%9C%80%E6%96%B0%E9%80%B2%E5%BA%A6%EF%BC%81+%E9%99%B3%E5%85%B6%E9%82%81%EF%BC%9A%E6%88%91%E7%95%B6%E9%81%B8%E7%8E%8B%E4%B8%96%E5%A0%85%E5%8F%AF%E8%B7%9F%E6%88%91%E4%B8%80%E8%B5%B7%E8%B7%B3%E6%B5%B7-Pnmyn7)
 - [不押高雄勝負了！王世堅只賭柯文哲落選剃光頭 | 政治 | NOWnews 今日新聞](https://www.nownews.com/news/20181018/3021611/)
+- [不跳海改剃光頭 ？王世堅臉書貼鬼娃恰奇光頭照明志 | 政治 | 新頭殼 Newtalk](https://newtalk.tw/news/view/2018-10-18/154613)
+- [若韓國瑜當選? 王世堅:我又要去跳海了　王世堅又賭跳海! 韓國瑜:鼓勵他跳愛河 - 台視新聞](https://www.ttv.com.tw/news/view/10710180025200N/575)
 
 ## 柯文哲,王世堅,韓國瑜
 
@@ -2377,6 +2579,8 @@
 - [【壹週刊】王世堅嗆韓國瑜當選就跳海 死對頭柯P忙補槍 | 蘋果日報](https://tw.appledaily.com/new/realtime/20181018/1449962)
 - [【影片】王世堅嚷光頭跳海 柯P譏：他以前也跳過海啊](https://www.msn.com/zh-tw/news/national/%e3%80%90%e5%bd%b1%e7%89%87%e3%80%91%e7%8e%8b%e4%b8%96%e5%a0%85%e5%9a%b7%e5%85%89%e9%a0%ad%e8%b7%b3%e6%b5%b7-%e6%9f%afp%e8%ad%8f%e4%bb%96%e4%bb%a5%e5%89%8d%e4%b9%9f%e8%b7%b3%e9%81%8e%e6%b5%b7%e5%95%8a/ar-BBOxB9b?li=BBqj0iS)
 - [王世堅嗆高雄變天就跳海　柯文哲：曲棍球還沒吞下去-風傳媒](https://www.storm.mg/article/550098)
+- [韓國瑜當選就跳海？　王世堅改口：不賭高雄 | 即時新聞 | 新聞 | 壹電視 NextTV](http://www.nexttv.com.tw/news/realtime/politics/12172883/%20%E9%9F%93%E5%9C%8B%E7%91%9C%E7%95%B6%E9%81%B8%E5%B0%B1%E8%B7%B3%E6%B5%B7%EF%BC%9F%E3%80%80%E7%8E%8B%E4%B8%96%E5%A0%85%E6%94%B9%E5%8F%A3%EF%BC%9A%E4%B8%8D%E8%B3%AD%E9%AB%98%E9%9B%84)
+- [影／問世堅「賭」為何物？政壇「賭」王三賭三輸 | 2018九合一選舉](https://udn.com/vote2018/video/12269/957770)
 
 ## 柯文哲,王鴻薇
 
@@ -2487,6 +2691,10 @@
 
 - [沃草國會無雙 | 沃草國會無雙](https://musou.tw/focuses/1468)
 
+## 江啟臣,馬文君
+
+- [新新聞-立委要驗輸出許可真偽  海軍未回應](https://www.new7.com.tw/NewsView.aspx?t=08&i=TXT20181011141855XWB)
+
 ## 江永昌,賴清德
 
 - [沃草國會無雙 | 沃草國會無雙](https://musou.tw/live_streams/722?state=forecast)
@@ -2508,6 +2716,7 @@
 ## 沈富雄,陳其邁,韓國瑜
 
 - [放言Fount Media ｜ 《放眼看選舉》高雄綠營翻盤？沈富雄昨在《新聞深喉嚨》稱韓國瑜「贏定了」，今早改口「幾乎贏」](https://www.fountmedia.io/article/1347)
+- [放言Fount Media ｜ 高雄選情民調翻盤韓贏定了？ 陳其邁陣營：內部民調仍領先 韓國瑜：不懈怠，往前衝！](https://www.fountmedia.io/article/1352)
 
 ## 沈富雄,韓國瑜
 
@@ -2548,6 +2757,10 @@
 
 - [19日號次抽籤 南投71名里長參選人注定得第一 | 2018九合一選舉](https://udn.com/vote2018/story/10958/3427832)
 
+## 洪秀柱,王令麟
+
+- [東森電視易主股價漲停　買主茂德張高祥是神祕地產商 | 台灣英文新聞](https://www.taiwannews.com.tw/ch/news/3289309)
+
 ## 涂醒哲
 
 - [涂醒哲请各参选人踊跃接种流感疫苗 | 大纪元](http://www.epochtimes.com/gb/18/10/17/n10789870.htm)
@@ -2566,6 +2779,7 @@
 
 - [嘉市財稅問題 參選人再交火 | 2018九合一選舉](https://udn.com/vote2018/story/10958/3427794)
 - [黃敏惠反對「蘭潭」裝設太陽能板 批涂醒哲暗渡陳倉 | 政治 | 新頭殼 Newtalk](https://newtalk.tw/news/view/2018-10-18/154387)
+- [淨水池設太陽能板　引爆嘉義市民關切 | 九合一選戰 | NOWnews 今日新聞](https://www.nownews.com/news/20181018/3021826/)
 
 ## 涂醒哲,蕭淑麗,黃敏惠,黃進一
 
@@ -2574,6 +2788,7 @@
 ## 涂醒哲,黃敏惠
 
 - [嘉義市長藍綠激戰》涂醒哲自豪「大建設零負債」　黃敏惠：靠加稅全是假象-風傳媒](https://www.storm.mg/article/548127)
+- [淨水場蓋太陽能板蘭潭跟進？ 涂醒哲回批：張冠李戴 | 政治 | 新頭殼 Newtalk](https://newtalk.tw/news/view/2018-10-18/154606)
 
 ## 溫良恭,馬英九
 
@@ -2586,6 +2801,10 @@
 - [屏東市歸來非營利幼兒園揭牌平價收費減輕家長負擔 – 指傳媒 Fingermedia](http://www.fingermedia.tw/?p=655407)
 - [屏東市歸來非營利幼兒園揭牌平價收費減輕家長負擔 | 指傳媒 Fingermedia](http://www.fingermedia.tw/?tag=%e5%b1%8f%e6%9d%b1%e5%b8%82%e6%ad%b8%e4%be%86%e9%9d%9e%e7%87%9f%e5%88%a9%e5%b9%bc%e5%85%92%e5%9c%92%e6%8f%ad%e7%89%8c%e5%b9%b3%e5%83%b9%e6%94%b6%e8%b2%bb%e6%b8%9b%e8%bc%95%e5%ae%b6%e9%95%b7%e8%b2%a0)
 
+## 潘孟安,蔡英文,賴清德
+
+- [賴清德南下屏東開支票 高鐵南延「很快就有好消息」 | 2018九合一選舉](https://udn.com/vote2018/story/10958/3421602)
+
 ## 潘維剛,賴清德,雷倩
 
 - [新聞 - 自由新聞報新聞網](http://www.freedomnews.com.tw/modules/tadnews/index.php?ncsn=7&g2p=9&loadtime=1539790010)
@@ -2593,6 +2812,7 @@
 ## 王世堅
 
 - [搜尋 | 蘋果日報](https://tw.appledaily.com/search/result?querystrS=%E9%99%B3%E5%85%B6%E9%82%81)
+- [【快訊】領不到錢！中信銀ATM大當機　19:00後再使用](https://today.line.me/tw/pc/article/%E9%A0%98%E4%B8%8D%E5%88%B0%E9%8C%A2%EF%BC%81%E4%B8%AD%E4%BF%A1%E9%8A%80ATM%E5%A4%A7%E7%95%B6%E6%A9%9F%E4%BD%95%E6%99%82%E4%BF%AE%E5%BE%A9%E6%9C%AA%E5%AE%9A-Pnm1Jl)
 
 ## 王世堅,蔡英文,陳其邁,韓國瑜
 
@@ -2646,6 +2866,12 @@
 ## 王令麟
 
 - [動物王國9月倒閉 東森集團宣布接手 | 動物星球 | 生活 | 聯合新聞網](https://udn.com/news/story/7470/3429313)
+- [動物王國連鎖店倒閉　東森集團宣布接手 | 台灣英文新聞](https://www.taiwannews.com.tw/ch/news/3555329)
+- [搜尋 動物王國 的結果，第1頁 | 台灣英文新聞](https://www.taiwannews.com.tw/ch/search?keyword=%E5%8B%95%E7%89%A9%E7%8E%8B%E5%9C%8B&page=1)
+- [搜尋 東森集團 的結果，第1頁 | 台灣英文新聞](https://www.taiwannews.com.tw/ch/search?keyword=%E6%9D%B1%E6%A3%AE%E9%9B%86%E5%9C%98&page=1)
+- [搜尋 連鎖店 的結果，第1頁 | 台灣英文新聞](https://www.taiwannews.com.tw/ch/search?keyword=%E9%80%A3%E9%8E%96%E5%BA%97&page=1)
+- [搜尋 王令麟 的結果，第1頁 | 台灣英文新聞](https://www.taiwannews.com.tw/ch/search?keyword=%E7%8E%8B%E4%BB%A4%E9%BA%9F&page=1)
+- [搜尋 自然美 的結果，第1頁 | 台灣英文新聞](https://www.taiwannews.com.tw/ch/search?keyword=%E8%87%AA%E7%84%B6%E7%BE%8E&page=1)
 
 ## 王定宇
 
@@ -2657,6 +2883,7 @@
 - [直播遭酸立場不一！館長怒轟：不思為民服務整天攻擊我？ | 名人網紅 | NOWnews 今日新聞](https://www.nownews.com/news/20181018/3020770/)
 - [直播遭酸立場不一！館長怒轟：不思為民服務整天攻擊我？](https://www.msn.com/zh-tw/news/election2018/%e7%9b%b4%e6%92%ad%e9%81%ad%e9%85%b8%e7%ab%8b%e5%a0%b4%e4%b8%8d%e4%b8%80%ef%bc%81%e9%a4%a8%e9%95%b7%e6%80%92%e8%bd%9f%e4%b8%8d%e6%80%9d%e7%82%ba%e6%b0%91%e6%9c%8d%e5%8b%99%e6%95%b4%e5%a4%a9%e6%94%bb%e6%93%8a%e6%88%91%ef%bc%9f/ar-BBOxcIm?li=BBqj0iS)
 - [高雄》 館長送一排花籃祝高票當選 韓國瑜：感謝患難交心 - 中時電子報](https://www.chinatimes.com/realtimenews/20181018003937-260407)
+- [影／收到「館長」花籃祝高票當選！ 韓國瑜：感謝患難交心 | ETtoday政治 | ETtoday新聞雲](https://www.ettoday.net/news/20181018/1284720.htm)
 
 ## 王定宇,蔡英文
 
@@ -2666,9 +2893,17 @@
 
 - [兩大陸政治犯入台尋庇護 台灣宣布不遣返 | 拒遣返 | 大紀元](http://www.epochtimes.com/b5/18/10/18/n10791009.htm)
 
+## 王定宇,謝龍介,韓國瑜,高思博
+
+- [韓國瑜高雄贏6%？謝龍介疑怕被檢舉　改口：小黃司機說的 | 政治 | 三立新聞網  SETN.COM](https://www.setn.com/News.aspx?NewsID=444353)
+
 ## 王定宇,韓國瑜
 
 - [批「館長」評價高雄碰到韓國瑜就判若兩人？王定宇諷：有一個定是假的](https://www.msn.com/zh-tw/news/national/%e6%89%b9%e3%80%8c%e9%a4%a8%e9%95%b7%e3%80%8d%e8%a9%95%e5%83%b9%e9%ab%98%e9%9b%84%e7%a2%b0%e5%88%b0%e9%9f%93%e5%9c%8b%e7%91%9c%e5%b0%b1%e5%88%a4%e8%8b%a5%e5%85%a9%e4%ba%ba%ef%bc%9f%e7%8e%8b%e5%ae%9a%e5%ae%87%e8%ab%b7%e6%9c%89%e4%b8%80%e5%80%8b%e5%ae%9a%e6%98%af%e5%81%87%e7%9a%84/ar-BBOvauW?li=BBqj0iS)
+
+## 王家貞,蘇貞昌,賴清德,邱莉莉,陳菊,馬英九,高思博,黃偉哲
+
+- [藍轟賴清德任主委違反行政中立 綠：政務職下班可輔選 | 2018九合一選舉](https://udn.com/vote2018/story/10958/3429666)
 
 ## 王岳彬
 
@@ -2727,6 +2962,7 @@
 ## 王惠美,黃文玲
 
 - [「插旗蓋捷運、關說黑心油」？　王惠美慘被白綠抄夾 | ETtoday地方 | ETtoday新聞雲](https://www.ettoday.net/news/20181018/1284370.htm)
+- [影／黃文玲質疑大統案　向王惠美叫陣 | 中彰投 | NOWnews 今日新聞](https://www.nownews.com/news/20181018/3022036/)
 
 ## 王文淵
 
@@ -2749,6 +2985,7 @@
 - [上周被抓今又酒駕 醉男毆警反被壓制送辦 ｜ 一零一傳媒 | 手機版](https://www.101newsmedia.com/m/news/49238)
 - [公視新聞網](https://news.pts.org.tw/article/410178)
 - [4人登山隊縱走能高安東軍　1人高山症1人跌倒求援 | 蘋果日報](https://tw.appledaily.com/local/realtime/20181018/1449637/)
+- [以為是足球？矯情男「腳踢錢包」得手萬元　惡行全被拍下 | 社會 | 三立新聞網  SETN.COM](https://www.setn.com/News.aspx?NewsID=444316&ProjectID=41)
 
 ## 王明,陳水扁
 
@@ -2775,6 +3012,7 @@
 ## 王金平
 
 - [大社工業區降編 經濟部莫當轉型殺手 | 地球公民基金會](https://www.cet-taiwan.org/info/news/3312#navigation)
+- [沃草國會無雙 | 沃草國會無雙](https://musou.tw/focuses/338)
 
 ## 王金平,蕭漢俊,韓國瑜
 
@@ -2793,10 +3031,15 @@
 
 - [自立晚報 - 十年了      高鐵通訊品質還很爛](http://www.idn.com.tw/news/news_content.php?catid=2&catsid=1&catdid=0&artid=20181018abcd004)
 - [影／盧秀燕：中選會已經變成第二個促轉會 | 2018九合一選舉](https://udn.com/vote2018/story/10958/3428556)
+- [10月22日《未來市長講》來賓：盧秀燕](https://today.line.me/tw/pc/article/10%E6%9C%8822%E6%97%A5%E3%80%8A%E6%9C%AA%E4%BE%86%E5%B8%82%E9%95%B7%E8%AC%9B%E3%80%8B%E4%BE%86%E8%B3%93%EF%BC%9A%E7%9B%A7%E7%A7%80%E7%87%95-ZygmL7)
 
 ## 盧秀燕,胡志強,陳世凱
 
 - [台中花博票價貴？綠議員陳世凱駁：平均才146元 | 政治 | 三立新聞網  SETN.COM](https://www.setn.com/News.aspx?NewsID=444018)
+
+## 盧秀燕,蔡其昌,蕭美琴,陳其邁
+
+- [沃草國會無雙 | 沃草國會無雙](https://musou.tw/focuses/301)
 
 ## 盧逸峰
 
@@ -2818,6 +3061,10 @@
 ## 羅明才,蔡英文,賴清德
 
 - [致執政黨！中間選民獻計三策  –  新公民議會](http://newcongress.tw/?p=14589&replytocom=156958#respond)
+
+## 羅淑蕾
+
+- [沃草國會無雙 | 沃草國會無雙](https://musou.tw/videos/612)
 
 ## 羅致政,黃國昌
 
@@ -2870,6 +3117,10 @@
 
 - [謝一麟／第三屆移民工文學獎得獎作品集──《航：破浪而來，逆風中的自由》 - 報導者 The Reporter](https://www.twreporter.org/a/bookreview-literature-award-for-migrants)
 
+## 蔡四結,蘇煥智,陳志峰,黃偉哲
+
+- [大創案 蘇煥智指控黃偉哲涉嫌貪污圖利 | 政治 | 新頭殼 Newtalk](https://newtalk.tw/news/view/2018-10-18/154623)
+
 ## 蔡坤龍
 
 - [衛生紙入馬桶宣導 民眾知多少 | PeoPo 公民新聞](https://www.peopo.org/news/366627#comment-86853)
@@ -2885,6 +3136,7 @@
 ## 蔡正元,馬英九
 
 - [快訊》偵訊逾14小時 馬英九無保請回：我清廉 | 司法 | 新頭殼 Newtalk](https://newtalk.tw/news/view/2017-11-29/105438)
+- [三中案新關鍵錄音內容周刊揭露　馬英九主導賤賣黨產成鐵證 | 台灣英文新聞](https://www.taiwannews.com.tw/ch/news/3555424)
 
 ## 蔡正元,黃國昌
 
@@ -2933,6 +3185,11 @@
 - [[轉] 台灣要生存就要「保密防諜」！  –  新公民議會](http://newcongress.tw?p=13625)
 - [蔡英文：面對大陸打壓　有中南美洲友邦情義相挺 | 兩岸 | NOWnews 今日新聞](https://www.nownews.com/news/20181018/3021325/)
 - [為下一代更好 珍愛桃園藻礁永續生存，環團呼籲天然氣接收站應另行選址 | PeoPo 公民新聞](https://www.peopo.org/news/378135)
+- [鐮刀攻擊最正女憲兵　莽男遭續押 | 蘋果日報](https://tw.appledaily.com/new/realtime/20181018/1450044)
+- [落實選手職涯照顧 體育署推十年方案](https://www.msn.com/zh-tw/sports/sports-index/%e8%90%bd%e5%af%a6%e9%81%b8%e6%89%8b%e8%81%b7%e6%b6%af%e7%85%a7%e9%a1%a7-%e9%ab%94%e8%82%b2%e7%bd%b2%e6%8e%a8%e5%8d%81%e5%b9%b4%e6%96%b9%e6%a1%88/ar-BBOxVrU)
+- [花東居民順利平安回家的路 | PeoPo 公民新聞](https://www.peopo.org/news/379267)
+- [阿布鐸推文:台將投資46億 最快年底簽約　外交部證實投資巴國 藍委批:金錢外交 - 台視新聞](https://www.ttv.com.tw/news/view/10710180026600N/575)
+- [最新文章 - 最新文章 第 3285 頁 - The News Lens 關鍵評論網](https://www.thenewslens.com/latest-article?page=3285)
 
 ## 蔡英文,蘇貞昌,賴清德,陳金德
 
@@ -2962,6 +3219,7 @@
 - [United Daily News: Watch out, three long-time allies gone | Editorial Abstracts | FOCUS TAIWAN - CNA ENGLISH NEWS](http://focustaiwan.tw/news/aopn/201808220015.aspx)
 - [國慶演說揭示國家方向 賴揆：積極辦理](https://news.rti.org.tw/news/view/id/428699)
 - [[轉] 一例一休只需要重點補妝　不用全面換裝  –  新公民議會](http://newcongress.tw?p=12072)
+- [國台辦批評蔡英文賴清德　邱垂正：陸方應停止粗鄙言論 | 兩岸 | NOWnews 今日新聞](https://www.nownews.com/news/20181018/3022032/)
 
 ## 蔡英文,賴清德,魏明谷
 
@@ -2970,6 +3228,10 @@
 ## 蔡英文,連戰
 
 - [「中國應該邀請蔡英文到北京訪問！」川普認證「權威中國通」白邦瑞：中國這麼做有助世界和平-風傳媒](https://www.storm.mg/article/537600)
+
+## 蔡英文,鄭運鵬
+
+- [周六與喜樂島拚場 民進黨要求黨員積極參加自辦活動 | 政治 | 要聞 | 聯合新聞網](https://udn.com/news/story/6656/3429676)
 
 ## 蔡英文,鄭麗君,陳水扁
 
@@ -3038,10 +3300,12 @@
 - [高中母校校刊專訪 蘇嘉全勉人生盡力而為](https://news.rti.org.tw/news/view/id/428715)
 - [感性回憶　蘇嘉全隔空感謝屏東高中花老師 | 政治 | 要聞 | 聯合新聞網](https://udn.com/news/story/6656/3429478?from=udn-ch1_breaknews-1-0-news)
 - [新新聞-長年孤獨守燈塔  國慶領唱護台灣](https://www.new7.com.tw/NewsView.aspx?t=03&i=TXT20181011141724MQ5)
+- [分享人生座右銘 蘇嘉全：盡力而為問心無愧 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/201810180317.aspx)
 
 ## 蘇嘉全,蘇貞昌,陳建仁
 
 - [耕莘醫院50年慶 副總統勉朝全人照顧邁進](https://news.rti.org.tw/news/view/id/428683)
+- [新北每萬人病床數六都之末　蘇貞昌：推動扶老攜幼三關心 | 九合一選戰 | NOWnews 今日新聞](https://www.nownews.com/news/20181018/3022092/)
 
 ## 蘇清泉,郭再添,馬英九
 
@@ -3062,6 +3326,7 @@
 ## 蘇煥智,邱莉莉,高思博,高育仁,黃偉哲
 
 - [遭指「大創門神」貪汙圖利　黃偉哲：可惜、遺憾 | ETtoday地方 | ETtoday新聞雲](https://www.ettoday.net/news/20181018/1284349.htm)
+- [黃陣營：蘇煥智是律師 勿自行審判入人於罪 | 政治 | 新頭殼 Newtalk](https://newtalk.tw/news/view/2018-10-18/154632)
 
 ## 蘇煥智,邱莉莉,黃偉哲
 
@@ -3093,6 +3358,7 @@
 - [影 / 作伙疼惜咱新北　蘇貞昌、賴清德期盼新北更新更好 | 九合一選戰 | NOWnews 今日新聞](https://www.nownews.com/news/20181018/3020741/)
 - [放言Fount Media ｜ 賴神來力挺！蘇貞昌再推蘇賴合體廣告與動態貼圖](https://www.fountmedia.io/article/1348)
 - [放言Fount Media ｜ 搜尋](https://www.fountmedia.io/search/keyword?q=%E8%B2%BC%E5%9C%96)
+- [衝衝衝戰車亮相　將深入新北各地傳達會做事的理念 | 九合一選戰 | NOWnews 今日新聞](https://www.nownews.com/news/20181018/3022137/)
 
 ## 蘇貞昌,賴清德,郝龍斌
 
@@ -3115,6 +3381,10 @@
 
 - [質疑8千選務人員缺快速補足 韓國瑜號召外部監票志工 | 2018九合一選舉](https://udn.com/vote2018/story/7327/3429321)
 
+## 許毓仁
+
+- [立委指中國挖空台灣學者 教長：高教人才流動很正常 | 生活新聞 | 生活 | 聯合新聞網](https://udn.com/news/story/7266/3429671)
+
 ## 許瑞貴
 
 - [公視新聞網](https://news.pts.org.tw/article/410201)
@@ -3128,6 +3398,7 @@
 
 - [籃協理事長謝典霖：盼2019瓊斯盃在彰化舉行 | 運動 | 中央社 CNA](https://www.cna.com.tw/news/aspt/201810170382.aspx)
 - [籃協理事長謝典霖　盼推中部運動園區 | 運動 | 三立新聞網  SETN.COM](https://www.setn.com/News.aspx?NewsID=443899)
+- [籃球》落實職業化！謝典霖呼籲興建彰化新場館](https://www.msn.com/zh-tw/sports/sports-index/%e7%b1%83%e7%90%83%e3%80%8b%e8%90%bd%e5%af%a6%e8%81%b7%e6%a5%ad%e5%8c%96%ef%bc%81%e8%ac%9d%e5%85%b8%e9%9c%96%e5%91%bc%e7%b1%b2%e8%88%88%e5%bb%ba%e5%bd%b0%e5%8c%96%e6%96%b0%e5%a0%b4%e9%a4%a8/ar-BBOxWkA)
 
 ## 謝明源
 
@@ -3172,6 +3443,7 @@
 - [Rti 中央廣播電臺](http://www.rti.org.tw/print/?params_type=&type=news&recordId=428694&dao=news&url=http%253A%252F%252Fnews.rti.org.tw%252Fnews%252Fdetail%252F%253FrecordId%253D428694)
 - [公費流感疫苗開打 賴揆帶頭接種籲民眾保健康 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/201810180198.aspx)
 - [選前利多　農民職災保險11月開辦　117萬人受惠 | 政治 | NOWnews 今日新聞](https://www.nownews.com/news/20181018/3020776/)
+- [照顧優秀運動選手 體育署提10年計畫](https://www.msn.com/zh-tw/sports/sports-index/%e7%85%a7%e9%a1%a7%e5%84%aa%e7%a7%80%e9%81%8b%e5%8b%95%e9%81%b8%e6%89%8b-%e9%ab%94%e8%82%b2%e7%bd%b2%e6%8f%9010%e5%b9%b4%e8%a8%88%e7%95%ab/ar-BBOxJW3)
 
 ## 賴清德,陳超明
 
@@ -3234,9 +3506,17 @@
 
 - [臺灣時報](http://www.twtimes.com.tw/index.php?page=news&nid=745219)
 
+## 郁慕明,陳福海
+
+- [Kinmen magistrate opens election campaign office | Politics | FOCUS TAIWAN - CNA ENGLISH NEWS](http://focustaiwan.tw/news/aipl/201810180020.aspx)
+
 ## 郝龍斌,陳菊
 
 - [放言Fount Media ｜ 「痞子英雄」帶動文創經濟！高雄的軟實力城市行銷學](https://www.fountmedia.io/article/1346)
+
+## 郭國文
+
+- [搶攻親子票！南市議員參選人打造捷運主題館好好玩 | 2018九合一選舉](https://udn.com/vote2018/story/7326/3429204)
 
 ## 鄭志龍
 
@@ -3250,6 +3530,8 @@
 - [國旗屋自費舉辦國慶升旗典禮 | PeoPo 公民新聞](https://www.peopo.org/news/380995)
 - [桃園警擊斃通緝犯 高等法院判國賠150萬定讞](https://today.line.me/tw/pc/article/%E6%A1%83%E5%9C%92%E8%AD%A6%E6%93%8A%E6%96%83%E9%80%9A%E7%B7%9D%E7%8A%AF+%E9%AB%98%E7%AD%89%E6%B3%95%E9%99%A2%E5%88%A4%E5%9C%8B%E8%B3%A0150%E8%90%AC%E5%AE%9A%E8%AE%9E-pgXgJp)
 - [​員警擊斃通緝犯遭判國賠150萬　鄭文燦：市府全數負擔](https://today.line.me/tw/pc/article/%E8%AD%A6%E6%93%8A%E6%96%83%E9%80%9A%E7%B7%9D%E7%8A%AF%E5%88%A4%E5%9C%8B%E8%B3%A0150%E8%90%AC+%E9%84%AD%E6%96%87%E7%87%A6%EF%BC%9A%E5%B8%82%E5%BA%9C%E5%85%A8%E6%95%B8%E8%B2%A0%E6%93%94-B9e0Ln)
+- [自立晚報 - 桃園親子館擴館 鄭：目標3年內達到30個親子館](http://www.idn.com.tw/news/news_content.php?catid=5&catsid=3&catdid=0&artid=20181018sean005)
+- [公視新聞網](https://news.pts.org.tw/article/410241)
 
 ## 鄭文燦,陳學聖
 
@@ -3268,6 +3550,7 @@
 - [新聞 - 自由新聞報新聞網](http://www.freedomnews.com.tw/modules/tadnews/index.php?ncsn=7&g2p=10&loadtime=1539790010)
 - [臺灣文化日蔣渭水悠遊卡隆重發行　義美推商品折扣共襄盛舉 | 台灣英文新聞](https://www.taiwannews.com.tw/ch/news/3554263#)
 - [西港糖鐵保留行動等團體呼籲文化部應善盡職責，督導台南市政府重視文資保存  | PeoPo 公民新聞](https://www.peopo.org/news/377805)
+- [沃草國會無雙 | 沃草國會無雙](https://musou.tw/live_streams/729?state=forecast)
 
 ## 鄭麗君,陳學聖
 
@@ -3293,6 +3576,10 @@
 - [37博士班招生掛蛋 沒人要讀？問題在出路！ | 大學研究所 | 文教 | 聯合新聞網](https://udn.com/news/story/6928/3428791)
 - [助博班招生 大學建議提升就業狀況薪資待遇 | 生活 | 中央社 CNA](https://www.cna.com.tw/news/ahel/201810180300.aspx)
 
+## 陳光
+
+- [台面板業首波西進高階主管幾乎已全數退場　大陸挖角動作少很多　搶人才大戰近尾聲](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?CnlID=1&id=0000544396_IR52YDNAL9FQNR5LJNW2S)
+
 ## 陳光,陳光復
 
 - [澎湖虎井嶼貓島地景藝術　陳光復肯定 - 精彩這一刻](https://news.rti.org.tw/news/imageSlide/id/1795/imageId/518177)
@@ -3307,6 +3594,8 @@
 - [民進黨「反併吞護台灣大遊行」意義為何？謝寒冰揭密 | 政治 | NOWnews 今日新聞](https://www.nownews.com/news/20181018/3020384/)
 - [陳其邁牽手吳虹前進市場拜票　攤商搶握手、送粽子祝「包中」！ | ETtoday地方 | ETtoday新聞雲](https://www.ettoday.net/news/20181018/1284356.htm)
 - [從凌晨到黃昏！陳其邁：打造前鎮觀光漁港、計程車結合公共服務 | ETtoday地方 | ETtoday新聞雲](https://www.ettoday.net/news/20181018/1284341.htm)
+- [承諾消防改革 陳其邁：提高預算補齊裝備 | 政治 | 新頭殼 Newtalk](https://newtalk.tw/news/view/2018-10-18/154647)
+- [推動消防改革　陳其邁：勤務專責化、降低消防員負擔 | 政治 | 三立新聞網  SETN.COM](https://www.setn.com/News.aspx?NewsID=444366)
 
 ## 陳其邁,陳宜民,韓國瑜
 
@@ -3353,6 +3642,7 @@
 - [趙麗穎馮紹峰結婚胡歌躺著也中槍！？盤點8位中日韓未婚「公共財男神」](https://today.line.me/tw/pc/article/%E9%A6%AE%E7%B4%B9%E5%B3%B0%E7%B5%90%E5%A9%9A%E8%83%A1%E6%AD%8C%E8%BA%BA%E6%A7%8D%EF%BC%81%EF%BC%9F%E7%9B%A4%E9%BB%9E8%E4%BD%8D%E6%9C%AA%E5%A9%9A%E3%80%8C%E5%85%AC%E5%85%B1%E8%B2%A1%E7%94%B7%E7%A5%9E%E3%80%8D-DLROPo)
 - [周迅生日尪缺席…卻見「他」整點祝福](https://today.line.me/tw/pc/article/%E5%91%A8%E8%BF%85%E7%94%9F%E6%97%A5%E5%B0%AA%E7%BC%BA%E5%B8%AD%E2%80%A6%E5%8D%BB%E8%A6%8B%E3%80%8C%E4%BB%96%E3%80%8D%E6%95%B4%E9%BB%9E%E7%A5%9D%E7%A6%8F-Yn7QkN)
 - [周迅44歲生日怪怪的　老公神隱他卻準時祝福 - 鏡週刊](https://www.mirrormedia.mg/story/20181018edi024/)
+- [周迅44歲生日怪怪的　老公神隱他卻準時祝福](https://today.line.me/tw/pc/article/%E5%91%A8%E8%BF%8544%E6%AD%B2%E7%94%9F%E6%97%A5%E6%80%AA%E6%80%AA%E7%9A%84%E3%80%80%E8%80%81%E5%85%AC%E7%A5%9E%E9%9A%B1%E4%BB%96%E5%8D%BB%E6%BA%96%E6%99%82%E7%A5%9D%E7%A6%8F-Xn07Zm)
 
 ## 陳婉真
 
@@ -3369,6 +3659,14 @@
 - [Rti 中央廣播電臺](http://www.rti.org.tw/print/?params_type=&type=news&recordId=428600&dao=news&url=http%253A%252F%252Fnews.rti.org.tw%252Fnews%252Fdetail%252F%253FrecordId%253D428600)
 - [移民署打擊人口販運成效卓越   深獲內政部肯定 | 台灣英文新聞](https://www.taiwannews.com.tw/ch/news/3555198)
 
+## 陳宜民
+
+- [公視新聞網](https://news.pts.org.tw/article/410245)
+
+## 陳家欽
+
+- [署長親臨慰勉與工作提示 淡水警士氣高昂 | 一零一傳媒](https://www.101newsmedia.com/news/49164)
+
 ## 陳平
 
 - [事業有成 回饋鄉里關注家鄉 | PeoPo 公民新聞](https://www.peopo.org/news/373205)
@@ -3378,6 +3676,10 @@
 - [來自右上肺葉的嗚咽 | 地球公民基金會](https://www.cet-taiwan.org/info/story/2169)
 - [副總統盼太平洋島國青年領袖 在國際為台灣發聲 | 政治 | 中央社 CNA](https://www.cna.com.tw/news/aipl/201810180290.aspx)
 
+## 陳建年
+
+- [金音主持黃子佼交棒異鄉人　金曲歌王任表演嘉賓 | 蘋果日報](https://tw.appledaily.com/new/realtime/20181018/1450028)
+
 ## 陳彥伯
 
 - [三貓計畫難產 貓空經濟發展受阻 | PeoPo 公民新聞](https://www.peopo.org/news/370035)
@@ -3386,6 +3688,10 @@
 
 - [吃下肚恐罹癌！這3種蔬菜易殘留農藥「比草莓還毒」 | 生活 | 三立新聞網  SETN.COM](https://www.setn.com/News.aspx?NewsID=443800&ProjectID=2295)
 - [必須「完全在地化」，臺灣電商品牌才能全球突圍！ 《跨境新旗艦‧電商菁英匯》跨境電商高峰論壇深度探討 | 鉅亨網 - 一手情報](https://news.cnyes.com/news/id/4220563)
+
+## 陳志銘
+
+- [新新聞-政府開放資料  中央地方都卡在「人」](https://www.new7.com.tw/NewsView.aspx?t=08&i=TXT201810111423158BU)
 
 ## 陳忠
 
@@ -3436,6 +3742,10 @@
 
 - [臺灣時報](http://www.twtimes.com.tw/index.php?page=news&nid=745359)
 
+## 陳明章
+
+- [音樂的力量 | PeoPo 公民新聞](https://www.peopo.org/news/379223)
+
 ## 陳景峻
 
 - [台北燈節燈光秀預演 炫麗完美登場-風傳媒](https://www.storm.mg/article/402528)
@@ -3451,6 +3761,10 @@
 ## 陳水扁
 
 - [酸民進黨高雄反併吞像「有魂無體稻草人」　陳水扁續替喜樂島催動員-風傳媒](https://www.storm.mg/article/549055)
+
+## 陳水扁,陳致中
+
+- [跑攤少喝水腎結石　陳致中掛病號「痛到哀爸叫母」 | 蘋果日報](https://tw.appledaily.com/politics/realtime/20181018/1450043)
 
 ## 陳水扁,黃國昌
 
@@ -3488,10 +3802,12 @@
 ## 陳秀華
 
 - [深水埗無屍兇案　控方指被告虛構「阿海」殺人｜即時新聞｜港澳｜on.cc東網](http://hk.on.cc/hk/bkn/cnt/news/20181018/bkn-20181018135407079-1018_00822_001.html)
+- [切肉師傅涉殺人肢解分屍　瞎掰器官黑市殺手犯案 | 蘋果日報](https://tw.appledaily.com/new/realtime/20181018/1450059)
 
 ## 陳菊
 
 - [產業轉型 與高汙染產業分手 | 地球公民基金會](https://www.cet-taiwan.org/publication/issue/content/2098)
+- [沃草國會無雙 | 沃草國會無雙](https://musou.tw/focuses/285)
 
 ## 陳道明
 
@@ -3546,6 +3862,11 @@
 - [Hon Hai's post-suspension opening share price set at NT$82.6 | Economics | FOCUS TAIWAN - CNA ENGLISH NEWS](http://focustaiwan.tw/news/aeco/201810180008.aspx)
 - [Hon Hai's post-suspension opening share price set at NT$82.6 | The China Post](https://chinapost.nownews.com/20181018-442874)
 
+## 馬文君
+
+- [新新聞-輕型巡防艦案、F-16維修案，讓中科院失控成怪獸？](https://www.new7.com.tw/NewsView.aspx?t=TOP&i=TXT20181017165545282)
+- [新新聞》輕型巡防艦案、F-16維修案，讓中科院失控成怪獸？-風傳媒](https://www.storm.mg/article/547556)
+
 ## 馬英九
 
 - [電力政策／台灣綠能發展困難　專家：幾乎沒有條件棄核 | 今日觀點 | NOWnews 今日新聞](https://www.nownews.com/news/20181017/3016993/)
@@ -3573,6 +3894,8 @@
 ## 高思博,黃偉哲
 
 - [黃偉哲上直播互動熱烈　「未來要走自己的路」 | 九合一選戰 | NOWnews 今日新聞](https://www.nownews.com/news/20181018/3021658/)
+- [國民黨控台南版水門案 黃偉哲陣營、市府質疑錄音來源 | 九合一選戰焦點 | 要聞 | 聯合新聞網](https://udn.com/news/story/10958/3416265)
+- [毛嘉慶臉書開砲 要黃偉哲還他心愛的「原子筆」 | 九合一選戰焦點 | 要聞 | 聯合新聞網](https://udn.com/news/story/10958/3372780)
 
 ## 高揚威
 
@@ -3588,11 +3911,13 @@
 ## 黃仁
 
 - [新聞 - 自由新聞報新聞網](http://www.freedomnews.com.tw/modules/tadnews/index.php?ncsn=3&g2p=7&loadtime=1539790009)
+- [Domestic fuel prices to be capped until year-end: CPC | Economics | FOCUS TAIWAN - CNA ENGLISH NEWS](http://focustaiwan.tw/news/aeco/201810070009.aspx)
 
 ## 黃偉哲
 
 - [自立晚報 - 台NGO：台美協力打擊假新聞](http://www.idn.com.tw/news/news_content.php?catid=1&catsid=2&catdid=0&artid=20181017abcd004)
 - [月老公仔進駐黃偉哲競選總部 為延續這句名言 | 雲嘉南 | 地方 | 聯合新聞網](https://udn.com/news/story/7326/3429513)
+- [月老公仔進駐黃偉哲競選總部 為延續這句名言 | 2018九合一選舉](https://udn.com/vote2018/story/7326/3429513)
 
 ## 黃健庭
 
@@ -3640,6 +3965,10 @@
 
 - [認清「宗教團體法」草案的真相 | 地球公民基金會](https://www.cet-taiwan.org/publication/issue/content/2789)
 
+## 黃正一
+
+- [沃草國會無雙 | 沃草國會無雙](https://musou.tw/focuses/262)
+
 ## 黃秋
 
 - [Search result for Chinese films, pa... | Taiwan News](https://www.taiwannews.com.tw/en/search?keyword=Chinese%20films&page=1)
@@ -3660,5 +3989,6 @@
 ## 黃麗玲
 
 - [【要翻案了嗎】陳文成紀念廣場擬交辦專案小組　台大教授諷：政隨人息...... -- 上報 / 焦點](https://www.upmedia.mg/news_info.php?SerialNo=50174)
+- [公視新聞網](https://news.pts.org.tw/article/410243)
 
 
